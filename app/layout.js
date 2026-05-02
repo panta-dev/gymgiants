@@ -25,6 +25,7 @@ import Footer from '../components/layout/Footer';
 import WhatsAppFloat from '../components/layout/WhatsAppFloat';
 import PageTransition from '../components/layout/PageTransition';
 import { Providers } from './providers';
+import { SpeedInsights } from '@vercel/speed-insights/next';
 
 export default function RootLayout({ children }) {
   return (
@@ -38,6 +39,7 @@ export default function RootLayout({ children }) {
           <Footer />
           <WhatsAppFloat />
         </Providers>
+        <SpeedInsights />
       </body>
     </html>
   );
