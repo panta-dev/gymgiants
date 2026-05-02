@@ -1,0 +1,2005 @@
+{
+  "products": [
+    {
+      "id": "camiseta-naruto-minato-giants",
+      "slug": "camiseta-naruto-minato-giants",
+      "name": "Camiseta Naruto-Minato",
+      "fullName": "Camiseta Naruto-Minato Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "branco"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "naruto",
+      "tags": [],
+      "images": [
+        "/images/products/minato.jpg",
+        "/images/products/costas_branca.jpg"
+      ],
+      "variants": [
+        {
+          "color": "branco",
+          "size": "m",
+          "sku": "GGNM00-2",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/minato.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "GGNM00-3",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/minato.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "GGNM00-4",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/minato.jpg"
+        }
+      ],
+      "isNew": true,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-lua-superior-1-giants",
+      "slug": "camiseta-lua-superior-1-giants",
+      "name": "Camiseta Lua Superior 1",
+      "fullName": "Camiseta Lua Superior 1 Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "demon-slayer",
+      "tags": [],
+      "images": [
+        "/images/products/kokushibou.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGLS101",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/kokushibou.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGLS102",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/kokushibou.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGLS103",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/kokushibou.jpg"
+        }
+      ],
+      "isNew": true,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-lua-superior-giants",
+      "slug": "camiseta-lua-superior-giants",
+      "name": "Camiseta Lua Superior",
+      "fullName": "Camiseta Lua Superior Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "demon-slayer",
+      "tags": [],
+      "images": [
+        "/images/products/luasuperior.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGLS00-2",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/luasuperior.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGLS00-3",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/luasuperior.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGLS00-4",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/luasuperior.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-megumi-giants",
+      "slug": "camiseta-megumi-giants",
+      "name": "Camiseta Megumi",
+      "fullName": "Camiseta Megumi Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "jujutsu-kaisen",
+      "tags": [],
+      "images": [
+        "/images/products/mahoraga.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGM02",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/mahoraga.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGM03",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/mahoraga.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGM04",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/mahoraga.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-toji-zenin-giants",
+      "slug": "camiseta-toji-zenin-giants",
+      "name": "Camiseta Toji Zen'in",
+      "fullName": "Camiseta Toji Zen'in Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "branco"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "jujutsu-kaisen",
+      "tags": [],
+      "images": [
+        "/images/products/tojifushi.jpg",
+        "/images/products/costas_branca.jpg"
+      ],
+      "variants": [
+        {
+          "color": "branco",
+          "size": "m",
+          "sku": "GGTZ00-2",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/tojifushi.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "GGTZ00-3",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/tojifushi.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "GGTZ00-4",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/tojifushi.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-maki",
+      "slug": "camiseta-maki",
+      "name": "Camiseta Maki",
+      "fullName": "Camiseta Maki Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "branco"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "jujutsu-kaisen",
+      "tags": [],
+      "images": [
+        "/images/products/maki.jpg",
+        "/images/products/costas_branca.jpg"
+      ],
+      "variants": [
+        {
+          "color": "branco",
+          "size": "m",
+          "sku": "GGM00-2",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/maki.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "GGM00-3",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/maki.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "GGM00-4",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/maki.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-inosuke",
+      "slug": "camiseta-inosuke",
+      "name": "Camiseta Inosuke",
+      "fullName": "Camiseta Inosuke Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "demon-slayer",
+      "tags": [],
+      "images": [
+        "/images/products/inosuke_84147244-5c98-42d5-92b3-01ec01370db4.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGI00-2",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/inosuke_84147244-5c98-42d5-92b3-01ec01370db4.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGI00-3",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/inosuke_84147244-5c98-42d5-92b3-01ec01370db4.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGI00-4",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/inosuke_84147244-5c98-42d5-92b3-01ec01370db4.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-fusao-vegeta-giants",
+      "slug": "camiseta-fusao-vegeta-giants",
+      "name": "Camiseta Fusão Vegeta",
+      "fullName": "Camiseta Fusão Vegeta Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "dragon-ball",
+      "tags": [],
+      "images": [
+        "/images/products/vegetafusao.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGFV00-2",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/vegetafusao.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGFV00-3",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/vegetafusao.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGFV00-4",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/vegetafusao.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": true,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-fusao-goku-giants",
+      "slug": "camiseta-fusao-goku-giants",
+      "name": "Camiseta Fusão Goku",
+      "fullName": "Camiseta Fusão Goku Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "branco"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "dragon-ball",
+      "tags": [],
+      "images": [
+        "/images/products/gokufusao.jpg",
+        "/images/products/costas_branca.jpg"
+      ],
+      "variants": [
+        {
+          "color": "branco",
+          "size": "m",
+          "sku": "GGFG00-2",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/gokufusao.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "GGFG00-3",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/gokufusao.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "GGFG00-4",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/gokufusao.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-vegeta-suco-giants",
+      "slug": "camiseta-vegeta-suco-giants",
+      "name": "Camiseta Vegeta Suco",
+      "fullName": "Camiseta Vegeta Suco Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "branco"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "dragon-ball",
+      "tags": [],
+      "images": [
+        "/images/products/vegetasuco.jpg",
+        "/images/products/costas_branca.jpg"
+      ],
+      "variants": [
+        {
+          "color": "branco",
+          "size": "m",
+          "sku": "",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/vegetasuco.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/vegetasuco.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/vegetasuco.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-lendario-saiyajin-giants",
+      "slug": "camiseta-lendario-saiyajin-giants",
+      "name": "Camiseta Lendario Saiyajin",
+      "fullName": "Camiseta Lendario Saiyajin Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 109.9,
+      "compareAtPrice": null,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "dragon-ball",
+      "tags": [],
+      "images": [
+        "/images/products/lendariosaiajyn.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGLS00-2",
+          "price": 109.9,
+          "compareAtPrice": 0,
+          "image": "/images/products/lendariosaiajyn.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGLS00-3",
+          "price": 109.9,
+          "compareAtPrice": 0,
+          "image": "/images/products/lendariosaiajyn.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGLS00-4",
+          "price": 109.9,
+          "compareAtPrice": 0,
+          "image": "/images/products/lendariosaiajyn.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-majin-vegeta",
+      "slug": "camiseta-majin-vegeta",
+      "name": "Camiseta Majin Vegeta",
+      "fullName": "Camiseta Majin Vegeta Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 109.9,
+      "compareAtPrice": null,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "dragon-ball",
+      "tags": [],
+      "images": [
+        "/images/products/majinvegeta.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGMV00-2",
+          "price": 109.9,
+          "compareAtPrice": 0,
+          "image": "/images/products/majinvegeta.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGMV00-3",
+          "price": 109.9,
+          "compareAtPrice": 0,
+          "image": "/images/products/majinvegeta.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGMV00-4",
+          "price": 109.9,
+          "compareAtPrice": 0,
+          "image": "/images/products/majinvegeta.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": true,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-broly-giants",
+      "slug": "camiseta-broly-giants",
+      "name": "Camiseta Broly",
+      "fullName": "Camiseta Broly Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "dragon-ball",
+      "tags": [],
+      "images": [
+        "/images/products/broly.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGB002",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/broly.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGB003",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/broly.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGB004",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/broly.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-vegeta-giants",
+      "slug": "camiseta-vegeta-giants",
+      "name": "Camiseta Vegeta",
+      "fullName": "Camiseta Vegeta Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "dragon-ball",
+      "tags": [],
+      "images": [
+        "/images/products/vegeta.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGV02",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/vegeta.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGV03",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/vegeta.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGV04",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/vegeta.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": true,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-rengoku-giants",
+      "slug": "camiseta-rengoku-giants",
+      "name": "Camiseta Rengoku",
+      "fullName": "Camiseta Rengoku Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "demon-slayer",
+      "tags": [],
+      "images": [
+        "/images/products/rengoku.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGR00-2",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/rengoku.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGR00-3",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/rengoku.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGR00-4",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/rengoku.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-uchiha-itachi",
+      "slug": "camiseta-uchiha-itachi",
+      "name": "Camiseta Uchiha Itachi",
+      "fullName": "Camiseta Uchiha Itachi Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "naruto",
+      "tags": [],
+      "images": [
+        "/images/products/itachi.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGUI00-2",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/itachi.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGUI00-3",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/itachi.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGUI00-4",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/itachi.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-demon-giants",
+      "slug": "camiseta-demon-giants",
+      "name": "Camiseta Kokushibo",
+      "fullName": "Camiseta Kokushibo Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 109.9,
+      "compareAtPrice": 119.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "demon-slayer",
+      "tags": [],
+      "images": [
+        "/images/products/kokushibou.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGD00-2",
+          "price": 109.9,
+          "compareAtPrice": 119.9,
+          "image": "/images/products/kokushibou.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGD00-3",
+          "price": 109.9,
+          "compareAtPrice": 119.9,
+          "image": "/images/products/kokushibou.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGD00-4",
+          "price": 109.9,
+          "compareAtPrice": 119.9,
+          "image": "/images/products/kokushibou.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-aesthetic-giants",
+      "slug": "camiseta-aesthetic-giants",
+      "name": "Camiseta Aesthetic",
+      "fullName": "Camiseta Aesthetic Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "branco"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "viral",
+      "tags": [],
+      "images": [
+        "/images/products/zyzz.jpg",
+        "/images/products/costas_branca.jpg"
+      ],
+      "variants": [
+        {
+          "color": "branco",
+          "size": "m",
+          "sku": "GGA00-2",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/zyzz.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "GGA00-3",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/zyzz.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "GGA00-4",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/zyzz.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-gojo-satoru",
+      "slug": "camiseta-gojo-satoru",
+      "name": "Camiseta Gojo Satoru",
+      "fullName": "Camiseta Gojo Satoru Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "jujutsu-kaisen",
+      "tags": [],
+      "images": [
+        "/images/products/gojoou.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGGS00-2",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gojoou.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGGS00-3",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gojoou.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGGS00-4",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gojoou.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": true,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-itachi-giants",
+      "slug": "camiseta-itachi-giants",
+      "name": "Camiseta Itachi",
+      "fullName": "Camiseta Itachi Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 109.9,
+      "compareAtPrice": 119.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "naruto",
+      "tags": [],
+      "images": [
+        "/images/products/itachisi.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGI00-2",
+          "price": 109.9,
+          "compareAtPrice": 119.9,
+          "image": "/images/products/itachisi.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGI00-3",
+          "price": 109.9,
+          "compareAtPrice": 119.9,
+          "image": "/images/products/itachisi.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGI00-4",
+          "price": 109.9,
+          "compareAtPrice": 119.9,
+          "image": "/images/products/itachisi.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": true,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-choso-giants",
+      "slug": "camiseta-choso-giants",
+      "name": "Camiseta Choso",
+      "fullName": "Camiseta Choso Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "branco"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "jujutsu-kaisen",
+      "tags": [],
+      "images": [
+        "/images/products/choso.jpg",
+        "/images/products/costas_branca.jpg"
+      ],
+      "variants": [
+        {
+          "color": "branco",
+          "size": "m",
+          "sku": "GGC00-2",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/choso.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "GGC00-3",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/choso.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "GGC00-4",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/choso.jpg"
+        }
+      ],
+      "isNew": true,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-trenbonizado-giants",
+      "slug": "camiseta-trenbonizado-giants",
+      "name": "Camiseta Trembonizado",
+      "fullName": "Camiseta Trembonizado Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "branco",
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg",
+        "p"
+      ],
+      "collection": "viral",
+      "tags": [],
+      "images": [
+        "/images/products/trembo.jpg",
+        "/images/products/costas_branca.jpg"
+      ],
+      "variants": [
+        {
+          "color": "branco",
+          "size": "m",
+          "sku": "GGT02",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/trembo.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "GGT03",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/trembo.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "GGT04",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/trembo.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/trembo.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/trembo.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/trembo.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/trembo.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": true,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-toji-giants",
+      "slug": "camiseta-toji-giants",
+      "name": "Camiseta Toji",
+      "fullName": "Camiseta Toji Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "jujutsu-kaisen",
+      "tags": [],
+      "images": [
+        "/images/products/toji.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGT00-2",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/toji.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGT00-3",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/toji.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGT00-4",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/toji.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": true,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-boo-giants",
+      "slug": "camiseta-boo-giants",
+      "name": "Camiseta Boo",
+      "fullName": "Camiseta Boo Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "branco"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "dragon-ball",
+      "tags": [],
+      "images": [
+        "/images/products/boo.jpg",
+        "/images/products/costas_branca.jpg"
+      ],
+      "variants": [
+        {
+          "color": "branco",
+          "size": "m",
+          "sku": "GGB00-2",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/boo.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "GGB00-3",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/boo.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "GGB00-4",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/boo.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-infinito-gojo",
+      "slug": "camiseta-infinito-gojo",
+      "name": "Camiseta Infinito Gojo",
+      "fullName": "Camiseta Infinito Gojo Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "branco"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "jujutsu-kaisen",
+      "tags": [],
+      "images": [
+        "/images/products/infinito.jpg",
+        "/images/products/costas_branca.jpg"
+      ],
+      "variants": [
+        {
+          "color": "branco",
+          "size": "m",
+          "sku": "GGIG00-2",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/infinito.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "GGIG00-3",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/infinito.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "GGIG00-4",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/infinito.jpg"
+        }
+      ],
+      "isNew": true,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-florzinha-giants",
+      "slug": "camiseta-florzinha-giants",
+      "name": "Camiseta Florzinha",
+      "fullName": "Camiseta Florzinha Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "viral",
+      "tags": [],
+      "images": [
+        "/images/products/florzinha.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGF00-2",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/florzinha.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGF00-3",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/florzinha.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGF00-4",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/florzinha.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-lindinha-giants",
+      "slug": "camiseta-lindinha-giants",
+      "name": "Camiseta Lindinha",
+      "fullName": "Camiseta Lindinha Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "viral",
+      "tags": [],
+      "images": [
+        "/images/products/lindinha.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGL00-2",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/lindinha.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGL00-3",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/lindinha.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGL00-4",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/lindinha.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-docinho-giants",
+      "slug": "camiseta-docinho-giants",
+      "name": "Camiseta Docinho",
+      "fullName": "Camiseta Docinho Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "viral",
+      "tags": [],
+      "images": [
+        "/images/products/docinho.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/docinho.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/docinho.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/docinho.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-jesus-is-king-giants",
+      "slug": "camiseta-jesus-is-king-giants",
+      "name": "Camiseta Jesus is King",
+      "fullName": "Camiseta Jesus is King Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "essentials",
+      "tags": [],
+      "images": [
+        "/images/products/jesus.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGJIK00-2",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/jesus.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGJIK00-3",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/jesus.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGJIK00-4",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/jesus.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": true,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-gym-rat-giants",
+      "slug": "camiseta-gym-rat-giants",
+      "name": "Camiseta Gym Rat",
+      "fullName": "Camiseta Gym Rat Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "branco"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "viral",
+      "tags": [],
+      "images": [
+        "/images/products/gymrat.jpg",
+        "/images/products/costas_branca.jpg"
+      ],
+      "variants": [
+        {
+          "color": "branco",
+          "size": "m",
+          "sku": "",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gymrat.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gymrat.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gymrat.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-giants-blue",
+      "slug": "camiseta-giants-blue",
+      "name": "Camiseta Blue",
+      "fullName": "Camiseta Giants Blue",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "preto",
+        "branco"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg",
+        "p"
+      ],
+      "collection": "essentials",
+      "tags": [],
+      "images": [
+        "/images/products/giantsazulclaro-branco.jpg",
+        "/images/products/costas_branca.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGGB00-2",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsazulclaro-branco.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGGB00-3",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsazulclaro-branco.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGGB00-4",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsazulclaro-branco.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "GGGB00-5",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsazulclaro-branco.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "m",
+          "sku": "GGGB00-6",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsazulclaro-branco.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "GGGB00-7",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsazulclaro-branco.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "GGGB00-8",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsazulclaro-branco.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-giants-pink",
+      "slug": "camiseta-giants-pink",
+      "name": "Camiseta Pink",
+      "fullName": "Camiseta Giants Pink",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "branco",
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg",
+        "p"
+      ],
+      "collection": "essentials",
+      "tags": [],
+      "images": [
+        "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
+        "/images/products/costas_branca.jpg"
+      ],
+      "variants": [
+        {
+          "color": "branco",
+          "size": "m",
+          "sku": "GGGP00-2",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "GGGP00-3",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "GGGP00-4",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGGP00-5",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGGP00-6",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGGP00-7",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGGP00-8",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-giants-white",
+      "slug": "camiseta-giants-white",
+      "name": "Camiseta White",
+      "fullName": "Camiseta Giants White",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "essentials",
+      "tags": [],
+      "images": [
+        "/images/products/giantsbranco-preto.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGGW00-2",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsbranco-preto.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGGW00-3",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsbranco-preto.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGGW00-4",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsbranco-preto.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-lince-black-giants",
+      "slug": "camiseta-lince-black-giants",
+      "name": "Camiseta Lince Black",
+      "fullName": "Camiseta Lince Black Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "branco"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "essentials",
+      "tags": [],
+      "images": [
+        "/images/products/gatopreto-branco.jpg",
+        "/images/products/costas_branca.jpg"
+      ],
+      "variants": [
+        {
+          "color": "branco",
+          "size": "m",
+          "sku": "GGLB00-2",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gatopreto-branco.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "GGLB00-3",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gatopreto-branco.jpg"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "GGLB00-4",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gatopreto-branco.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    },
+    {
+      "id": "camiseta-lince-white-giants",
+      "slug": "camiseta-lince-white-giants",
+      "name": "Camiseta Lince White",
+      "fullName": "Camiseta Lince White Giants",
+      "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
+      "price": 89.9,
+      "compareAtPrice": 99.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "essentials",
+      "tags": [],
+      "images": [
+        "/images/products/gatobranco-preto.jpg",
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "GGLW00-2",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gatobranco-preto.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "GGLW00-3",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gatobranco-preto.jpg"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "GGLW00-4",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gatobranco-preto.jpg"
+        }
+      ],
+      "isNew": false,
+      "isBestseller": false,
+      "material": "Algodão Premium",
+      "gender": "Unissex"
+    }
+  ],
+  "collections": [
+    {
+      "id": "dragon-ball",
+      "name": "Dragon Ball",
+      "slug": "dragon-ball",
+      "description": "O poder dos Saiyajins no seu treino.",
+      "count": 8
+    },
+    {
+      "id": "jujutsu-kaisen",
+      "name": "Jujutsu Kaisen",
+      "slug": "jujutsu-kaisen",
+      "description": "Energia amaldiçoada no shape.",
+      "count": 7
+    },
+    {
+      "id": "demon-slayer",
+      "name": "Demon Slayer",
+      "slug": "demon-slayer",
+      "description": "A respiração que faltava no seu treino.",
+      "count": 5
+    },
+    {
+      "id": "naruto",
+      "name": "Naruto",
+      "slug": "naruto",
+      "description": "O caminho ninja da evolução.",
+      "count": 3
+    },
+    {
+      "id": "viral",
+      "name": "Viral",
+      "slug": "viral",
+      "description": "As estampas que dominam a internet.",
+      "count": 6
+    },
+    {
+      "id": "essentials",
+      "name": "Essentials",
+      "slug": "essentials",
+      "description": "O básico que não é básico.",
+      "count": 6
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-2xl);
+  padding: var(--space-2xl) 0;
+}
+
+@media (max-width: 960px) {
+  .container {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+    padding: var(--space-xl) 0;
+  }
+}
+
+.galleryCol {
+  position: relative;
+}
+
+.infoCol {
+  display: flex;
+  flex-direction: column;
+}
+
+.breadcrumb {
+  font: var(--font-caption);
+  color: var(--color-gray-600);
+  margin-bottom: var(--space-md);
+  text-transform: uppercase;
+}
+
+.breadcrumb span:last-child {
+  color: var(--color-black);
+  font-weight: 600;
+}
+
+.title {
+  font: var(--font-h1);
+  margin-bottom: var(--space-sm);
+}
+
+.prices {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-2xs);
+}
+
+.price {
+  font: var(--font-price);
+  color: var(--color-primary);
+}
+
+.originalPrice {
+  font: var(--font-body-lg);
+  color: var(--color-gray-400);
+  text-decoration: line-through;
+}
+
+.installment {
+  font: var(--font-body-md);
+  color: var(--color-gray-600);
+  margin-bottom: var(--space-xl);
+}
+
+.btnSuccess {
+  background-color: var(--color-success) !important;
+  border-color: var(--color-success) !important;
+}
+
+.selectors {
+  margin-bottom: var(--space-xl);
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xl);
+}
+
+.trustInfo {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  background-color: var(--color-gray-100);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-xl);
+}
+
+.trustItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font: 500 0.875rem/1.4 var(--font-body);
+  color: var(--color-gray-800);
+}
+
+.description {
+  padding-top: var(--space-lg);
+  border-top: 1px solid var(--color-gray-200);
+}
+
+.description h3 {
+  font: var(--font-h3);
+  margin-bottom: var(--space-sm);
+}
+
+.description p {
+  font: var(--font-body-md);
+  color: var(--color-gray-600);
+  line-height: 1.6;
+}

@@ -1,0 +1,69 @@
+.newsletter {
+  background: var(--color-white);
+  padding: var(--space-xl) var(--space-lg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xl);
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.content {
+  flex: 1;
+}
+
+.content h2 {
+  text-align: left;
+  margin-bottom: var(--space-xs);
+}
+
+.content p {
+  text-align: left;
+  margin: 0;
+}
+
+.form {
+  flex: 1;
+  max-width: 450px;
+  width: 100%;
+}
+
+.inputGroup {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.btn {
+  white-space: nowrap;
+}
+
+.successMsg {
+  color: var(--color-success);
+  font: var(--font-body-sm);
+  margin-top: var(--space-xs);
+  animation: fadeIn 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .newsletter {
+    flex-direction: column;
+    padding: var(--space-lg) var(--space-md);
+    text-align: center;
+    gap: var(--space-md);
+  }
+  
+  .content h2, .content p {
+    text-align: center;
+  }
+  
+  .inputGroup {
+    flex-direction: column;
+  }
+  
+  .btn {
+    width: 100%;
+  }
+}
