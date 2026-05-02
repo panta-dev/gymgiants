@@ -44,22 +44,32 @@ export async function POST(request) {
     const YAMPI_ALIAS = process.env.YAMPI_ALIAS || 'gym-giants';
 
     // Build the External Checkout URL for Yampi
-    // Documentation for redirect-based checkout:
-    // https://help.yampi.com.br/pt-br/article/checkout-externo-via-url-1x0x0/
+    // Using the secure gateway URL
+    const baseUrl = 'https://secure.yampi.com.br';
+    const checkoutPath = `/c/${YAMPI_ALIAS}`;
     
-    const checkoutUrl = `https://secure.yampi.com.br/c/${YAMPI_ALIAS}`;
-    const url = new URL(checkoutUrl);
+    const url = new URL(baseUrl);
+    url.pathname = checkoutPath;
     
-    items.forEach((item, index) => {
-      // Yampi External Checkout prefers variant_id if available
-      const id = item.variant_id || item.id;
-      url.searchParams.append(`items[${index}][variant_id]`, id);
-      url.searchParams.append(`items[${index}][quantity]`, item.quantity);
-    });
+    if (items && items.length > 0) {
+      items.forEach((item, index) => {
+        const id = item.variant_id || item.id || item.sku;
+        if (id) {
+          url.searchParams.append(`items[${index}][variant_id]`, id);
+          url.searchParams.append(`items[${index}][quantity]`, item.quantity || 1);
+        }
+      });
+    }
 
-    return NextResponse.json({ url: url.toString() });
+    return NextResponse.json({ 
+      url: url.toString(),
+      success: true 
+    });
   } catch (error) {
-    console.error('Checkout API Error:', error);
-    return NextResponse.json({ error: 'Internal Server Error' }, { status: 500 });
+    console.error('Checkout API Error Detailed:', error);
+    return NextResponse.json({ 
+      error: 'Internal Server Error',
+      details: error.message 
+    }, { status: 500 });
   }
 }
