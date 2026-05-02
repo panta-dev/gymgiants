@@ -47,7 +47,7 @@ export async function POST(request) {
     // Documentation for redirect-based checkout:
     // https://help.yampi.com.br/pt-br/article/checkout-externo-via-url-1x0x0/
     
-    const checkoutUrl = `https://checkout.yampi.com.br/c/${YAMPI_ALIAS}`;
+    const checkoutUrl = `https://secure.yampi.com.br/c/${YAMPI_ALIAS}`;
     const url = new URL(checkoutUrl);
     
     items.forEach((item, index) => {
