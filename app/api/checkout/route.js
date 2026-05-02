@@ -10,7 +10,6 @@ export async function POST(request) {
 
     const YAMPI_TOKEN = process.env.YAMPI_TOKEN;
     const YAMPI_SECRET_KEY = process.env.YAMPI_SECRET_KEY;
-    const YAMPI_ALIAS = process.env.YAMPI_ALIAS; // Your store alias in Yampi
 
     // Prepare data for Yampi API
     // Note: In a real production scenario, you'd match your item.id with Yampi SKU/Variant ID
