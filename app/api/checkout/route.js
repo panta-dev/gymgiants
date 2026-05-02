@@ -44,9 +44,10 @@ export async function POST(request) {
     const YAMPI_ALIAS = process.env.YAMPI_ALIAS || 'gym-giants';
 
     // Build the External Checkout URL for Yampi
-    // Using the new custom checkout domain configured by the user
+    // For custom domains, Yampi usually expects the items directly at the root
+    // or under /checkout. Let's try the root with search params.
     const baseUrl = 'https://seguro.gymgiants.com.br';
-    const checkoutPath = `/c/${YAMPI_ALIAS}`;
+    const checkoutPath = '/';
     
     const url = new URL(baseUrl);
     url.pathname = checkoutPath;
