@@ -44,8 +44,8 @@ export async function POST(request) {
     const YAMPI_ALIAS = process.env.YAMPI_ALIAS || 'gym-giants';
 
     // Build the External Checkout URL for Yampi
-    // Using the store-specific Yampi domain which often has better DNS resolution
-    const baseUrl = `https://${YAMPI_ALIAS}.yampi.io`;
+    // Using the active Yampi checkout domain shown in the dashboard
+    const baseUrl = 'https://pay.yampi.com.br';
     const checkoutPath = `/c/${YAMPI_ALIAS}`;
     
     const url = new URL(baseUrl);
