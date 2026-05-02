@@ -44,9 +44,9 @@ export async function POST(request) {
     const YAMPI_ALIAS = process.env.YAMPI_ALIAS || 'gym-giants';
 
     // Build the External Checkout URL for Yampi
-    // Using the active Yampi checkout domain shown in the dashboard
+    // Building the URL without the /c/ prefix which is often the cause of 404s
     const baseUrl = 'https://pay.yampi.com.br';
-    const checkoutPath = `/c/${YAMPI_ALIAS}`;
+    const checkoutPath = `/${YAMPI_ALIAS}`;
     
     const url = new URL(baseUrl);
     url.pathname = checkoutPath;
