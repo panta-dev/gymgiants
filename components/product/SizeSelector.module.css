@@ -66,3 +66,80 @@
   text-decoration: line-through;
   background: var(--color-gray-100);
 }
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  background: var(--color-white);
+  padding: var(--space-lg);
+  border-radius: var(--radius-md);
+  z-index: 1001;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-md);
+  border-bottom: 1px solid var(--color-gray-200);
+  padding-bottom: var(--space-xs);
+}
+
+.modalHeader h3 {
+  font: var(--font-h3);
+  margin: 0;
+}
+
+.closeBtn {
+  font-size: 1.5rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-gray-600);
+}
+
+.closeBtn:hover {
+  color: var(--color-black);
+}
+
+.modalBody {
+  font: var(--font-body-sm);
+}
+
+.note {
+  margin-bottom: var(--space-md);
+  color: var(--color-gray-700);
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: var(--space-md);
+  text-align: left;
+}
+
+.table th, .table td {
+  padding: var(--space-sm);
+  border-bottom: 1px solid var(--color-gray-200);
+}
+
+.table th {
+  font-weight: bold;
+  background-color: var(--color-gray-50);
+}
+
+.asterisk {
+  font-size: 0.75rem;
+  color: var(--color-gray-500);
+}

@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import ImageGallery from './ImageGallery';
 import SizeSelector from './SizeSelector';
@@ -17,6 +17,19 @@ export default function ProductDetails({ product }) {
   const [isAdding, setIsAdding] = useState(false);
   const [added, setAdded] = useState(false);
   const { addToCart, checkout } = useCart();
+
+  useEffect(() => {
+    // Save to recently viewed
+    if (typeof window !== 'undefined') {
+      const viewed = JSON.parse(localStorage.getItem('recentlyViewed') || '[]');
+      if (!viewed.includes(product.id)) {
+        viewed.push(product.id);
+        // Keep only the last 5 viewed products
+        if (viewed.length > 5) viewed.shift();
+        localStorage.setItem('recentlyViewed', JSON.stringify(viewed));
+      }
+    }
+  }, [product.id]);
   
   const handleAddToCart = () => {
     if (product.sizes?.length > 0 && !size) {
@@ -49,12 +62,8 @@ export default function ProductDetails({ product }) {
       alert('Por favor, selecione uma cor.');
       return;
     }
-    // For "Buy Now", we add to cart and immediately go to checkout
+    // Add to cart and open drawer (handled by addToCart)
     addToCart(product, { size, color, quantity: 1 });
-    // setTimeout to allow state update before redirect
-    setTimeout(() => {
-      checkout();
-    }, 500);
   };
 
   return (

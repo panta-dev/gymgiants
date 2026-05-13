@@ -1,9 +1,11 @@
 'use client';
 
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useCart } from './CartContext';
 import { formatPrice } from '../../lib/utils';
 import Image from 'next/image';
+import productsData from '../../data/products.json';
 import styles from './CartDrawer.module.css';
 
 export default function CartDrawer() {
@@ -15,12 +17,37 @@ export default function CartDrawer() {
     removeFromCart, 
     updateQuantity, 
     checkout,
-    isCheckingOut
+    isCheckingOut,
+    addToCart
   } = useCart();
+
+  const [recommendation, setRecommendation] = useState(null);
 
   const FREE_SHIPPING_THRESHOLD = 199;
   const progressToFreeShipping = Math.min((cartTotal / FREE_SHIPPING_THRESHOLD) * 100, 100);
   const missingForFreeShipping = FREE_SHIPPING_THRESHOLD - cartTotal;
+
+  useEffect(() => {
+    if (typeof window !== 'undefined' && isOpen) {
+      const viewedIds = JSON.parse(localStorage.getItem('recentlyViewed') || '[]');
+      const cartItemIds = items.map(item => item.id);
+      
+      // Find a viewed product that is NOT in the cart
+      const candidateId = viewedIds.find(id => !cartItemIds.includes(id));
+      
+      let recommendedProduct = null;
+      if (candidateId) {
+        recommendedProduct = productsData.products.find(p => p.id === candidateId);
+      }
+      
+      // If no candidate from viewed, pick a default one
+      if (!recommendedProduct) {
+        recommendedProduct = productsData.products.find(p => !cartItemIds.includes(p.id));
+      }
+      
+      setRecommendation(recommendedProduct);
+    }
+  }, [isOpen, items]);
 
   return (
     <AnimatePresence>
@@ -102,6 +129,34 @@ export default function CartDrawer() {
                   </div>
                 </div>
               ))}
+              
+              {/* Order Bump */}
+              {recommendation && (
+                <div className={styles.orderBump}>
+                  <h4 className={styles.bumpTitle}>Compre junto:</h4>
+                  <div className={styles.bumpProduct}>
+                    <div className={styles.bumpImage}>
+                      <img src={recommendation.images?.[0]} alt={recommendation.name} />
+                    </div>
+                    <div className={styles.bumpDetails}>
+                      <span className={styles.bumpName}>{recommendation.name}</span>
+                      <span className={styles.bumpPrice}>{formatPrice(recommendation.price)}</span>
+                      <button 
+                        className={styles.addBtn}
+                        onClick={() => {
+                          addToCart(recommendation, { 
+                            size: recommendation.sizes?.[0] || 'm', 
+                            color: recommendation.colors?.[0] || 'preto', 
+                            quantity: 1 
+                          });
+                        }}
+                      >
+                        + Adicionar
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              )}
             </div>
           )}
         </div>

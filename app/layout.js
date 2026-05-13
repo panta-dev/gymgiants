@@ -27,6 +27,7 @@ import PageTransition from '../components/layout/PageTransition';
 import SocialProofToast from '../components/utils/SocialProofToast';
 import { getOrganizationSchema, getWebSiteSchema } from '../lib/schema';
 import { Providers } from './providers';
+import { Analytics } from "@vercel/analytics/next";
 
 export default function RootLayout({ children }) {
   return (
@@ -48,6 +49,7 @@ export default function RootLayout({ children }) {
           <Footer />
           <WhatsAppFloat />
           <SocialProofToast />
+          <Analytics />
         </Providers>
       </body>
     </html>
