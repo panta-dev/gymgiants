@@ -1,82 +1,165 @@
 'use client';
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { animate, stagger } from 'animejs';
 import Image from 'next/image';
+import { animate, stagger } from 'animejs';
 import styles from './HeroBanner.module.css';
+
+function useCountdown() {
+  const [time, setTime] = useState({ hours: 0, minutes: 0, seconds: 0 });
+
+  useEffect(() => {
+    const calcRemaining = () => {
+      const now = new Date();
+      const endOfDay = new Date(now);
+      endOfDay.setHours(23, 59, 59, 999);
+      const diff = endOfDay - now;
+      return {
+        hours: Math.floor(diff / 3600000),
+        minutes: Math.floor((diff % 3600000) / 60000),
+        seconds: Math.floor((diff % 60000) / 1000),
+      };
+    };
+
+    setTime(calcRemaining());
+    const timer = setInterval(() => setTime(calcRemaining()), 1000);
+    return () => clearInterval(timer);
+  }, []);
+
+  return time;
+}
 
 export default function HeroBanner() {
   const containerRef = useRef(null);
+  const { hours, minutes, seconds } = useCountdown();
 
   useEffect(() => {
-    // Simple fade-in for v4
     animate('[data-animate="hero-reveal"]', {
       opacity: [0, 1],
-      duration: 1500,
+      translateY: [30, 0],
+      duration: 1200,
       easing: 'easeOutQuad',
-      delay: stagger(200, { start: 500 })
+      delay: stagger(150, { start: 300 })
     });
 
-    // Extremely subtle background scale
-    animate(`.${styles.hero}`, {
-      scale: [1.05, 1],
-      duration: 4000,
-      easing: 'easeOutQuad'
+    animate(`.${styles.productImage}`, {
+      opacity: [0, 1],
+      translateY: [60, 0],
+      scale: [0.9, 1],
+      duration: 1400,
+      easing: 'easeOutQuad',
+      delay: 600
+    });
+
+    animate(`.${styles.floatingBadge}`, {
+      opacity: [0, 1],
+      scale: [0.5, 1],
+      duration: 800,
+      easing: 'spring(1, 80, 10, 0)',
+      delay: 1200
     });
 
     // Magnetic effect for buttons
-    const btns = containerRef.current.querySelectorAll('.btn');
-    btns.forEach(btn => {
+    const btns = containerRef.current?.querySelectorAll('.btn');
+    btns?.forEach(btn => {
       btn.addEventListener('mousemove', (e) => {
         const rect = btn.getBoundingClientRect();
         const x = e.clientX - rect.left - rect.width / 2;
         const y = e.clientY - rect.top - rect.height / 2;
-        
         animate(btn, {
-          translateX: x * 0.3,
-          translateY: y * 0.3,
+          translateX: x * 0.25,
+          translateY: y * 0.25,
           duration: 400,
           easing: 'easeOutQuad'
         });
       });
-
       btn.addEventListener('mouseleave', () => {
         animate(btn, {
           translateX: 0,
           translateY: 0,
           duration: 600,
-          easing: 'spring(1, 80, 10, 0)' // v4 spring syntax
+          easing: 'spring(1, 80, 10, 0)'
         });
       });
     });
   }, []);
 
+  const pad = (n) => String(n).padStart(2, '0');
+
   return (
     <section className={styles.hero} ref={containerRef}>
-      <div className={styles.bgImage}>
-        <Image
-          src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1470&auto=format&fit=crop"
-          alt="Academia Gym Giants"
-          fill
-          priority
-          className={styles.image}
-        />
-      </div>
-      <div className={styles.overlay} />
-      <div className={`container ${styles.content}`}>
-        <h1 className="text-hero text-white" data-animate="hero-reveal">
-          VISTA-SE<br /> COMO UM<br /> <span className="text-primary">GIGANTE</span>
-        </h1>
-        <p className={styles.subtitle} data-animate="hero-reveal">
-          Roupas fitness premium com a atitude que você precisa para dominar o treino.
-        </p>
-        <div className={styles.actions} data-animate="hero-reveal">
-          <Link href="/loja" className="btn btn--primary btn--lg">
-            Comprar Agora
-          </Link>
-          <Link href="/loja?sort=newest" className="btn btn--outline btn--white btn--lg">
-            Ver Lançamentos
-          </Link>
+      {/* Background gradient */}
+      <div className={styles.bgGradient} />
+
+      <div className={`container ${styles.wrapper}`}>
+        {/* Left: Text Content */}
+        <div className={styles.textCol}>
+          <span className={styles.tag} data-animate="hero-reveal">🔥 COLEÇÃO LIMITADA</span>
+
+          <h1 className={styles.heading} data-animate="hero-reveal">
+            VISTA-SE<br />
+            COMO UM<br />
+            <span className={styles.headingAccent}>GIGANTE</span>
+          </h1>
+
+          <p className={styles.subtitle} data-animate="hero-reveal">
+            Roupas fitness premium com estampas exclusivas de anime. Feitas para quem treina de verdade.
+          </p>
+
+          {/* Countdown */}
+          <div className={styles.countdown} data-animate="hero-reveal">
+            <span className={styles.countdownLabel}>Oferta relâmpago termina em</span>
+            <div className={styles.countdownTimer}>
+              <div className={styles.countdownBlock}>
+                <span className={styles.countdownDigit}>{pad(hours)}</span>
+                <span className={styles.countdownUnit}>hrs</span>
+              </div>
+              <span className={styles.countdownSep}>:</span>
+              <div className={styles.countdownBlock}>
+                <span className={styles.countdownDigit}>{pad(minutes)}</span>
+                <span className={styles.countdownUnit}>min</span>
+              </div>
+              <span className={styles.countdownSep}>:</span>
+              <div className={styles.countdownBlock}>
+                <span className={styles.countdownDigit}>{pad(seconds)}</span>
+                <span className={styles.countdownUnit}>seg</span>
+              </div>
+            </div>
+          </div>
+
+          <div className={styles.actions} data-animate="hero-reveal">
+            <Link href="/loja" className="btn btn--primary btn--lg">
+              Comprar Agora
+            </Link>
+            <Link href="/colecao/dragon-ball" className="btn btn--outline btn--white btn--lg">
+              Ver Dragon Ball
+            </Link>
+          </div>
+
+          <div className={styles.trustPills} data-animate="hero-reveal">
+            <span className={styles.pill}>✓ Frete Grátis +R$199</span>
+            <span className={styles.pill}>✓ Troca Grátis</span>
+            <span className={styles.pill}>✓ 10x Sem Juros</span>
+          </div>
+        </div>
+
+        {/* Right: Product Image */}
+        <div className={styles.imageCol}>
+          <div className={styles.productImage}>
+            <div className={styles.imageGlow} />
+            <Image
+              src="/images/products/gokufusao.jpg"
+              alt="Camiseta Goku Fusão - Gym Giants"
+              width={520}
+              height={650}
+              priority
+              className={styles.image}
+            />
+            <div className={styles.floatingBadge}>
+              <span className={styles.badgeDiscount}>-10%</span>
+              <span className={styles.badgeText}>Hoje</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>

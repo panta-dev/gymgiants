@@ -1,7 +1,6 @@
 .hero {
   position: relative;
-  height: min(90vh, 800px);
-  min-height: 500px;
+  min-height: min(92vh, 820px);
   display: flex;
   align-items: center;
   background-color: var(--color-black);
@@ -9,71 +8,276 @@
   overflow: hidden;
 }
 
-.bgImage {
+.bgGradient {
   position: absolute;
   inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 20% 50%, rgba(220, 20, 60, 0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 80% at 80% 60%, rgba(220, 20, 60, 0.08) 0%, transparent 50%),
+    linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #111 100%);
   z-index: 0;
 }
 
-.image {
-  object-fit: cover;
-}
-
-.overlay {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    90deg,
-    rgba(0, 0, 0, 0.8) 0%,
-    rgba(0, 0, 0, 0.4) 50%,
-    transparent 100%
-  );
-}
-
-.content {
+.wrapper {
   position: relative;
   z-index: 2;
-  max-width: 800px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: var(--space-2xl);
+  padding-top: calc(var(--header-height) + 3rem);
+  padding-bottom: var(--space-3xl);
+}
+
+/* ═══ TEXT COLUMN ═══ */
+.textCol {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font: 600 0.75rem/1 var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--color-primary-light);
+  background: rgba(220, 20, 60, 0.12);
+  border: 1px solid rgba(220, 20, 60, 0.25);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  width: fit-content;
+  margin-bottom: var(--space-md);
+}
+
+.heading {
+  font: 900 clamp(2.8rem, 5.5vw, 5rem)/1 var(--font-display);
+  letter-spacing: -0.03em;
+  color: var(--color-white);
+  margin-bottom: var(--space-md);
+}
+
+.headingAccent {
+  background: linear-gradient(135deg, var(--color-primary) 0%, #ff4466 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
 }
 
 .subtitle {
   font: var(--font-body-lg);
-  color: var(--color-gray-200);
-  margin: var(--space-md) 0 var(--space-xl);
-  max-width: 500px;
+  color: var(--color-gray-400);
+  max-width: 460px;
+  margin-bottom: var(--space-lg);
 }
 
+/* ═══ COUNTDOWN ═══ */
+.countdown {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-xl);
+}
+
+.countdownLabel {
+  font: 500 0.75rem/1 var(--font-body);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-gray-400);
+}
+
+.countdownTimer {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.countdownBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-md);
+  padding: 0.5rem 0.75rem;
+  min-width: 56px;
+}
+
+.countdownDigit {
+  font: 700 1.5rem/1.1 var(--font-display);
+  color: var(--color-white);
+  font-variant-numeric: tabular-nums;
+}
+
+.countdownUnit {
+  font: 500 0.625rem/1 var(--font-body);
+  color: var(--color-gray-400);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.countdownSep {
+  font: 700 1.25rem/1 var(--font-display);
+  color: var(--color-primary);
+  margin: 0 2px;
+}
+
+/* ═══ ACTIONS ═══ */
 .actions {
+  display: flex;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-md);
+}
+
+.trustPills {
   display: flex;
   gap: var(--space-sm);
   flex-wrap: wrap;
 }
 
-@media (max-width: 768px) {
-  .hero {
-    height: 80vh;
-    background-position: 70% center;
-    margin-top: calc(-1 * (var(--header-height) + 1.5rem));
-  }
+.pill {
+  font: 500 0.75rem/1 var(--font-body);
+  color: var(--color-gray-400);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
 
-  .overlay {
-    background: linear-gradient(
-      0deg,
-      rgba(0, 0, 0, 0.9) 0%,
-      rgba(0, 0, 0, 0.4) 50%,
-      transparent 100%
-    );
-  }
+/* ═══ IMAGE COLUMN ═══ */
+.imageCol {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
-  .content {
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    height: 100%;
+.productImage {
+  position: relative;
+  max-width: 480px;
+  width: 100%;
+}
+
+.imageGlow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+  height: 80%;
+  background: radial-gradient(circle, rgba(220, 20, 60, 0.2) 0%, transparent 70%);
+  filter: blur(60px);
+  z-index: 0;
+}
+
+.image {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: var(--radius-lg);
+  filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.4));
+}
+
+.floatingBadge {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  z-index: 3;
+  background: var(--color-primary);
+  color: var(--color-white);
+  border-radius: var(--radius-full);
+  width: 64px;
+  height: 64px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(220, 20, 60, 0.4);
+}
+
+.badgeDiscount {
+  font: 800 1rem/1 var(--font-display);
+}
+
+.badgeText {
+  font: 500 0.6rem/1 var(--font-body);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ═══ RESPONSIVE ═══ */
+@media (max-width: 960px) {
+  .wrapper {
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+    text-align: center;
+    padding-top: calc(var(--header-height) + 2rem);
     padding-bottom: var(--space-2xl);
   }
 
+  .hero {
+    min-height: auto;
+    margin-top: calc(-1 * (var(--header-height) + 1.5rem));
+  }
+
+  .textCol {
+    align-items: center;
+    order: 2;
+  }
+
+  .subtitle {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .imageCol {
+    order: 1;
+  }
+
+  .productImage {
+    max-width: 320px;
+  }
+
+  .actions {
+    justify-content: center;
+  }
+
+  .trustPills {
+    justify-content: center;
+  }
+
+  .countdown {
+    align-items: center;
+  }
+
+  .heading {
+    font-size: clamp(2.2rem, 8vw, 3.5rem);
+  }
+}
+
+@media (max-width: 480px) {
   .actions {
     flex-direction: column;
+    width: 100%;
+  }
+
+  .actions .btn {
+    width: 100%;
+  }
+
+  .productImage {
+    max-width: 260px;
+  }
+
+  .floatingBadge {
+    width: 52px;
+    height: 52px;
+  }
+
+  .badgeDiscount {
+    font-size: 0.85rem;
   }
 }

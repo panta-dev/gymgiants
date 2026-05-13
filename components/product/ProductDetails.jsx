@@ -5,6 +5,8 @@ import { motion, AnimatePresence } from 'framer-motion';
 import ImageGallery from './ImageGallery';
 import SizeSelector from './SizeSelector';
 import ColorSelector from './ColorSelector';
+import ProductTabs from './ProductTabs';
+import StickyBuyBar from './StickyBuyBar';
 import { useCart } from '../cart/CartContext';
 import { formatPrice } from '../../lib/utils';
 import styles from './ProductDetails.module.css';
@@ -82,7 +84,8 @@ export default function ProductDetails({ product }) {
           <SizeSelector sizes={product.sizes} selectedSize={size} onSelect={setSize} />
         </div>
         
-        <div className={styles.actions}>
+        {/* data-buy-buttons is used by StickyBuyBar IntersectionObserver */}
+        <div className={styles.actions} data-buy-buttons>
           <button 
             className={`btn btn--secondary btn--full btn--lg ${added ? styles.btnSuccess : ''}`} 
             onClick={handleAddToCart}
@@ -137,11 +140,11 @@ export default function ProductDetails({ product }) {
           </div>
         </div>
         
-        <div className={styles.description}>
-          <h3>Descrição</h3>
-          <p>{product.description}</p>
-        </div>
+        <ProductTabs product={product} />
       </div>
+
+      {/* Sticky buy bar for mobile */}
+      <StickyBuyBar product={product} size={size} color={color} onBuy={handleBuyNow} />
     </div>
   );
 }

@@ -1,7 +1,7 @@
 {
   "products": [
     {
-      "id": "camiseta-naruto-minato-giants",
+      "id": "44928262",
       "slug": "camiseta-naruto-minato-giants",
       "name": "Camiseta Naruto-Minato",
       "fullName": "Camiseta Naruto-Minato Giants",
@@ -29,7 +29,9 @@
           "sku": "GGNM00-2",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/minato.jpg"
+          "image": "/images/products/minato.jpg",
+          "yampiSkuId": 297917183,
+          "yampiSkuCode": "D6NPZE6PT"
         },
         {
           "color": "branco",
@@ -37,7 +39,9 @@
           "sku": "GGNM00-3",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/minato.jpg"
+          "image": "/images/products/minato.jpg",
+          "yampiSkuId": 297917185,
+          "yampiSkuCode": "VAMV6TKCJ"
         },
         {
           "color": "branco",
@@ -45,7 +49,9 @@
           "sku": "GGNM00-4",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/minato.jpg"
+          "image": "/images/products/minato.jpg",
+          "yampiSkuId": 297917186,
+          "yampiSkuCode": "CWY59FBGX"
         }
       ],
       "isNew": true,
@@ -54,7 +60,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-lua-superior-1-giants",
+      "id": "44928263",
       "slug": "camiseta-lua-superior-1-giants",
       "name": "Camiseta Lua Superior 1",
       "fullName": "Camiseta Lua Superior 1 Giants",
@@ -82,7 +88,9 @@
           "sku": "GGLS101",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/kokushibou.jpg"
+          "image": "/images/products/kokushibou.jpg",
+          "yampiSkuId": 297917193,
+          "yampiSkuCode": "GWX5SYZH6"
         },
         {
           "color": "preto",
@@ -90,7 +98,9 @@
           "sku": "GGLS102",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/kokushibou.jpg"
+          "image": "/images/products/kokushibou.jpg",
+          "yampiSkuId": 297917194,
+          "yampiSkuCode": "SGKZSAZCB"
         },
         {
           "color": "preto",
@@ -98,7 +108,9 @@
           "sku": "GGLS103",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/kokushibou.jpg"
+          "image": "/images/products/kokushibou.jpg",
+          "yampiSkuId": 297917195,
+          "yampiSkuCode": "XBDESMJXR"
         }
       ],
       "isNew": true,
@@ -107,7 +119,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-lua-superior-giants",
+      "id": "44928264",
       "slug": "camiseta-lua-superior-giants",
       "name": "Camiseta Lua Superior",
       "fullName": "Camiseta Lua Superior Giants",
@@ -135,7 +147,9 @@
           "sku": "GGLS00-2",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/luasuperior.jpg"
+          "image": "/images/products/luasuperior.jpg",
+          "yampiSkuId": 297917204,
+          "yampiSkuCode": "2XT32C5QQ"
         },
         {
           "color": "preto",
@@ -143,7 +157,9 @@
           "sku": "GGLS00-3",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/luasuperior.jpg"
+          "image": "/images/products/luasuperior.jpg",
+          "yampiSkuId": 297917203,
+          "yampiSkuCode": "T7AA4GY79"
         },
         {
           "color": "preto",
@@ -151,7 +167,9 @@
           "sku": "GGLS00-4",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/luasuperior.jpg"
+          "image": "/images/products/luasuperior.jpg",
+          "yampiSkuId": 297917205,
+          "yampiSkuCode": "CU2PXRVEX"
         }
       ],
       "isNew": false,
@@ -160,7 +178,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-megumi-giants",
+      "id": "44928265",
       "slug": "camiseta-megumi-giants",
       "name": "Camiseta Megumi",
       "fullName": "Camiseta Megumi Giants",
@@ -188,7 +206,9 @@
           "sku": "GGM02",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/mahoraga.jpg"
+          "image": "/images/products/mahoraga.jpg",
+          "yampiSkuId": 297917262,
+          "yampiSkuCode": "JQXWWF4PF"
         },
         {
           "color": "preto",
@@ -196,7 +216,9 @@
           "sku": "GGM03",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/mahoraga.jpg"
+          "image": "/images/products/mahoraga.jpg",
+          "yampiSkuId": 297917260,
+          "yampiSkuCode": "ZZLSBSSRA"
         },
         {
           "color": "preto",
@@ -204,7 +226,9 @@
           "sku": "GGM04",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/mahoraga.jpg"
+          "image": "/images/products/mahoraga.jpg",
+          "yampiSkuId": 297917263,
+          "yampiSkuCode": "2SQLXCWEH"
         }
       ],
       "isNew": false,
@@ -213,7 +237,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-toji-zenin-giants",
+      "id": "44928266",
       "slug": "camiseta-toji-zenin-giants",
       "name": "Camiseta Toji Zen'in",
       "fullName": "Camiseta Toji Zen'in Giants",
@@ -241,7 +265,9 @@
           "sku": "GGTZ00-2",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/tojifushi.jpg"
+          "image": "/images/products/tojifushi.jpg",
+          "yampiSkuId": 297917273,
+          "yampiSkuCode": "GZSD48KSG"
         },
         {
           "color": "branco",
@@ -249,7 +275,9 @@
           "sku": "GGTZ00-3",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/tojifushi.jpg"
+          "image": "/images/products/tojifushi.jpg",
+          "yampiSkuId": 297917275,
+          "yampiSkuCode": "3K8KRQDPU"
         },
         {
           "color": "branco",
@@ -257,7 +285,9 @@
           "sku": "GGTZ00-4",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/tojifushi.jpg"
+          "image": "/images/products/tojifushi.jpg",
+          "yampiSkuId": 297917274,
+          "yampiSkuCode": "RKHRX5W7R"
         }
       ],
       "isNew": false,
@@ -266,8 +296,8 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-maki",
-      "slug": "camiseta-maki",
+      "id": "44928267",
+      "slug": "camiseta-maki-giants",
       "name": "Camiseta Maki",
       "fullName": "Camiseta Maki Giants",
       "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
@@ -294,7 +324,9 @@
           "sku": "GGM00-2",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/maki.jpg"
+          "image": "/images/products/maki.jpg",
+          "yampiSkuId": 297917285,
+          "yampiSkuCode": "T9RZETMKR"
         },
         {
           "color": "branco",
@@ -302,7 +334,9 @@
           "sku": "GGM00-3",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/maki.jpg"
+          "image": "/images/products/maki.jpg",
+          "yampiSkuId": 297917284,
+          "yampiSkuCode": "PH7P3K8KR"
         },
         {
           "color": "branco",
@@ -310,7 +344,9 @@
           "sku": "GGM00-4",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/maki.jpg"
+          "image": "/images/products/maki.jpg",
+          "yampiSkuId": 297917283,
+          "yampiSkuCode": "Q678HLJ8L"
         }
       ],
       "isNew": false,
@@ -319,8 +355,8 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-inosuke",
-      "slug": "camiseta-inosuke",
+      "id": "44928268",
+      "slug": "camiseta-inosuke-giants",
       "name": "Camiseta Inosuke",
       "fullName": "Camiseta Inosuke Giants",
       "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
@@ -347,7 +383,9 @@
           "sku": "GGI00-2",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/inosuke_84147244-5c98-42d5-92b3-01ec01370db4.jpg"
+          "image": "/images/products/inosuke_84147244-5c98-42d5-92b3-01ec01370db4.jpg",
+          "yampiSkuId": 297917374,
+          "yampiSkuCode": "QN7TQNUHQ"
         },
         {
           "color": "preto",
@@ -355,7 +393,9 @@
           "sku": "GGI00-3",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/inosuke_84147244-5c98-42d5-92b3-01ec01370db4.jpg"
+          "image": "/images/products/inosuke_84147244-5c98-42d5-92b3-01ec01370db4.jpg",
+          "yampiSkuId": 297917375,
+          "yampiSkuCode": "Z4WQ9U5JA"
         },
         {
           "color": "preto",
@@ -363,7 +403,9 @@
           "sku": "GGI00-4",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/inosuke_84147244-5c98-42d5-92b3-01ec01370db4.jpg"
+          "image": "/images/products/inosuke_84147244-5c98-42d5-92b3-01ec01370db4.jpg",
+          "yampiSkuId": 297917376,
+          "yampiSkuCode": "MAGXFNS7D"
         }
       ],
       "isNew": false,
@@ -372,7 +414,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-fusao-vegeta-giants",
+      "id": "44928269",
       "slug": "camiseta-fusao-vegeta-giants",
       "name": "Camiseta Fusão Vegeta",
       "fullName": "Camiseta Fusão Vegeta Giants",
@@ -400,7 +442,9 @@
           "sku": "GGFV00-2",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/vegetafusao.jpg"
+          "image": "/images/products/vegetafusao.jpg",
+          "yampiSkuId": 297917457,
+          "yampiSkuCode": "BNRPAAWXW"
         },
         {
           "color": "preto",
@@ -408,7 +452,9 @@
           "sku": "GGFV00-3",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/vegetafusao.jpg"
+          "image": "/images/products/vegetafusao.jpg",
+          "yampiSkuId": 297917459,
+          "yampiSkuCode": "ZMPG2JX97"
         },
         {
           "color": "preto",
@@ -416,7 +462,9 @@
           "sku": "GGFV00-4",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/vegetafusao.jpg"
+          "image": "/images/products/vegetafusao.jpg",
+          "yampiSkuId": 297917458,
+          "yampiSkuCode": "YZHQF7H22"
         }
       ],
       "isNew": false,
@@ -425,7 +473,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-fusao-goku-giants",
+      "id": "44928270",
       "slug": "camiseta-fusao-goku-giants",
       "name": "Camiseta Fusão Goku",
       "fullName": "Camiseta Fusão Goku Giants",
@@ -453,7 +501,9 @@
           "sku": "GGFG00-2",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/gokufusao.jpg"
+          "image": "/images/products/gokufusao.jpg",
+          "yampiSkuId": 297917468,
+          "yampiSkuCode": "NR3YN89FM"
         },
         {
           "color": "branco",
@@ -461,7 +511,9 @@
           "sku": "GGFG00-3",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/gokufusao.jpg"
+          "image": "/images/products/gokufusao.jpg",
+          "yampiSkuId": 297917466,
+          "yampiSkuCode": "V4C8PJ8CW"
         },
         {
           "color": "branco",
@@ -469,7 +521,9 @@
           "sku": "GGFG00-4",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/gokufusao.jpg"
+          "image": "/images/products/gokufusao.jpg",
+          "yampiSkuId": 297917467,
+          "yampiSkuCode": "AKHSC7U49"
         }
       ],
       "isNew": false,
@@ -478,7 +532,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-vegeta-suco-giants",
+      "id": "44928271",
       "slug": "camiseta-vegeta-suco-giants",
       "name": "Camiseta Vegeta Suco",
       "fullName": "Camiseta Vegeta Suco Giants",
@@ -506,7 +560,9 @@
           "sku": "",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/vegetasuco.jpg"
+          "image": "/images/products/vegetasuco.jpg",
+          "yampiSkuId": 297917504,
+          "yampiSkuCode": "MV3DNY32M"
         },
         {
           "color": "branco",
@@ -514,7 +570,9 @@
           "sku": "",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/vegetasuco.jpg"
+          "image": "/images/products/vegetasuco.jpg",
+          "yampiSkuId": 297917505,
+          "yampiSkuCode": "TFH6KV3ZA"
         },
         {
           "color": "branco",
@@ -522,7 +580,9 @@
           "sku": "",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/vegetasuco.jpg"
+          "image": "/images/products/vegetasuco.jpg",
+          "yampiSkuId": 297917503,
+          "yampiSkuCode": "YUYMMSDP7"
         }
       ],
       "isNew": false,
@@ -531,7 +591,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-lendario-saiyajin-giants",
+      "id": "44928272",
       "slug": "camiseta-lendario-saiyajin-giants",
       "name": "Camiseta Lendario Saiyajin",
       "fullName": "Camiseta Lendario Saiyajin Giants",
@@ -559,7 +619,9 @@
           "sku": "GGLS00-2",
           "price": 109.9,
           "compareAtPrice": 0,
-          "image": "/images/products/lendariosaiajyn.jpg"
+          "image": "/images/products/lendariosaiajyn.jpg",
+          "yampiSkuId": 297917769,
+          "yampiSkuCode": "DRJS5QSHU"
         },
         {
           "color": "preto",
@@ -567,7 +629,9 @@
           "sku": "GGLS00-3",
           "price": 109.9,
           "compareAtPrice": 0,
-          "image": "/images/products/lendariosaiajyn.jpg"
+          "image": "/images/products/lendariosaiajyn.jpg",
+          "yampiSkuId": 297917767,
+          "yampiSkuCode": "PXS29VQKE"
         },
         {
           "color": "preto",
@@ -575,7 +639,9 @@
           "sku": "GGLS00-4",
           "price": 109.9,
           "compareAtPrice": 0,
-          "image": "/images/products/lendariosaiajyn.jpg"
+          "image": "/images/products/lendariosaiajyn.jpg",
+          "yampiSkuId": 297917766,
+          "yampiSkuCode": "QD3N72NTG"
         }
       ],
       "isNew": false,
@@ -584,8 +650,8 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-majin-vegeta",
-      "slug": "camiseta-majin-vegeta",
+      "id": "44928273",
+      "slug": "camiseta-majin-vegeta-giants",
       "name": "Camiseta Majin Vegeta",
       "fullName": "Camiseta Majin Vegeta Giants",
       "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
@@ -612,7 +678,9 @@
           "sku": "GGMV00-2",
           "price": 109.9,
           "compareAtPrice": 0,
-          "image": "/images/products/majinvegeta.jpg"
+          "image": "/images/products/majinvegeta.jpg",
+          "yampiSkuId": 297918001,
+          "yampiSkuCode": "65G27EFDH"
         },
         {
           "color": "preto",
@@ -620,7 +688,9 @@
           "sku": "GGMV00-3",
           "price": 109.9,
           "compareAtPrice": 0,
-          "image": "/images/products/majinvegeta.jpg"
+          "image": "/images/products/majinvegeta.jpg",
+          "yampiSkuId": 297918003,
+          "yampiSkuCode": "CDY4JARLB"
         },
         {
           "color": "preto",
@@ -628,7 +698,9 @@
           "sku": "GGMV00-4",
           "price": 109.9,
           "compareAtPrice": 0,
-          "image": "/images/products/majinvegeta.jpg"
+          "image": "/images/products/majinvegeta.jpg",
+          "yampiSkuId": 297918004,
+          "yampiSkuCode": "8KDBHBSEQ"
         }
       ],
       "isNew": false,
@@ -637,7 +709,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-broly-giants",
+      "id": "44928274",
       "slug": "camiseta-broly-giants",
       "name": "Camiseta Broly",
       "fullName": "Camiseta Broly Giants",
@@ -665,7 +737,9 @@
           "sku": "GGB002",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/broly.jpg"
+          "image": "/images/products/broly.jpg",
+          "yampiSkuId": 297918022,
+          "yampiSkuCode": "C67BA2ZLX"
         },
         {
           "color": "preto",
@@ -673,7 +747,9 @@
           "sku": "GGB003",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/broly.jpg"
+          "image": "/images/products/broly.jpg",
+          "yampiSkuId": 297918021,
+          "yampiSkuCode": "AEZ5XKNXK"
         },
         {
           "color": "preto",
@@ -681,7 +757,9 @@
           "sku": "GGB004",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/broly.jpg"
+          "image": "/images/products/broly.jpg",
+          "yampiSkuId": 297918024,
+          "yampiSkuCode": "5HMKMSLSJ"
         }
       ],
       "isNew": false,
@@ -690,7 +768,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-vegeta-giants",
+      "id": "44928276",
       "slug": "camiseta-vegeta-giants",
       "name": "Camiseta Vegeta",
       "fullName": "Camiseta Vegeta Giants",
@@ -718,7 +796,9 @@
           "sku": "GGV02",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/vegeta.jpg"
+          "image": "/images/products/vegeta.jpg",
+          "yampiSkuId": 297918240,
+          "yampiSkuCode": "5GYUWBUTW"
         },
         {
           "color": "preto",
@@ -726,7 +806,9 @@
           "sku": "GGV03",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/vegeta.jpg"
+          "image": "/images/products/vegeta.jpg",
+          "yampiSkuId": 297918241,
+          "yampiSkuCode": "BGVLYLYJE"
         },
         {
           "color": "preto",
@@ -734,7 +816,9 @@
           "sku": "GGV04",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/vegeta.jpg"
+          "image": "/images/products/vegeta.jpg",
+          "yampiSkuId": 297918242,
+          "yampiSkuCode": "DYH4DZFJ5"
         }
       ],
       "isNew": false,
@@ -743,7 +827,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-rengoku-giants",
+      "id": "44928277",
       "slug": "camiseta-rengoku-giants",
       "name": "Camiseta Rengoku",
       "fullName": "Camiseta Rengoku Giants",
@@ -771,7 +855,9 @@
           "sku": "GGR00-2",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/rengoku.jpg"
+          "image": "/images/products/rengoku.jpg",
+          "yampiSkuId": 297919227,
+          "yampiSkuCode": "YY94RV4XL"
         },
         {
           "color": "preto",
@@ -779,7 +865,9 @@
           "sku": "GGR00-3",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/rengoku.jpg"
+          "image": "/images/products/rengoku.jpg",
+          "yampiSkuId": 297919224,
+          "yampiSkuCode": "CRC62STZT"
         },
         {
           "color": "preto",
@@ -787,7 +875,9 @@
           "sku": "GGR00-4",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/rengoku.jpg"
+          "image": "/images/products/rengoku.jpg",
+          "yampiSkuId": 297919226,
+          "yampiSkuCode": "NJ83EJJ4F"
         }
       ],
       "isNew": false,
@@ -796,8 +886,8 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-uchiha-itachi",
-      "slug": "camiseta-uchiha-itachi",
+      "id": "44928280",
+      "slug": "camiseta-uchiha-itachi-giants",
       "name": "Camiseta Uchiha Itachi",
       "fullName": "Camiseta Uchiha Itachi Giants",
       "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
@@ -824,7 +914,9 @@
           "sku": "GGUI00-2",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/itachi.jpg"
+          "image": "/images/products/itachi.jpg",
+          "yampiSkuId": 297919352,
+          "yampiSkuCode": "8JNKN9TYR"
         },
         {
           "color": "preto",
@@ -832,7 +924,9 @@
           "sku": "GGUI00-3",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/itachi.jpg"
+          "image": "/images/products/itachi.jpg",
+          "yampiSkuId": 297919353,
+          "yampiSkuCode": "E7T8D4YW8"
         },
         {
           "color": "preto",
@@ -840,7 +934,9 @@
           "sku": "GGUI00-4",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/itachi.jpg"
+          "image": "/images/products/itachi.jpg",
+          "yampiSkuId": 297919351,
+          "yampiSkuCode": "JVS46Y9WV"
         }
       ],
       "isNew": false,
@@ -849,8 +945,8 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-demon-giants",
-      "slug": "camiseta-demon-giants",
+      "id": "44928281",
+      "slug": "camiseta-kokushibo-giants",
       "name": "Camiseta Kokushibo",
       "fullName": "Camiseta Kokushibo Giants",
       "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
@@ -877,7 +973,9 @@
           "sku": "GGD00-2",
           "price": 109.9,
           "compareAtPrice": 119.9,
-          "image": "/images/products/kokushibou.jpg"
+          "image": "/images/products/kokushibou.jpg",
+          "yampiSkuId": 297917035,
+          "yampiSkuCode": "RTEH7ARP4"
         },
         {
           "color": "preto",
@@ -885,7 +983,9 @@
           "sku": "GGD00-3",
           "price": 109.9,
           "compareAtPrice": 119.9,
-          "image": "/images/products/kokushibou.jpg"
+          "image": "/images/products/kokushibou.jpg",
+          "yampiSkuId": 297917033,
+          "yampiSkuCode": "SVCEKVFXD"
         },
         {
           "color": "preto",
@@ -893,7 +993,9 @@
           "sku": "GGD00-4",
           "price": 109.9,
           "compareAtPrice": 119.9,
-          "image": "/images/products/kokushibou.jpg"
+          "image": "/images/products/kokushibou.jpg",
+          "yampiSkuId": 297917034,
+          "yampiSkuCode": "LD2NAVCUA"
         }
       ],
       "isNew": false,
@@ -902,7 +1004,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-aesthetic-giants",
+      "id": "44928282",
       "slug": "camiseta-aesthetic-giants",
       "name": "Camiseta Aesthetic",
       "fullName": "Camiseta Aesthetic Giants",
@@ -930,7 +1032,9 @@
           "sku": "GGA00-2",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/zyzz.jpg"
+          "image": "/images/products/zyzz.jpg",
+          "yampiSkuId": 297919356,
+          "yampiSkuCode": "EX72DXREW"
         },
         {
           "color": "branco",
@@ -938,7 +1042,9 @@
           "sku": "GGA00-3",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/zyzz.jpg"
+          "image": "/images/products/zyzz.jpg",
+          "yampiSkuId": 297919357,
+          "yampiSkuCode": "LKJ87PAU8"
         },
         {
           "color": "branco",
@@ -946,7 +1052,9 @@
           "sku": "GGA00-4",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/zyzz.jpg"
+          "image": "/images/products/zyzz.jpg",
+          "yampiSkuId": 297919358,
+          "yampiSkuCode": "9H8YN9WVG"
         }
       ],
       "isNew": false,
@@ -955,8 +1063,8 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-gojo-satoru",
-      "slug": "camiseta-gojo-satoru",
+      "id": "44928283",
+      "slug": "camiseta-gojo-satoru-giants",
       "name": "Camiseta Gojo Satoru",
       "fullName": "Camiseta Gojo Satoru Giants",
       "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
@@ -983,7 +1091,9 @@
           "sku": "GGGS00-2",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/gojoou.jpg"
+          "image": "/images/products/gojoou.jpg",
+          "yampiSkuId": 297919384,
+          "yampiSkuCode": "2FA2CEM76"
         },
         {
           "color": "preto",
@@ -991,7 +1101,9 @@
           "sku": "GGGS00-3",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/gojoou.jpg"
+          "image": "/images/products/gojoou.jpg",
+          "yampiSkuId": 297919382,
+          "yampiSkuCode": "MK3LQD3S3"
         },
         {
           "color": "preto",
@@ -999,7 +1111,9 @@
           "sku": "GGGS00-4",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/gojoou.jpg"
+          "image": "/images/products/gojoou.jpg",
+          "yampiSkuId": 297919385,
+          "yampiSkuCode": "HTHL7W3EU"
         }
       ],
       "isNew": false,
@@ -1008,7 +1122,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-itachi-giants",
+      "id": "44928284",
       "slug": "camiseta-itachi-giants",
       "name": "Camiseta Itachi",
       "fullName": "Camiseta Itachi Giants",
@@ -1036,7 +1150,9 @@
           "sku": "GGI00-2",
           "price": 109.9,
           "compareAtPrice": 119.9,
-          "image": "/images/products/itachisi.jpg"
+          "image": "/images/products/itachisi.jpg",
+          "yampiSkuId": 297919404,
+          "yampiSkuCode": "SALPDCB9B"
         },
         {
           "color": "preto",
@@ -1044,7 +1160,9 @@
           "sku": "GGI00-3",
           "price": 109.9,
           "compareAtPrice": 119.9,
-          "image": "/images/products/itachisi.jpg"
+          "image": "/images/products/itachisi.jpg",
+          "yampiSkuId": 297919406,
+          "yampiSkuCode": "HFEZSW2T9"
         },
         {
           "color": "preto",
@@ -1052,7 +1170,9 @@
           "sku": "GGI00-4",
           "price": 109.9,
           "compareAtPrice": 119.9,
-          "image": "/images/products/itachisi.jpg"
+          "image": "/images/products/itachisi.jpg",
+          "yampiSkuId": 297919405,
+          "yampiSkuCode": "2F8BNQGMN"
         }
       ],
       "isNew": false,
@@ -1061,7 +1181,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-choso-giants",
+      "id": "44928285",
       "slug": "camiseta-choso-giants",
       "name": "Camiseta Choso",
       "fullName": "Camiseta Choso Giants",
@@ -1089,7 +1209,9 @@
           "sku": "GGC00-2",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/choso.jpg"
+          "image": "/images/products/choso.jpg",
+          "yampiSkuId": 297919438,
+          "yampiSkuCode": "2APKFMQFR"
         },
         {
           "color": "branco",
@@ -1097,7 +1219,9 @@
           "sku": "GGC00-3",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/choso.jpg"
+          "image": "/images/products/choso.jpg",
+          "yampiSkuId": 297919439,
+          "yampiSkuCode": "JQBD6F28M"
         },
         {
           "color": "branco",
@@ -1105,7 +1229,9 @@
           "sku": "GGC00-4",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/choso.jpg"
+          "image": "/images/products/choso.jpg",
+          "yampiSkuId": 297919440,
+          "yampiSkuCode": "7L6LMHSUW"
         }
       ],
       "isNew": true,
@@ -1114,8 +1240,8 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-trenbonizado-giants",
-      "slug": "camiseta-trenbonizado-giants",
+      "id": "44928286",
+      "slug": "camiseta-trembonizado-giants",
       "name": "Camiseta Trembonizado",
       "fullName": "Camiseta Trembonizado Giants",
       "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
@@ -1144,7 +1270,9 @@
           "sku": "GGT02",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/trembo.jpg"
+          "image": "/images/products/trembo.jpg",
+          "yampiSkuId": 297919457,
+          "yampiSkuCode": "LCNSR2VXE"
         },
         {
           "color": "branco",
@@ -1152,7 +1280,9 @@
           "sku": "GGT03",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/trembo.jpg"
+          "image": "/images/products/trembo.jpg",
+          "yampiSkuId": 297919455,
+          "yampiSkuCode": "DBTANUDZZ"
         },
         {
           "color": "branco",
@@ -1160,7 +1290,9 @@
           "sku": "GGT04",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/trembo.jpg"
+          "image": "/images/products/trembo.jpg",
+          "yampiSkuId": 297919456,
+          "yampiSkuCode": "2KWFXBHTV"
         },
         {
           "color": "preto",
@@ -1168,7 +1300,9 @@
           "sku": "",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/trembo.jpg"
+          "image": "/images/products/trembo.jpg",
+          "yampiSkuId": 297919458,
+          "yampiSkuCode": "LHZE4NJCP"
         },
         {
           "color": "preto",
@@ -1176,7 +1310,9 @@
           "sku": "",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/trembo.jpg"
+          "image": "/images/products/trembo.jpg",
+          "yampiSkuId": 297919457,
+          "yampiSkuCode": "LCNSR2VXE"
         },
         {
           "color": "preto",
@@ -1184,7 +1320,9 @@
           "sku": "",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/trembo.jpg"
+          "image": "/images/products/trembo.jpg",
+          "yampiSkuId": 297919455,
+          "yampiSkuCode": "DBTANUDZZ"
         },
         {
           "color": "preto",
@@ -1192,7 +1330,9 @@
           "sku": "",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/trembo.jpg"
+          "image": "/images/products/trembo.jpg",
+          "yampiSkuId": 297919456,
+          "yampiSkuCode": "2KWFXBHTV"
         }
       ],
       "isNew": false,
@@ -1201,7 +1341,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-toji-giants",
+      "id": "44928287",
       "slug": "camiseta-toji-giants",
       "name": "Camiseta Toji",
       "fullName": "Camiseta Toji Giants",
@@ -1229,7 +1369,9 @@
           "sku": "GGT00-2",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/toji.jpg"
+          "image": "/images/products/toji.jpg",
+          "yampiSkuId": 297919466,
+          "yampiSkuCode": "R96PZJHJB"
         },
         {
           "color": "preto",
@@ -1237,7 +1379,9 @@
           "sku": "GGT00-3",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/toji.jpg"
+          "image": "/images/products/toji.jpg",
+          "yampiSkuId": 297919464,
+          "yampiSkuCode": "9HDWA9K9B"
         },
         {
           "color": "preto",
@@ -1245,7 +1389,9 @@
           "sku": "GGT00-4",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/toji.jpg"
+          "image": "/images/products/toji.jpg",
+          "yampiSkuId": 297919467,
+          "yampiSkuCode": "QWNGPLMCY"
         }
       ],
       "isNew": false,
@@ -1254,7 +1400,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-boo-giants",
+      "id": "44928288",
       "slug": "camiseta-boo-giants",
       "name": "Camiseta Boo",
       "fullName": "Camiseta Boo Giants",
@@ -1282,7 +1428,9 @@
           "sku": "GGB00-2",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/boo.jpg"
+          "image": "/images/products/boo.jpg",
+          "yampiSkuId": 297919477,
+          "yampiSkuCode": "U6C25K6NR"
         },
         {
           "color": "branco",
@@ -1290,7 +1438,9 @@
           "sku": "GGB00-3",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/boo.jpg"
+          "image": "/images/products/boo.jpg",
+          "yampiSkuId": 297919476,
+          "yampiSkuCode": "27HHPWH5N"
         },
         {
           "color": "branco",
@@ -1298,7 +1448,9 @@
           "sku": "GGB00-4",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/boo.jpg"
+          "image": "/images/products/boo.jpg",
+          "yampiSkuId": 297919478,
+          "yampiSkuCode": "VDG7TU2Q3"
         }
       ],
       "isNew": false,
@@ -1307,8 +1459,8 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-infinito-gojo",
-      "slug": "camiseta-infinito-gojo",
+      "id": "44928289",
+      "slug": "camiseta-infinito-gojo-giants",
       "name": "Camiseta Infinito Gojo",
       "fullName": "Camiseta Infinito Gojo Giants",
       "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
@@ -1335,7 +1487,9 @@
           "sku": "GGIG00-2",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/infinito.jpg"
+          "image": "/images/products/infinito.jpg",
+          "yampiSkuId": 297919485,
+          "yampiSkuCode": "9XFN3U9FF"
         },
         {
           "color": "branco",
@@ -1343,7 +1497,9 @@
           "sku": "GGIG00-3",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/infinito.jpg"
+          "image": "/images/products/infinito.jpg",
+          "yampiSkuId": 297919487,
+          "yampiSkuCode": "4H2X9PLFB"
         },
         {
           "color": "branco",
@@ -1351,7 +1507,9 @@
           "sku": "GGIG00-4",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/infinito.jpg"
+          "image": "/images/products/infinito.jpg",
+          "yampiSkuId": 297919486,
+          "yampiSkuCode": "VPCMVT42V"
         }
       ],
       "isNew": true,
@@ -1360,7 +1518,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-florzinha-giants",
+      "id": "44928290",
       "slug": "camiseta-florzinha-giants",
       "name": "Camiseta Florzinha",
       "fullName": "Camiseta Florzinha Giants",
@@ -1388,7 +1546,9 @@
           "sku": "GGF00-2",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/florzinha.jpg"
+          "image": "/images/products/florzinha.jpg",
+          "yampiSkuId": 297919516,
+          "yampiSkuCode": "HG233Q5XA"
         },
         {
           "color": "preto",
@@ -1396,7 +1556,9 @@
           "sku": "GGF00-3",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/florzinha.jpg"
+          "image": "/images/products/florzinha.jpg",
+          "yampiSkuId": 297919517,
+          "yampiSkuCode": "CYNWUDAVV"
         },
         {
           "color": "preto",
@@ -1404,7 +1566,9 @@
           "sku": "GGF00-4",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/florzinha.jpg"
+          "image": "/images/products/florzinha.jpg",
+          "yampiSkuId": 297919515,
+          "yampiSkuCode": "L2ZGAC98U"
         }
       ],
       "isNew": false,
@@ -1413,7 +1577,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-lindinha-giants",
+      "id": "44928291",
       "slug": "camiseta-lindinha-giants",
       "name": "Camiseta Lindinha",
       "fullName": "Camiseta Lindinha Giants",
@@ -1441,7 +1605,9 @@
           "sku": "GGL00-2",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/lindinha.jpg"
+          "image": "/images/products/lindinha.jpg",
+          "yampiSkuId": 297919532,
+          "yampiSkuCode": "B2QZUXEGG"
         },
         {
           "color": "preto",
@@ -1449,7 +1615,9 @@
           "sku": "GGL00-3",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/lindinha.jpg"
+          "image": "/images/products/lindinha.jpg",
+          "yampiSkuId": 297919534,
+          "yampiSkuCode": "SDWYJG3BM"
         },
         {
           "color": "preto",
@@ -1457,7 +1625,9 @@
           "sku": "GGL00-4",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/lindinha.jpg"
+          "image": "/images/products/lindinha.jpg",
+          "yampiSkuId": 297919533,
+          "yampiSkuCode": "YD4P46GG7"
         }
       ],
       "isNew": false,
@@ -1466,7 +1636,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-docinho-giants",
+      "id": "44928292",
       "slug": "camiseta-docinho-giants",
       "name": "Camiseta Docinho",
       "fullName": "Camiseta Docinho Giants",
@@ -1494,7 +1664,9 @@
           "sku": "",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/docinho.jpg"
+          "image": "/images/products/docinho.jpg",
+          "yampiSkuId": 297919549,
+          "yampiSkuCode": "VMWXR4Y39"
         },
         {
           "color": "preto",
@@ -1502,7 +1674,9 @@
           "sku": "",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/docinho.jpg"
+          "image": "/images/products/docinho.jpg",
+          "yampiSkuId": 297919550,
+          "yampiSkuCode": "QWH8LBM2P"
         },
         {
           "color": "preto",
@@ -1510,7 +1684,9 @@
           "sku": "",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/docinho.jpg"
+          "image": "/images/products/docinho.jpg",
+          "yampiSkuId": 297919551,
+          "yampiSkuCode": "UN4LAS99V"
         }
       ],
       "isNew": false,
@@ -1519,7 +1695,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-jesus-is-king-giants",
+      "id": "44928293",
       "slug": "camiseta-jesus-is-king-giants",
       "name": "Camiseta Jesus is King",
       "fullName": "Camiseta Jesus is King Giants",
@@ -1547,7 +1723,9 @@
           "sku": "GGJIK00-2",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/jesus.jpg"
+          "image": "/images/products/jesus.jpg",
+          "yampiSkuId": 297919556,
+          "yampiSkuCode": "4Q9YVJUVU"
         },
         {
           "color": "preto",
@@ -1555,7 +1733,9 @@
           "sku": "GGJIK00-3",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/jesus.jpg"
+          "image": "/images/products/jesus.jpg",
+          "yampiSkuId": 297919555,
+          "yampiSkuCode": "K2F8AU7WE"
         },
         {
           "color": "preto",
@@ -1563,7 +1743,9 @@
           "sku": "GGJIK00-4",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/jesus.jpg"
+          "image": "/images/products/jesus.jpg",
+          "yampiSkuId": 297919557,
+          "yampiSkuCode": "CLK8664T9"
         }
       ],
       "isNew": false,
@@ -1572,7 +1754,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-gym-rat-giants",
+      "id": "44928294",
       "slug": "camiseta-gym-rat-giants",
       "name": "Camiseta Gym Rat",
       "fullName": "Camiseta Gym Rat Giants",
@@ -1600,7 +1782,9 @@
           "sku": "",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/gymrat.jpg"
+          "image": "/images/products/gymrat.jpg",
+          "yampiSkuId": 297919563,
+          "yampiSkuCode": "ZBRPMX7E4"
         },
         {
           "color": "branco",
@@ -1608,7 +1792,9 @@
           "sku": "",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/gymrat.jpg"
+          "image": "/images/products/gymrat.jpg",
+          "yampiSkuId": 297919560,
+          "yampiSkuCode": "WGA2YLXCC"
         },
         {
           "color": "branco",
@@ -1616,7 +1802,9 @@
           "sku": "",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/gymrat.jpg"
+          "image": "/images/products/gymrat.jpg",
+          "yampiSkuId": 297919562,
+          "yampiSkuCode": "7N6NHGRMM"
         }
       ],
       "isNew": false,
@@ -1625,7 +1813,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-giants-blue",
+      "id": "44928295",
       "slug": "camiseta-giants-blue",
       "name": "Camiseta Blue",
       "fullName": "Camiseta Giants Blue",
@@ -1655,7 +1843,9 @@
           "sku": "GGGB00-2",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsazulclaro-branco.jpg"
+          "image": "/images/products/giantsazulclaro-branco.jpg",
+          "yampiSkuId": 297919573,
+          "yampiSkuCode": "29GKAKH5U"
         },
         {
           "color": "preto",
@@ -1663,7 +1853,9 @@
           "sku": "GGGB00-3",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsazulclaro-branco.jpg"
+          "image": "/images/products/giantsazulclaro-branco.jpg",
+          "yampiSkuId": 297919572,
+          "yampiSkuCode": "VWMCTY3CH"
         },
         {
           "color": "preto",
@@ -1671,7 +1863,9 @@
           "sku": "GGGB00-4",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsazulclaro-branco.jpg"
+          "image": "/images/products/giantsazulclaro-branco.jpg",
+          "yampiSkuId": 297919574,
+          "yampiSkuCode": "96SVQWYPC"
         },
         {
           "color": "branco",
@@ -1679,7 +1873,9 @@
           "sku": "GGGB00-5",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsazulclaro-branco.jpg"
+          "image": "/images/products/giantsazulclaro-branco.jpg",
+          "yampiSkuId": 297919575,
+          "yampiSkuCode": "SDYSEEMFR"
         },
         {
           "color": "branco",
@@ -1687,7 +1883,9 @@
           "sku": "GGGB00-6",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsazulclaro-branco.jpg"
+          "image": "/images/products/giantsazulclaro-branco.jpg",
+          "yampiSkuId": 297919573,
+          "yampiSkuCode": "29GKAKH5U"
         },
         {
           "color": "branco",
@@ -1695,7 +1893,9 @@
           "sku": "GGGB00-7",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsazulclaro-branco.jpg"
+          "image": "/images/products/giantsazulclaro-branco.jpg",
+          "yampiSkuId": 297919572,
+          "yampiSkuCode": "VWMCTY3CH"
         },
         {
           "color": "branco",
@@ -1703,7 +1903,9 @@
           "sku": "GGGB00-8",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsazulclaro-branco.jpg"
+          "image": "/images/products/giantsazulclaro-branco.jpg",
+          "yampiSkuId": 297919574,
+          "yampiSkuCode": "96SVQWYPC"
         }
       ],
       "isNew": false,
@@ -1712,7 +1914,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-giants-pink",
+      "id": "44928296",
       "slug": "camiseta-giants-pink",
       "name": "Camiseta Pink",
       "fullName": "Camiseta Giants Pink",
@@ -1742,7 +1944,9 @@
           "sku": "GGGP00-2",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg"
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
+          "yampiSkuId": 297919585,
+          "yampiSkuCode": "BF93Q2Z52"
         },
         {
           "color": "branco",
@@ -1750,7 +1954,9 @@
           "sku": "GGGP00-3",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg"
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
+          "yampiSkuId": 297919582,
+          "yampiSkuCode": "F8VAX5CVR"
         },
         {
           "color": "branco",
@@ -1758,7 +1964,9 @@
           "sku": "GGGP00-4",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg"
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
+          "yampiSkuId": 297919583,
+          "yampiSkuCode": "5U69G25KN"
         },
         {
           "color": "preto",
@@ -1766,7 +1974,9 @@
           "sku": "GGGP00-5",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg"
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
+          "yampiSkuId": 297919584,
+          "yampiSkuCode": "HUBCNZQD6"
         },
         {
           "color": "preto",
@@ -1774,7 +1984,9 @@
           "sku": "GGGP00-6",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg"
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
+          "yampiSkuId": 297919585,
+          "yampiSkuCode": "BF93Q2Z52"
         },
         {
           "color": "preto",
@@ -1782,7 +1994,9 @@
           "sku": "GGGP00-7",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg"
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
+          "yampiSkuId": 297919582,
+          "yampiSkuCode": "F8VAX5CVR"
         },
         {
           "color": "preto",
@@ -1790,7 +2004,9 @@
           "sku": "GGGP00-8",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg"
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
+          "yampiSkuId": 297919583,
+          "yampiSkuCode": "5U69G25KN"
         }
       ],
       "isNew": false,
@@ -1799,7 +2015,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-giants-white",
+      "id": "44928297",
       "slug": "camiseta-giants-white",
       "name": "Camiseta White",
       "fullName": "Camiseta Giants White",
@@ -1827,7 +2043,9 @@
           "sku": "GGGW00-2",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsbranco-preto.jpg"
+          "image": "/images/products/giantsbranco-preto.jpg",
+          "yampiSkuId": 297919595,
+          "yampiSkuCode": "3BT33RC2P"
         },
         {
           "color": "preto",
@@ -1835,7 +2053,9 @@
           "sku": "GGGW00-3",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsbranco-preto.jpg"
+          "image": "/images/products/giantsbranco-preto.jpg",
+          "yampiSkuId": 297919596,
+          "yampiSkuCode": "R87NSR29J"
         },
         {
           "color": "preto",
@@ -1843,7 +2063,9 @@
           "sku": "GGGW00-4",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsbranco-preto.jpg"
+          "image": "/images/products/giantsbranco-preto.jpg",
+          "yampiSkuId": 297919598,
+          "yampiSkuCode": "M4QWRXT2D"
         }
       ],
       "isNew": false,
@@ -1852,7 +2074,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-lince-black-giants",
+      "id": "44928298",
       "slug": "camiseta-lince-black-giants",
       "name": "Camiseta Lince Black",
       "fullName": "Camiseta Lince Black Giants",
@@ -1880,7 +2102,9 @@
           "sku": "GGLB00-2",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/gatopreto-branco.jpg"
+          "image": "/images/products/gatopreto-branco.jpg",
+          "yampiSkuId": 297919604,
+          "yampiSkuCode": "ZQGAJX4L9"
         },
         {
           "color": "branco",
@@ -1888,7 +2112,9 @@
           "sku": "GGLB00-3",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/gatopreto-branco.jpg"
+          "image": "/images/products/gatopreto-branco.jpg",
+          "yampiSkuId": 297919606,
+          "yampiSkuCode": "N45ALD8LQ"
         },
         {
           "color": "branco",
@@ -1896,7 +2122,9 @@
           "sku": "GGLB00-4",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/gatopreto-branco.jpg"
+          "image": "/images/products/gatopreto-branco.jpg",
+          "yampiSkuId": 297919603,
+          "yampiSkuCode": "DVQMVT4UJ"
         }
       ],
       "isNew": false,
@@ -1905,7 +2133,7 @@
       "gender": "Unissex"
     },
     {
-      "id": "camiseta-lince-white-giants",
+      "id": "44928299",
       "slug": "camiseta-lince-white-giants",
       "name": "Camiseta Lince White",
       "fullName": "Camiseta Lince White Giants",
@@ -1913,7 +2141,7 @@
       "price": 89.9,
       "compareAtPrice": 99.9,
       "colors": [
-        "preto"
+        "branco"
       ],
       "sizes": [
         "m",
@@ -1928,12 +2156,14 @@
       ],
       "variants": [
         {
-          "color": "preto",
+          "color": "branco",
           "size": "m",
           "sku": "GGLW00-2",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/gatobranco-preto.jpg"
+          "image": "/images/products/gatobranco-preto.jpg",
+          "yampiSkuId": 297919612,
+          "yampiSkuCode": "P7QCPYJL3"
         },
         {
           "color": "preto",
@@ -1941,7 +2171,9 @@
           "sku": "GGLW00-3",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/gatobranco-preto.jpg"
+          "image": "/images/products/gatobranco-preto.jpg",
+          "yampiSkuId": 297919610,
+          "yampiSkuCode": "ALGNRLM65"
         },
         {
           "color": "preto",
@@ -1949,13 +2181,185 @@
           "sku": "GGLW00-4",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/gatobranco-preto.jpg"
+          "image": "/images/products/gatobranco-preto.jpg",
+          "yampiSkuId": 297919611,
+          "yampiSkuCode": "VSRD2WU9Z"
         }
       ],
       "isNew": false,
       "isBestseller": false,
       "material": "Algodão Premium",
       "gender": "Unissex"
+    },
+    {
+      "id": "41786830",
+      "slug": "camiseta-giants-azul-florescente",
+      "name": "Giants Azul Florescente",
+      "fullName": "Camiseta Giants Azul Florescente",
+      "description": "Vista-se como um gigante. Camiseta Premium Conforto.",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "azul"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "essentials",
+      "images": [
+        "/images/products/giantsazulclaro-branco.jpg"
+      ],
+      "variants": [
+        {
+          "color": "azul",
+          "size": "m",
+          "sku": "",
+          "price": 99.9
+        },
+        {
+          "color": "azul",
+          "size": "g",
+          "sku": "",
+          "price": 99.9
+        },
+        {
+          "color": "azul",
+          "size": "gg",
+          "sku": "",
+          "price": 99.9
+        }
+      ]
+    },
+    {
+      "id": "41787027",
+      "slug": "camiseta-giants-preto",
+      "name": "Giants Preto",
+      "fullName": "Camiseta Giants Preto",
+      "description": "Vista-se como um gigante. Camiseta Premium Conforto.",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "essentials",
+      "images": [
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "",
+          "price": 99.9
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "",
+          "price": 99.9
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "",
+          "price": 99.9
+        }
+      ]
+    },
+    {
+      "id": "44928279",
+      "slug": "camiseta-berserk-giants",
+      "name": "Camiseta Berserk",
+      "fullName": "Camiseta Berserk Giants",
+      "description": "Encare seus desafios com a fúria de um guerreiro. Camiseta Premium Conforto para o seu treino mais intenso.",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "viral",
+      "images": [
+        "/images/products/costas.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "",
+          "price": 99.9,
+          "yampiSkuId": 297919345,
+          "yampiSkuCode": "CD9K92PQ3"
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "",
+          "price": 99.9,
+          "yampiSkuId": 297919342,
+          "yampiSkuCode": "GLWYGK4KA"
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "",
+          "price": 99.9,
+          "yampiSkuId": 297919344,
+          "yampiSkuCode": "4354T4M3Z"
+        }
+      ]
+    },
+    {
+      "id": "41787127",
+      "slug": "camiseta-sukuna",
+      "name": "Sukuna",
+      "fullName": "Camiseta Sukuna Jujutsu Kaisen",
+      "description": "O rei das maldições no seu treino.",
+      "price": 99.9,
+      "compareAtPrice": 109.9,
+      "colors": [
+        "preto"
+      ],
+      "sizes": [
+        "m",
+        "g",
+        "gg"
+      ],
+      "collection": "jujutsu-kaisen",
+      "images": [
+        "/images/products/mahoraga.jpg"
+      ],
+      "variants": [
+        {
+          "color": "preto",
+          "size": "m",
+          "sku": "",
+          "price": 99.9
+        },
+        {
+          "color": "preto",
+          "size": "g",
+          "sku": "",
+          "price": 99.9
+        },
+        {
+          "color": "preto",
+          "size": "gg",
+          "sku": "",
+          "price": 99.9
+        }
+      ]
     }
   ],
   "collections": [

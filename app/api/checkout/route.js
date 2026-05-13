@@ -1,75 +1,95 @@
 import { NextResponse } from 'next/server';
 
+const YAMPI_TOKEN = process.env.YAMPI_TOKEN;
+const YAMPI_SECRET = process.env.YAMPI_SECRET_KEY;
+const ALIAS = 'gym-giants';
+const BASE_URL = `https://api.dooki.com.br/v2/${ALIAS}`;
+
 export async function POST(request) {
   try {
     const { items } = await request.json();
 
     if (!items || items.length === 0) {
-      return NextResponse.json({ error: 'Cart is empty' }, { status: 400 });
+      return NextResponse.json({ error: 'Carrinho vazio' }, { status: 400 });
     }
 
-    const YAMPI_TOKEN = process.env.YAMPI_TOKEN;
-    const YAMPI_SECRET_KEY = process.env.YAMPI_SECRET_KEY;
+    // Build SKU array for the Payment Link API
+    const skus = [];
+    const missingSkus = [];
 
-    // Prepare data for Yampi API
-    // Note: In a real production scenario, you'd match your item.id with Yampi SKU/Variant ID
-    const yampiItems = items.map(item => ({
-      sku: item.sku || item.id,
-      quantity: item.quantity,
-      price: item.price,
-      title: item.name,
-      image_url: item.image
-    }));
-
-    // For External Checkout, Yampi usually has a specific endpoint or we can use a redirect pattern.
-    // Most custom implementations use the "Checkout Transparente" API or the "Checkout Externo" redirect.
-    // Here we simulate the creation of a checkout session if using their API.
-    
-    /* 
-    const response = await fetch(`https://api.yampi.com.br/v2/checkouts`, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        'X-Token': YAMPI_TOKEN,
-        'X-Secret-Key': YAMPI_SECRET_KEY
-      },
-      body: JSON.stringify({
-        items: yampiItems,
-        // Optional: customer info, shipping info, etc.
-      })
-    });
-    const data = await response.json();
-    */
-
-    const YAMPI_ALIAS = process.env.YAMPI_ALIAS || 'gym-giants';
-
-    // Build the External Checkout URL for Yampi
-    // For custom domains, Yampi usually expects the items directly at the root
-    // or under /checkout. Let's try the root with search params.
-    const baseUrl = 'https://seguro.gymgiants.com.br';
-    const checkoutPath = '/';
-    
-    const url = new URL(baseUrl);
-    url.pathname = checkoutPath;
-    
-    if (items && items.length > 0) {
-      items.forEach((item, index) => {
-        const id = item.variant_id || item.id || item.sku;
-        if (id) {
-          url.searchParams.append(`items[${index}][variant_id]`, id);
-          url.searchParams.append(`items[${index}][quantity]`, item.quantity || 1);
-        }
+    for (const item of items) {
+      if (!item.yampiSkuId) {
+        missingSkus.push(item.name || item.id);
+        continue;
+      }
+      skus.push({
+        id: item.yampiSkuId,
+        quantity: item.quantity || 1
       });
     }
 
+    if (skus.length === 0) {
+      return NextResponse.json({ 
+        success: false, 
+        error: 'Nenhum produto com SKU válido encontrado',
+        missing: missingSkus
+      }, { status: 400 });
+    }
+
+    // Create a Payment Link via Yampi API
+    // POST https://api.dooki.com.br/v2/{alias}/checkout/payment-link
+    const linkName = `Checkout ${Date.now()}`;
+    
+    const apiResponse = await fetch(`${BASE_URL}/checkout/payment-link`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'User-Token': YAMPI_TOKEN,
+        'User-Secret-Key': YAMPI_SECRET,
+      },
+      body: JSON.stringify({
+        name: linkName,
+        active: true,
+        skus: skus
+      })
+    });
+
+    const responseText = await apiResponse.text();
+    
+    console.log('[Checkout] API Status:', apiResponse.status);
+    console.log('[Checkout] API Response:', responseText.substring(0, 500));
+
+    if (!apiResponse.ok) {
+      console.error('[Checkout] Yampi API Error:', responseText);
+      return NextResponse.json({ 
+        success: false, 
+        error: 'Erro ao criar link de pagamento',
+        details: responseText.substring(0, 200)
+      }, { status: apiResponse.status });
+    }
+
+    const data = JSON.parse(responseText);
+    const checkoutUrl = data.data?.link_url || data.link_url;
+
+    if (!checkoutUrl) {
+      console.error('[Checkout] No link_url in response:', data);
+      return NextResponse.json({ 
+        success: false, 
+        error: 'Link de pagamento não retornado pela API'
+      }, { status: 500 });
+    }
+
+    console.log('[Checkout] Generated URL:', checkoutUrl);
+
     return NextResponse.json({ 
-      url: url.toString(),
+      url: checkoutUrl,
       success: true 
     });
+
   } catch (error) {
-    console.error('Checkout API Error Detailed:', error);
+    console.error('Checkout API Error:', error);
     return NextResponse.json({ 
-      error: 'Internal Server Error',
+      error: 'Erro interno no checkout',
       details: error.message 
     }, { status: 500 });
   }

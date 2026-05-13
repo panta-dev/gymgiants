@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
 import ProductCard from '../../../components/product/ProductCard';
 import data from '../../../data/products.json';
+import { getCollectionSchema, getBreadcrumbSchema } from '../../../lib/schema';
 import styles from '../../loja/Loja.module.css';
 
 const COLLECTIONS_META = {
@@ -41,6 +42,19 @@ export default async function Colecao({ params }) {
   const title = slug.replace('-', ' ').toUpperCase();
 
   return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(getCollectionSchema(title, collectionProducts)) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(getBreadcrumbSchema([
+          { name: 'Início', url: '/' },
+          { name: 'Loja', url: '/loja' },
+          { name: title },
+        ])) }}
+      />
     <div className="container" style={{ padding: 'var(--space-2xl) 0' }}>
       <div className={styles.header}>
         <h1 className="text-h1">{title}</h1>
@@ -72,5 +86,6 @@ export default async function Colecao({ params }) {
         </div>
       </div>
     </div>
+    </>
   );
 }

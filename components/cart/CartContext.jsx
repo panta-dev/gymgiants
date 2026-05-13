@@ -42,12 +42,19 @@ export function CartProvider({ children }) {
         );
       }
       
+      const fullVariant = product.variants?.find(
+        v => v.size === variant.size && (variant.color ? v.color === variant.color : true)
+      );
+
       return [...prev, {
         id: product.id,
+        yampiSkuId: fullVariant?.yampiSkuId || null,
+        yampiSkuCode: fullVariant?.yampiSkuCode || null,
+        variant_id: fullVariant?.sku || product.id,
         name: product.name,
         slug: product.slug,
-        price: product.price,
-        image: product.images[0],
+        price: fullVariant?.price || product.price,
+        image: fullVariant?.image || product.images[0],
         size: variant.size,
         color: variant.color,
         quantity: variant.quantity || 1
@@ -88,14 +95,12 @@ export function CartProvider({ children }) {
     try {
       const url = await getCheckoutUrl(items);
       if (url) {
+        // alert(`URL de Checkout: ${url}`); // Temporary for debugging
         window.location.href = url;
-      } else {
-        alert('Erro ao processar checkout. Tente novamente.');
-        setIsCheckingOut(false);
       }
     } catch (error) {
       console.error('Checkout error:', error);
-      alert('Ocorreu um erro. Por favor, tente novamente.');
+      alert(`Erro no checkout: ${error.message}`);
       setIsCheckingOut(false);
     }
   };
