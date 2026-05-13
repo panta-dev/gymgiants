@@ -10,7 +10,7 @@ const MESSAGES = [
   { text: '💳 Parcele em até 10x sem juros', highlight: 'sem juros' },
 ];
 
-export default function AnnouncementBar() {
+export default function AnnouncementBar({ className }) {
   const [current, setCurrent] = useState(0);
   const [visible, setVisible] = useState(true);
   const [fading, setFading] = useState(false);
@@ -30,7 +30,7 @@ export default function AnnouncementBar() {
   if (!visible) return null;
 
   return (
-    <div className={styles.bar} id="announcement-bar">
+    <div className={`${styles.bar} ${className || ''}`} id="announcement-bar">
       <div className={styles.content}>
         <p className={`${styles.message} ${fading ? styles.fading : ''}`}>
           {MESSAGES[current].text}

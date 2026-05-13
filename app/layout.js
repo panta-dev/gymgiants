@@ -24,7 +24,6 @@ import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
 import WhatsAppFloat from '../components/layout/WhatsAppFloat';
 import PageTransition from '../components/layout/PageTransition';
-import AnnouncementBar from '../components/layout/AnnouncementBar';
 import SocialProofToast from '../components/utils/SocialProofToast';
 import { getOrganizationSchema, getWebSiteSchema } from '../lib/schema';
 import { Providers } from './providers';
@@ -42,7 +41,6 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(getWebSiteSchema()) }}
         />
         <Providers>
-          <AnnouncementBar />
           <Header />
           <PageTransition>
             <main>{children}</main>

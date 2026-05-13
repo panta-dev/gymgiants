@@ -1,7 +1,14 @@
-.grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: var(--space-sm);
+.carouselContainer {
+  overflow: hidden;
+  width: 100%;
+  position: relative;
+  padding: 1rem 0;
+}
+
+.carouselTrack {
+  display: flex;
+  gap: 1rem;
+  width: max-content;
 }
 
 .item {
@@ -9,7 +16,8 @@
   position: relative;
   aspect-ratio: 1/1;
   overflow: hidden;
-  borderRadius: var(--radius-sm);
+  border-radius: var(--radius-sm);
+  flex: 0 0 250px;
 }
 
 .image {
@@ -38,9 +46,4 @@
   opacity: 1;
 }
 
-@media (max-width: 768px) {
-  .grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-xs);
-  }
-}
+

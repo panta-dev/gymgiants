@@ -103,7 +103,7 @@ export default function HeroBanner() {
           </h1>
 
           <p className={styles.subtitle} data-animate="hero-reveal">
-            Roupas fitness premium com estampas exclusivas de anime. Feitas para quem treina de verdade.
+            Roupas fitness premium com estampas exclusivas. Feitas para quem treina de verdade.
           </p>
 
           {/* Countdown */}

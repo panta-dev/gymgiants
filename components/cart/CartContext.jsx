@@ -95,8 +95,10 @@ export function CartProvider({ children }) {
     try {
       const url = await getCheckoutUrl(items);
       if (url) {
-        // alert(`URL de Checkout: ${url}`); // Temporary for debugging
         window.location.href = url;
+      } else {
+        alert('Não foi possível gerar a URL de checkout.');
+        setIsCheckingOut(false);
       }
     } catch (error) {
       console.error('Checkout error:', error);

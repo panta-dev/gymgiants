@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useCart } from '../cart/CartContext';
+import AnnouncementBar from './AnnouncementBar';
 import styles from './Header.module.css';
 
 const NAV_LINKS = [
@@ -50,11 +51,16 @@ export default function Header() {
     isHome && !scrolled ? styles.transparent : ''
   ].join(' ');
 
+  const announcementClasses = [
+    styles.announcementTransparent,
+    isHome && !scrolled ? styles.textWhite : styles.textDark,
+    scrolled ? styles.announcementHidden : ''
+  ].join(' ');
+
   return (
     <>
-
-
       <header className={headerClasses}>
+        <AnnouncementBar className={announcementClasses} />
         <div className={`container ${styles.inner}`}>
           {/* Mobile menu button */}
           <button

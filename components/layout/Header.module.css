@@ -358,3 +358,19 @@
     padding: 0.15rem 0;
   }
 }
+
+.announcementTransparent {
+  background: transparent !important;
+}
+
+.textWhite {
+  color: var(--color-white) !important;
+}
+
+.textDark {
+  color: var(--color-dark) !important;
+}
+
+.announcementHidden {
+  display: none !important;
+}

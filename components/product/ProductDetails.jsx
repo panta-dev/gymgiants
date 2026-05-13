@@ -54,7 +54,7 @@ export default function ProductDetails({ product }) {
     // setTimeout to allow state update before redirect
     setTimeout(() => {
       checkout();
-    }, 100);
+    }, 500);
   };
 
   return (
