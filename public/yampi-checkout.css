@@ -3,10 +3,8 @@
    ════════════════════════════════════════════ */
 
 /* 
-   Este arquivo foi atualizado para dar mais PROFUNDIDADE e CORRIGIR a sobreposição
-   de textos nos inputs (causada por conflito com as floating labels da Yampi).
-   
-   Aplicando princípios da skill "Design Spells" para um visual premium.
+   Este arquivo foi atualizado para REMOVER A BORDA CINZA do card principal,
+   mantendo apenas o efeito de profundidade (sombra) conforme solicitado.
 */
 
 :root {
@@ -32,8 +30,7 @@
   --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
   --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06) !important;
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
-  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04) !important;
-  --shadow-glow: 0 0 15px rgba(220, 20, 60, 0.15) !important;
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.08), 0 10px 10px -5px rgba(0, 0, 0, 0.03) !important;
 }
 
 /* ═══ FUNDO DA PÁGINA ═══ */
@@ -41,19 +38,20 @@ body, .yampi-checkout {
   background-color: var(--color-gray-50) !important;
   color: var(--color-dark) !important;
   font-family: var(--font-body) !important;
-  background-image: radial-gradient(circle at top right, rgba(220, 20, 60, 0.03), transparent 400px) !important;
+  background-image: radial-gradient(circle at top right, rgba(220, 20, 60, 0.02), transparent 400px) !important;
 }
 
 /* ═══ CONTAINER PRINCIPAL (CARD) ═══ */
-/* Adicionando profundidade ao card principal */
+/* Removida a borda e mantida apenas a sombra para dar profundidade */
 .checkout-container, 
 .card-checkout, 
 #checkout-app,
-.identificacao-container {
+.identificacao-container,
+.box-identificacao {
   background-color: var(--color-white) !important;
   border-radius: var(--radius-lg) !important;
   box-shadow: var(--shadow-xl) !important;
-  border: 1px solid rgba(0, 0, 0, 0.03) !important;
+  border: none !important; /* REMOVIDA A BORDA CINZA */
   padding: 30px !important;
   transition: transform 0.3s ease !important;
 }
@@ -67,11 +65,7 @@ h1, h2, h3, h4, h5, h6,
   letter-spacing: -0.02em !important;
 }
 
-/* ═══ INPUTS & FORMULÁRIOS (CORREÇÃO) ═══ */
-/* 
-   Removido padding forçado que causava sobreposição das floating labels da Yampi.
-   Agora alteramos apenas cores, bordas e sombras para manter a funcionalidade.
-*/
+/* ═══ INPUTS & FORMULÁRIOS ═══ */
 .form-control,
 input[type="text"],
 input[type="email"],
@@ -86,7 +80,6 @@ textarea {
   box-shadow: var(--shadow-sm) !important;
 }
 
-/* Efeito de foco premium */
 .form-control:focus,
 input:focus,
 select:focus,
@@ -96,13 +89,16 @@ textarea:focus {
   outline: none !important;
 }
 
-/* ═══ BOTÃO DE AÇÃO (IR PARA ENTREGA / FINALIZAR) ═══ */
+::placeholder {
+  color: var(--color-gray-400) !important;
+}
+
+/* ═══ BOTÃO DE AÇÃO ═══ */
 .btn-primary,
 .btn-checkout,
 .btn-submit,
 .btn-success,
 [type="submit"] {
-  /* Gradiente para dar mais vida e profundidade */
   background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%) !important;
   border: none !important;
   color: var(--color-white) !important;
@@ -128,24 +124,18 @@ textarea:focus {
   filter: brightness(1.05) !important;
 }
 
-.btn-primary:active,
-.btn-checkout:active {
-  transform: translateY(0) !important;
-}
-
 /* ═══ RESUMO DO PEDIDO / SIDEBAR ═══ */
-/* Efeito de profundidade e "glassmorphism" leve */
 .summary,
 .order-summary,
-.sidebar {
+.sidebar,
+.box-summary {
   background-color: var(--color-gray-50) !important;
   border-radius: var(--radius-md) !important;
-  border: 1px solid var(--color-gray-200) !important;
+  border: none !important; /* REMOVIDA A BORDA DA SIDEBAR TAMBÉM */
   padding: 24px !important;
   box-shadow: var(--shadow-md) !important;
 }
 
-/* Destaque para o preço total */
 .total-price, .price-highlight {
   font-family: var(--font-display) !important;
   font-size: 1.5rem !important;
@@ -153,31 +143,15 @@ textarea:focus {
   font-weight: 800 !important;
 }
 
-/* ═══ ETAPAS DO CHECKOUT (1 de 3) ═══ */
+/* ═══ ETAPAS DO CHECKOUT ═══ */
 .step-number.active {
   background-color: var(--color-primary) !important;
   box-shadow: 0 0 10px rgba(220, 20, 60, 0.3) !important;
 }
 
-/* ═══ MARCADORES DE SELEÇÃO (CHECKBOX / RADIO) ═══ */
+/* ═══ MARCADORES DE SELEÇÃO ═══ */
 input[type="radio"]:checked,
 input[type="checkbox"]:checked {
   border-color: var(--color-primary) !important;
   background-color: var(--color-primary) !important;
-}
-
-/* ═══ TEXTO DE POLÍTICAS E RODAPÉ ═══ */
-.footer, .policies-text {
-  color: var(--color-gray-400) !important;
-  font-size: 0.85rem !important;
-}
-
-.policies-text a {
-  color: var(--color-primary) !important;
-  font-weight: 600 !important;
-  text-decoration: none !important;
-}
-
-.policies-text a:hover {
-  text-decoration: underline !important;
 }
