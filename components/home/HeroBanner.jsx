@@ -148,7 +148,7 @@ export default function HeroBanner() {
           <div className={styles.productImage}>
             <div className={styles.imageGlow} />
             <Image
-              src="/images/products/gokufusao_nobg.png"
+              src="/images/products/gokufusao.jpg"
               alt="Camiseta Goku Fusão - Gym Giants"
               width={520}
               height={650}
