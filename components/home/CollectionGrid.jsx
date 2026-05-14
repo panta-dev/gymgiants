@@ -31,13 +31,13 @@ const COLLECTIONS = [
     id: 'viral',
     name: 'Viral',
     desc: 'As estampas que dominam a internet',
-    image: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1000&auto=format&fit=crop',
+    image: '/images/collections/viral.png',
   },
   {
     id: 'essentials',
     name: 'Essentials',
     desc: 'O básico que não é básico',
-    image: 'https://images.unsplash.com/photo-1526506114642-54eff3143c16?q=80&w=1000&auto=format&fit=crop',
+    image: '/images/collections/essentials.png',
   },
 ];
 

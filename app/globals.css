@@ -2,7 +2,7 @@
    GYM GIANTS — Design System
    ════════════════════════════════════════════ */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap');
+/* Fontes carregadas via next/font no layout.js */
 
 /* ═══ CSS CUSTOM PROPERTIES ═══ */
 :root {
@@ -24,8 +24,8 @@
   --color-whatsapp: #25D366;
 
   /* Typography */
-  --font-display: 'Outfit', sans-serif;
-  --font-body: 'Inter', sans-serif;
+  --font-display: var(--font-outfit), sans-serif;
+  --font-body: var(--font-inter), sans-serif;
 
   --font-hero: 900 clamp(2.5rem, 5vw, 4.5rem)/1.05 var(--font-display);
   --font-h1: 700 clamp(2rem, 3.5vw, 2.75rem)/1.15 var(--font-display);
@@ -299,9 +299,15 @@ ul, ol {
   transition: all var(--transition-base);
 }
 
-.product-card:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-lg);
+.product-card:active {
+  transform: scale(0.98);
+}
+
+@media (hover: hover) {
+  .product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+  }
 }
 
 .product-card__image-wrap {
@@ -318,8 +324,10 @@ ul, ol {
   transition: transform var(--transition-slow);
 }
 
-.product-card:hover .product-card__image {
-  transform: scale(1.06);
+@media (hover: hover) {
+  .product-card:hover .product-card__image {
+    transform: scale(1.06);
+  }
 }
 
 .product-card__badge {
@@ -340,8 +348,10 @@ ul, ol {
   transition: transform var(--transition-base);
 }
 
-.product-card:hover .product-card__quick-add {
-  transform: translateY(0);
+@media (hover: hover) {
+  .product-card:hover .product-card__quick-add {
+    transform: translateY(0);
+  }
 }
 
 .product-card__info {

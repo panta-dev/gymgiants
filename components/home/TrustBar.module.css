@@ -47,7 +47,33 @@
 
 @media (max-width: 480px) {
   .grid {
-    grid-template-columns: 1fr;
-    gap: var(--space-sm);
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    gap: var(--space-md);
+    padding: var(--space-sm) var(--space-md);
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .grid::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .item {
+    flex: 0 0 75%;
+    scroll-snap-align: center;
+    justify-content: center;
+    background: var(--color-white);
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-xs);
+  }
+  
+  .icon {
+    margin-bottom: 4px;
   }
 }

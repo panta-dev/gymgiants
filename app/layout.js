@@ -1,4 +1,17 @@
 import './globals.css';
+import { Inter, Outfit } from 'next/font/google';
+
+const inter = Inter({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-inter',
+});
+
+const outfit = Outfit({
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-outfit',
+});
 
 export const metadata = {
   metadataBase: new URL('https://gymgiants.com.br'),
@@ -31,7 +44,7 @@ import { Analytics } from "@vercel/analytics/next";
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="pt-BR">
+    <html lang="pt-BR" className={`${inter.variable} ${outfit.variable}`}>
       <body>
         <script
           type="application/ld+json"

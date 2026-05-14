@@ -1,8 +1,9 @@
+import { memo } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { formatPrice } from '../../lib/utils';
 
-export default function ProductCard({ product }) {
+function ProductCard({ product }) {
   const isAvailable = product.variants && product.variants.length > 0;
   
   return (
@@ -29,13 +30,7 @@ export default function ProductCard({ product }) {
           )}
         </Link>
 
-        {isAvailable && (
-          <div className="product-card__quick-add">
-            <Link href={`/produto/${product.slug}`} className="btn btn--white btn--full btn--sm">
-              Ver Detalhes
-            </Link>
-          </div>
-        )}
+
       </div>
 
       <div className="product-card__info">
@@ -62,3 +57,5 @@ export default function ProductCard({ product }) {
     </div>
   );
 }
+
+export default memo(ProductCard);
