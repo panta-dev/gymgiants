@@ -170,15 +170,35 @@ export default function ProductDetails({ product }) {
           </button>
         </div>
         
-        <div className={styles.trustInfo}>
-          <div className={styles.trustItem}>
-            <span>🚚</span> Frete grátis acima de R$199
+        <div className={styles.trustGrid}>
+          <div className={styles.trustCard}>
+            <div className={styles.trustIcon}>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11"/><path d="M14 18h1"/><path d="M14 14h6.5a2.5 2.5 0 0 1 2.5 2.5v1.5a2 2 0 0 1-2 2H19"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+            </div>
+            <div className={styles.trustText}>
+              <strong>Frete Grátis</strong>
+              <span>Acima de R$199</span>
+            </div>
           </div>
-          <div className={styles.trustItem}>
-            <span>🔄</span> Primeira troca grátis em 7 dias
+          
+          <div className={styles.trustCard}>
+            <div className={styles.trustIcon}>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
+            </div>
+            <div className={styles.trustText}>
+              <strong>Troca Grátis</strong>
+              <span>Primeira troca em 7 dias</span>
+            </div>
           </div>
-          <div className={styles.trustItem}>
-            <span>🔒</span> Compra 100% segura
+          
+          <div className={styles.trustCard}>
+            <div className={styles.trustIcon}>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 .76-.97l7-2a1 1 0 0 1 .48 0l7 2a1 1 0 0 1 .76.97z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <div className={styles.trustText}>
+              <strong>Compra Segura</strong>
+              <span>Seus dados 100% protegidos</span>
+            </div>
           </div>
         </div>
         
