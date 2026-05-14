@@ -147,14 +147,24 @@ export default function HeroBanner() {
         <div className={styles.imageCol}>
           <div className={styles.productImage}>
             <div className={styles.imageGlow} />
-            <Image
-              src="/images/products/gokufusao.jpg"
-              alt="Camiseta Goku Fusão - Gym Giants"
-              width={520}
-              height={650}
-              priority
-              className={styles.image}
-            />
+            <div className={styles.sideBySide}>
+              <Image
+                src="/images/products/fusao_branca.png"
+                alt="Camiseta Fusão Branca"
+                width={260}
+                height={325}
+                priority
+                className={styles.sideImg}
+              />
+              <Image
+                src="/images/products/fusao_preta.png"
+                alt="Camiseta Fusão Preta"
+                width={260}
+                height={325}
+                priority
+                className={styles.sideImg}
+              />
+            </div>
             <div className={styles.floatingBadge}>
               <span className={styles.badgeDiscount}>-10%</span>
               <span className={styles.badgeText}>Hoje</span>

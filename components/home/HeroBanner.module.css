@@ -155,8 +155,24 @@
 
 .productImage {
   position: relative;
-  max-width: 480px;
+  max-width: 560px;
   width: 100%;
+}
+
+.sideBySide {
+  display: flex;
+  gap: var(--space-xs);
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.sideImg {
+  width: 48%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
 }
 
 .imageGlow {
