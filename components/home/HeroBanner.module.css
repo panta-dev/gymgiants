@@ -155,13 +155,13 @@
 
 .productImage {
   position: relative;
-  max-width: 560px;
+  max-width: 680px;
   width: 100%;
 }
 
 .sideBySide {
   display: flex;
-  gap: var(--space-xs);
+  gap: 0px;
   justify-content: center;
   align-items: center;
   position: relative;
@@ -169,7 +169,7 @@
 }
 
 .sideImg {
-  width: 48%;
+  width: 50%;
   height: auto;
   object-fit: contain;
   filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.3));
