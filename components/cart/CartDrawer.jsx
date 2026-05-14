@@ -115,8 +115,8 @@ export default function CartDrawer() {
                       </button>
                     </div>
                     <div className={styles.itemMeta}>
-                      {item.size && <span>Tam: {item.size}</span>}
-                      {item.color && <span>Cor: {item.color}</span>}
+                      {item.size && <span>Tamanho: {item.size.toUpperCase()}</span>}
+                      {item.color && <span>Cor: {item.color.charAt(0).toUpperCase() + item.color.slice(1)}</span>}
                     </div>
                     <div className={styles.itemFooter}>
                       <div className={styles.quantity}>

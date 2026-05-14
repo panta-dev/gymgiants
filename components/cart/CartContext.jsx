@@ -88,6 +88,10 @@ export function CartProvider({ children }) {
 
   const [isCheckingOut, setIsCheckingOut] = useState(false);
 
+  useEffect(() => {
+    setIsCheckingOut(false);
+  }, []);
+
   const checkout = async () => {
     if (isCheckingOut) return;
     
