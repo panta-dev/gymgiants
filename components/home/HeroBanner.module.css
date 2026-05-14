@@ -155,7 +155,7 @@
 
 .productImage {
   position: relative;
-  max-width: 1200px;
+  max-width: 1400px;
   width: 100%;
 }
 
@@ -168,10 +168,10 @@
 }
 
 .sideImg {
-  width: 60%;
+  width: 65%;
   height: auto;
   object-fit: contain;
-  margin: 0 -120px;
+  margin: 0 -150px;
   filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.4));
 }
 
@@ -254,7 +254,12 @@
   }
 
   .productImage {
-    max-width: 320px;
+    max-width: 420px;
+  }
+
+  .sideImg {
+    width: 55%;
+    margin: 0 -25px;
   }
 
   .actions {

@@ -151,16 +151,16 @@ export default function HeroBanner() {
               <Image
                 src="/images/products/fusao_branca.png"
                 alt="Camiseta Fusão Branca"
-                width={650}
-                height={800}
+                width={800}
+                height={1000}
                 priority
                 className={styles.sideImg}
               />
               <Image
                 src="/images/products/fusao_preta.png"
                 alt="Camiseta Fusão Preta"
-                width={650}
-                height={800}
+                width={800}
+                height={1000}
                 priority
                 className={styles.sideImg}
               />
