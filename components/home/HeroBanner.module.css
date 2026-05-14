@@ -111,6 +111,17 @@
   font-variant-numeric: tabular-nums;
 }
 
+.pulse {
+  display: inline-block;
+  animation: pulse 0.4s ease-out;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); color: var(--color-primary-light); }
+  100% { transform: scale(1); }
+}
+
 .countdownUnit {
   font: 500 0.625rem/1 var(--font-body);
   color: var(--color-gray-400);

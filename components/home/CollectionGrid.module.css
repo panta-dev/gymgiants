@@ -42,7 +42,7 @@
 }
 
 .card:hover .image {
-  transform: scale(1.05);
+  transform: scale(1.08);
 }
 
 .card:hover .overlay {
@@ -58,7 +58,7 @@
   position: relative;
   z-index: 2;
   padding: var(--space-md);
-  transform: translateY(10px);
+  transform: translateY(15px);
   transition: transform var(--transition-base);
 }
 

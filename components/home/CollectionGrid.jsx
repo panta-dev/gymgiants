@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import Image from 'next/image';
+import { motion } from 'framer-motion';
 import styles from './CollectionGrid.module.css';
 
 const COLLECTIONS = [
@@ -50,27 +51,50 @@ export default function CollectionGrid() {
           <p className="section__subtitle">Encontre o universo que mais combina com o seu treino.</p>
         </div>
 
-        <div className={styles.grid}>
+        <motion.div 
+          className={styles.grid}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, margin: "-100px" }}
+          variants={{
+            hidden: { opacity: 0 },
+            visible: {
+              opacity: 1,
+              transition: {
+                staggerChildren: 0.1
+              }
+            }
+          }}
+        >
           {COLLECTIONS.map((col) => (
-            <Link key={col.id} href={`/colecao/${col.id}`} className={styles.card} aria-label={`Ver coleção ${col.name}`}>
-              <div className={styles.imageWrap}>
-                <Image 
-                  src={col.image} 
-                  alt={col.name} 
-                  fill 
-                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className={styles.image} 
-                />
-                <div className={styles.overlay} />
-              </div>
-              <div className={styles.content}>
-                <h3 className={styles.name}>{col.name}</h3>
-                <p className={styles.desc}>{col.desc}</p>
-                <span className={styles.btn} aria-hidden="true">Ver Coleção →</span>
-              </div>
-            </Link>
+            <motion.div
+              key={col.id}
+              variants={{
+                hidden: { opacity: 0, y: 30 },
+                visible: { opacity: 1, y: 0 }
+              }}
+              transition={{ duration: 0.5, ease: 'easeOut' }}
+            >
+              <Link href={`/colecao/${col.id}`} className={styles.card} aria-label={`Ver coleção ${col.name}`}>
+                <div className={styles.imageWrap}>
+                  <Image 
+                    src={col.image} 
+                    alt={col.name} 
+                    fill 
+                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    className={styles.image} 
+                  />
+                  <div className={styles.overlay} />
+                </div>
+                <div className={styles.content}>
+                  <h3 className={styles.name}>{col.name}</h3>
+                  <p className={styles.desc}>{col.desc}</p>
+                  <span className={styles.btn} aria-hidden="true">Ver Coleção →</span>
+                </div>
+              </Link>
+            </motion.div>
           ))}
-        </div>
+        </motion.div>
       </div>
     </section>
   );

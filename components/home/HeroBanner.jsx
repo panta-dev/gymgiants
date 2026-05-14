@@ -121,7 +121,7 @@ export default function HeroBanner() {
               </div>
               <span className={styles.countdownSep}>:</span>
               <div className={styles.countdownBlock}>
-                <span className={styles.countdownDigit}>{pad(seconds)}</span>
+                <span key={seconds} className={`${styles.countdownDigit} ${styles.pulse}`}>{pad(seconds)}</span>
                 <span className={styles.countdownUnit}>seg</span>
               </div>
             </div>
