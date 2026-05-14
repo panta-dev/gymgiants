@@ -53,6 +53,16 @@
           "image": "/images/products/minato.jpg",
           "yampiSkuId": 297917186,
           "yampiSkuCode": "CWY59FBGX"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "GGNM00-1",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/minato.jpg",
+          "yampiSkuId": 297917184,
+          "yampiSkuCode": "YKDRZSWH5"
         }
       ],
       "isNew": true,
@@ -113,6 +123,16 @@
           "image": "/images/products/kokushibou.jpg",
           "yampiSkuId": 297917195,
           "yampiSkuCode": "XBDESMJXR"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGLS101",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/kokushibou.jpg",
+          "yampiSkuId": 297917192,
+          "yampiSkuCode": "WBURWFA86"
         }
       ],
       "isNew": true,
@@ -173,6 +193,16 @@
           "image": "/images/products/luasuperior.jpg",
           "yampiSkuId": 297917205,
           "yampiSkuCode": "CU2PXRVEX"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGLS00-1",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/luasuperior.jpg",
+          "yampiSkuId": 297917202,
+          "yampiSkuCode": "RTTXJFEB8"
         }
       ],
       "isNew": false,
@@ -233,6 +263,16 @@
           "image": "/images/products/mahoraga.jpg",
           "yampiSkuId": 297917263,
           "yampiSkuCode": "2SQLXCWEH"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGM02",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/mahoraga.jpg",
+          "yampiSkuId": 297917261,
+          "yampiSkuCode": "X5NQLC6BJ"
         }
       ],
       "isNew": false,
@@ -293,6 +333,16 @@
           "image": "/images/products/tojifushi.jpg",
           "yampiSkuId": 297917274,
           "yampiSkuCode": "RKHRX5W7R"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "GGTZ00-1",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/tojifushi.jpg",
+          "yampiSkuId": 297917276,
+          "yampiSkuCode": "FV9EVN9BB"
         }
       ],
       "isNew": false,
@@ -353,6 +403,16 @@
           "image": "/images/products/maki.jpg",
           "yampiSkuId": 297917283,
           "yampiSkuCode": "Q678HLJ8L"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "GGM00-1",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/maki.jpg",
+          "yampiSkuId": 297917282,
+          "yampiSkuCode": "29ZQK5U8X"
         }
       ],
       "isNew": false,
@@ -413,6 +473,16 @@
           "image": "/images/products/inosuke_84147244-5c98-42d5-92b3-01ec01370db4.jpg",
           "yampiSkuId": 297917376,
           "yampiSkuCode": "MAGXFNS7D"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGI00-1",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/inosuke_84147244-5c98-42d5-92b3-01ec01370db4.jpg",
+          "yampiSkuId": 297917377,
+          "yampiSkuCode": "ZJELLE2GJ"
         }
       ],
       "isNew": false,
@@ -473,6 +543,16 @@
           "image": "/images/products/vegetafusao.jpg",
           "yampiSkuId": 297917458,
           "yampiSkuCode": "YZHQF7H22"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGFV00-1",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/vegetafusao.jpg",
+          "yampiSkuId": 297917456,
+          "yampiSkuCode": "MYAGMDYJ3"
         }
       ],
       "isNew": false,
@@ -533,6 +613,16 @@
           "image": "/images/products/gokufusao.jpg",
           "yampiSkuId": 297917467,
           "yampiSkuCode": "AKHSC7U49"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "GGFG00-1",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/gokufusao.jpg",
+          "yampiSkuId": 297917469,
+          "yampiSkuCode": "F932DWC6A"
         }
       ],
       "isNew": false,
@@ -593,6 +683,16 @@
           "image": "/images/products/vegetasuco.jpg",
           "yampiSkuId": 297917503,
           "yampiSkuCode": "YUYMMSDP7"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/vegetasuco.jpg",
+          "yampiSkuId": 297917506,
+          "yampiSkuCode": "CCA4K7M85"
         }
       ],
       "isNew": false,
@@ -653,6 +753,16 @@
           "image": "/images/products/lendariosaiajyn.jpg",
           "yampiSkuId": 297917766,
           "yampiSkuCode": "QD3N72NTG"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGLS00-1",
+          "price": 109.9,
+          "compareAtPrice": 0,
+          "image": "/images/products/lendariosaiajyn.jpg",
+          "yampiSkuId": 297917768,
+          "yampiSkuCode": "45E9NDMNT"
         }
       ],
       "isNew": false,
@@ -713,6 +823,16 @@
           "image": "/images/products/majinvegeta.jpg",
           "yampiSkuId": 297918004,
           "yampiSkuCode": "8KDBHBSEQ"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGMV00-1",
+          "price": 109.9,
+          "compareAtPrice": 0,
+          "image": "/images/products/majinvegeta.jpg",
+          "yampiSkuId": 297918002,
+          "yampiSkuCode": "3BFKYH2EU"
         }
       ],
       "isNew": false,
@@ -773,6 +893,16 @@
           "image": "/images/products/broly.jpg",
           "yampiSkuId": 297918024,
           "yampiSkuCode": "5HMKMSLSJ"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGB002",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/broly.jpg",
+          "yampiSkuId": 297918023,
+          "yampiSkuCode": "37LXDQMVL"
         }
       ],
       "isNew": false,
@@ -833,6 +963,16 @@
           "image": "/images/products/vegeta.jpg",
           "yampiSkuId": 297918242,
           "yampiSkuCode": "DYH4DZFJ5"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGV02",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/vegeta.jpg",
+          "yampiSkuId": 297918239,
+          "yampiSkuCode": "R3DN3ZJDP"
         }
       ],
       "isNew": false,
@@ -893,6 +1033,16 @@
           "image": "/images/products/rengoku.jpg",
           "yampiSkuId": 297919226,
           "yampiSkuCode": "NJ83EJJ4F"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGR00-1",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/rengoku.jpg",
+          "yampiSkuId": 297919225,
+          "yampiSkuCode": "DCHDHENG4"
         }
       ],
       "isNew": false,
@@ -953,6 +1103,16 @@
           "image": "/images/products/itachi.jpg",
           "yampiSkuId": 297919351,
           "yampiSkuCode": "JVS46Y9WV"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGUI00-1",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/itachi.jpg",
+          "yampiSkuId": 297919350,
+          "yampiSkuCode": "52WT9NVD8"
         }
       ],
       "isNew": false,
@@ -1013,6 +1173,16 @@
           "image": "/images/products/kokushibou.jpg",
           "yampiSkuId": 297917034,
           "yampiSkuCode": "LD2NAVCUA"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGD00-1",
+          "price": 109.9,
+          "compareAtPrice": 119.9,
+          "image": "/images/products/kokushibou.jpg",
+          "yampiSkuId": 297917032,
+          "yampiSkuCode": "RTNZ9Y4QJ"
         }
       ],
       "isNew": false,
@@ -1073,6 +1243,16 @@
           "image": "/images/products/zyzz.jpg",
           "yampiSkuId": 297919358,
           "yampiSkuCode": "9H8YN9WVG"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "GGA00-1",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/zyzz.jpg",
+          "yampiSkuId": 297919355,
+          "yampiSkuCode": "JN4PE4UN4"
         }
       ],
       "isNew": false,
@@ -1133,6 +1313,16 @@
           "image": "/images/products/gojoou.jpg",
           "yampiSkuId": 297919385,
           "yampiSkuCode": "HTHL7W3EU"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGGS00-1",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gojoou.jpg",
+          "yampiSkuId": 297919383,
+          "yampiSkuCode": "FM9TJMNMB"
         }
       ],
       "isNew": false,
@@ -1193,6 +1383,16 @@
           "image": "/images/products/itachisi.jpg",
           "yampiSkuId": 297919405,
           "yampiSkuCode": "2F8BNQGMN"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGI00-1",
+          "price": 109.9,
+          "compareAtPrice": 119.9,
+          "image": "/images/products/itachisi.jpg",
+          "yampiSkuId": 297919403,
+          "yampiSkuCode": "5MQE2CS6T"
         }
       ],
       "isNew": false,
@@ -1253,6 +1453,16 @@
           "image": "/images/products/choso.jpg",
           "yampiSkuId": 297919440,
           "yampiSkuCode": "7L6LMHSUW"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "GGC00-1",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/choso.jpg",
+          "yampiSkuId": 297919437,
+          "yampiSkuCode": "9S8LR7GTJ"
         }
       ],
       "isNew": true,
@@ -1354,6 +1564,16 @@
           "image": "/images/products/trembo.jpg",
           "yampiSkuId": 297919456,
           "yampiSkuCode": "2KWFXBHTV"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "GGT02",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/trembo.jpg",
+          "yampiSkuId": 297919458,
+          "yampiSkuCode": "LHZE4NJCP"
         }
       ],
       "isNew": false,
@@ -1414,6 +1634,16 @@
           "image": "/images/products/toji.jpg",
           "yampiSkuId": 297919467,
           "yampiSkuCode": "QWNGPLMCY"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGT00-1",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/toji.jpg",
+          "yampiSkuId": 297919465,
+          "yampiSkuCode": "FTSVVLSRS"
         }
       ],
       "isNew": false,
@@ -1474,6 +1704,16 @@
           "image": "/images/products/boo.jpg",
           "yampiSkuId": 297919478,
           "yampiSkuCode": "VDG7TU2Q3"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "GGB00-1",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/boo.jpg",
+          "yampiSkuId": 297919479,
+          "yampiSkuCode": "UXWG7P8DE"
         }
       ],
       "isNew": false,
@@ -1534,6 +1774,16 @@
           "image": "/images/products/infinito.jpg",
           "yampiSkuId": 297919486,
           "yampiSkuCode": "VPCMVT42V"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "GGIG00-1",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/infinito.jpg",
+          "yampiSkuId": 297919484,
+          "yampiSkuCode": "KPQT5B3CQ"
         }
       ],
       "isNew": true,
@@ -1594,6 +1844,16 @@
           "image": "/images/products/florzinha.jpg",
           "yampiSkuId": 297919515,
           "yampiSkuCode": "L2ZGAC98U"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGF00-1",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/florzinha.jpg",
+          "yampiSkuId": 297919514,
+          "yampiSkuCode": "D4QA97KGQ"
         }
       ],
       "isNew": false,
@@ -1654,6 +1914,16 @@
           "image": "/images/products/lindinha.jpg",
           "yampiSkuId": 297919533,
           "yampiSkuCode": "YD4P46GG7"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGL00-1",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/lindinha.jpg",
+          "yampiSkuId": 297919531,
+          "yampiSkuCode": "XGQ7NSMJA"
         }
       ],
       "isNew": false,
@@ -1714,6 +1984,16 @@
           "image": "/images/products/docinho.jpg",
           "yampiSkuId": 297919551,
           "yampiSkuCode": "UN4LAS99V"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/docinho.jpg",
+          "yampiSkuId": 297919548,
+          "yampiSkuCode": "B38Q2TL3A"
         }
       ],
       "isNew": false,
@@ -1774,6 +2054,16 @@
           "image": "/images/products/jesus.jpg",
           "yampiSkuId": 297919557,
           "yampiSkuCode": "CLK8664T9"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGJIK00-1",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/jesus.jpg",
+          "yampiSkuId": 297919554,
+          "yampiSkuCode": "RPLYPW8EH"
         }
       ],
       "isNew": false,
@@ -1834,6 +2124,16 @@
           "image": "/images/products/gymrat.jpg",
           "yampiSkuId": 297919562,
           "yampiSkuCode": "7N6NHGRMM"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gymrat.jpg",
+          "yampiSkuId": 297919561,
+          "yampiSkuCode": "482KNB4T3"
         }
       ],
       "isNew": false,
@@ -1935,6 +2235,16 @@
           "image": "/images/products/giantsazulclaro-branco.jpg",
           "yampiSkuId": 297919574,
           "yampiSkuCode": "96SVQWYPC"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGGB00-1",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsazulclaro-branco.jpg",
+          "yampiSkuId": 297919575,
+          "yampiSkuCode": "SDYSEEMFR"
         }
       ],
       "isNew": false,
@@ -2036,6 +2346,16 @@
           "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
           "yampiSkuId": 297919583,
           "yampiSkuCode": "5U69G25KN"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "GGGP00-1",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
+          "yampiSkuId": 297919584,
+          "yampiSkuCode": "HUBCNZQD6"
         }
       ],
       "isNew": false,
@@ -2096,6 +2416,16 @@
           "image": "/images/products/giantsbranco-preto.jpg",
           "yampiSkuId": 297919598,
           "yampiSkuCode": "M4QWRXT2D"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "GGGW00-1",
+          "price": 99.9,
+          "compareAtPrice": 109.9,
+          "image": "/images/products/giantsbranco-preto.jpg",
+          "yampiSkuId": 297919597,
+          "yampiSkuCode": "MD5KG7BRN"
         }
       ],
       "isNew": false,
@@ -2156,6 +2486,16 @@
           "image": "/images/products/gatopreto-branco.jpg",
           "yampiSkuId": 297919603,
           "yampiSkuCode": "DVQMVT4UJ"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "GGLB00-1",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gatopreto-branco.jpg",
+          "yampiSkuId": 297919605,
+          "yampiSkuCode": "D8BSHVQSM"
         }
       ],
       "isNew": false,
@@ -2216,6 +2556,36 @@
           "image": "/images/products/gatobranco-preto.jpg",
           "yampiSkuId": 297919611,
           "yampiSkuCode": "VSRD2WU9Z"
+        },
+        {
+          "color": "branco",
+          "size": "p",
+          "sku": "GGLW00-1",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gatobranco-preto.jpg",
+          "yampiSkuId": 297919609,
+          "yampiSkuCode": "9B84YJFSS"
+        },
+        {
+          "color": "branco",
+          "size": "g",
+          "sku": "GGLW00-3",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gatobranco-preto.jpg",
+          "yampiSkuId": 297919610,
+          "yampiSkuCode": "ALGNRLM65"
+        },
+        {
+          "color": "branco",
+          "size": "gg",
+          "sku": "GGLW00-4",
+          "price": 89.9,
+          "compareAtPrice": 99.9,
+          "image": "/images/products/gatobranco-preto.jpg",
+          "yampiSkuId": 297919611,
+          "yampiSkuCode": "VSRD2WU9Z"
         }
       ],
       "isNew": false,
@@ -2262,6 +2632,12 @@
           "size": "gg",
           "sku": "",
           "price": 99.9
+        },
+        {
+          "color": "azul",
+          "size": "p",
+          "sku": "",
+          "price": 99.9
         }
       ]
     },
@@ -2302,6 +2678,12 @@
         {
           "color": "preto",
           "size": "gg",
+          "sku": "",
+          "price": 99.9
+        },
+        {
+          "color": "preto",
+          "size": "p",
           "sku": "",
           "price": 99.9
         }
@@ -2352,6 +2734,14 @@
           "price": 99.9,
           "yampiSkuId": 297919344,
           "yampiSkuCode": "4354T4M3Z"
+        },
+        {
+          "color": "preto",
+          "size": "p",
+          "sku": "",
+          "price": 99.9,
+          "yampiSkuId": 297919343,
+          "yampiSkuCode": "TSUB36785"
         }
       ]
     },
@@ -2392,6 +2782,12 @@
         {
           "color": "preto",
           "size": "gg",
+          "sku": "",
+          "price": 99.9
+        },
+        {
+          "color": "preto",
+          "size": "p",
           "sku": "",
           "price": 99.9
         }
