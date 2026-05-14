@@ -16,6 +16,7 @@ export default function ProductDetails({ product }) {
   const [color, setColor] = useState(product.colors?.[0] || '');
   const [isAdding, setIsAdding] = useState(false);
   const [added, setAdded] = useState(false);
+  const [sizeError, setSizeError] = useState(false);
   const { addToCart, checkout } = useCart();
 
   useEffect(() => {
@@ -33,7 +34,7 @@ export default function ProductDetails({ product }) {
   
   const handleAddToCart = () => {
     if (product.sizes?.length > 0 && !size) {
-      alert('Por favor, selecione um tamanho.');
+      setSizeError(true);
       return;
     }
     if (product.colors?.length > 0 && !color) {
@@ -55,7 +56,7 @@ export default function ProductDetails({ product }) {
 
   const handleBuyNow = () => {
     if (product.sizes?.length > 0 && !size) {
-      alert('Por favor, selecione um tamanho.');
+      setSizeError(true);
       return;
     }
     if (product.colors?.length > 0 && !color) {
@@ -88,9 +89,42 @@ export default function ProductDetails({ product }) {
         
         <p className={styles.installment}>ou 10x de {formatPrice(product.price / 10)} sem juros</p>
         
+        {/* Scarcity Message */}
+        <div style={{ 
+          display: 'flex', 
+          alignItems: 'center', 
+          gap: '8px', 
+          fontSize: '0.9rem', 
+          color: '#ff4d4d', 
+          margin: '12px 0',
+          background: 'rgba(255, 77, 77, 0.1)',
+          padding: '8px 12px',
+          borderRadius: '4px',
+          border: '1px solid rgba(255, 77, 77, 0.2)'
+        }}>
+          <span>🔥</span> <span><strong>Alta demanda:</strong> Mais de 15 pessoas estão de olho neste produto agora.</span>
+        </div>
+        
         <div className={styles.selectors}>
           <ColorSelector colors={product.colors} selectedColor={color} onSelect={setColor} />
-          <SizeSelector sizes={product.sizes} selectedSize={size} onSelect={setSize} />
+          <div style={{ position: 'relative' }}>
+            <SizeSelector sizes={product.sizes} selectedSize={size} onSelect={(s) => { setSize(s); setSizeError(false); }} />
+            {sizeError && (
+              <motion.span 
+                initial={{ opacity: 0, y: -5 }}
+                animate={{ opacity: 1, y: 0 }}
+                style={{ 
+                  color: '#ff4d4d', 
+                  fontSize: '0.8rem', 
+                  position: 'absolute', 
+                  bottom: '-18px', 
+                  left: '0' 
+                }}
+              >
+                Por favor, selecione um tamanho
+              </motion.span>
+            )}
+          </div>
         </div>
         
         {/* data-buy-buttons is used by StickyBuyBar IntersectionObserver */}

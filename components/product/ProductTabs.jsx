@@ -108,6 +108,7 @@ export default function ProductTabs({ product }) {
                     </tr>
                   </thead>
                   <tbody>
+                    <tr><td>P</td><td>46</td><td>67</td><td>19</td></tr>
                     <tr><td>M</td><td>50</td><td>70</td><td>20</td></tr>
                     <tr><td>G</td><td>54</td><td>73</td><td>21</td></tr>
                     <tr><td>GG</td><td>58</td><td>76</td><td>22</td></tr>
