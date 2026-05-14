@@ -38,6 +38,7 @@ import Footer from '../components/layout/Footer';
 import WhatsAppFloat from '../components/layout/WhatsAppFloat';
 import PageTransition from '../components/layout/PageTransition';
 import SocialProofToast from '../components/utils/SocialProofToast';
+import CookieBanner from '../components/utils/CookieBanner';
 import { getOrganizationSchema, getWebSiteSchema } from '../lib/schema';
 import { Providers } from './providers';
 import { Analytics } from "@vercel/analytics/next";
@@ -62,6 +63,7 @@ export default function RootLayout({ children }) {
           <Footer />
           <WhatsAppFloat />
           <SocialProofToast />
+          <CookieBanner />
           <Analytics />
         </Providers>
       </body>

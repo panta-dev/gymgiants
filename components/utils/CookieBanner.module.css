@@ -1,0 +1,137 @@
+.banner {
+  position: fixed;
+  bottom: var(--space-md);
+  left: var(--space-md);
+  right: var(--space-md);
+  background-color: var(--color-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-xl);
+  border: 1px solid var(--color-gray-100);
+  z-index: 9999; /* Ensure it's above everything */
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .banner {
+    left: auto;
+    right: var(--space-lg);
+    bottom: var(--space-lg);
+    width: 420px;
+  }
+}
+
+.container {
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+@media (min-width: 480px) {
+  .container {
+    padding: var(--space-lg);
+  }
+}
+
+.content {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: flex-start;
+}
+
+.icon {
+  color: var(--color-primary);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.text p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--color-gray-700);
+}
+
+.link {
+  color: var(--color-dark);
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.link:hover {
+  color: var(--color-primary);
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-sm);
+  justify-content: flex-end;
+}
+
+.declineBtn {
+  background: none;
+  border: 1px solid var(--color-gray-300);
+  color: var(--color-gray-700);
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.declineBtn:hover {
+  background-color: var(--color-gray-50);
+  border-color: var(--color-gray-400);
+  color: var(--color-dark);
+}
+
+.acceptBtn {
+  background-color: var(--color-dark);
+  border: 1px solid var(--color-dark);
+  color: var(--color-white);
+  padding: var(--space-xs) var(--space-md);
+  border-radius: var(--radius-sm);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.acceptBtn:hover {
+  background-color: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+/* Dark mode overrides */
+:global(.dark-mode) .banner {
+  background-color: var(--color-gray-900);
+  border-color: var(--color-gray-800);
+}
+
+:global(.dark-mode) .text p {
+  color: var(--color-gray-300);
+}
+
+:global(.dark-mode) .link {
+  color: var(--color-white);
+}
+
+:global(.dark-mode) .declineBtn {
+  border-color: var(--color-gray-700);
+  color: var(--color-gray-300);
+}
+
+:global(.dark-mode) .declineBtn:hover {
+  background-color: var(--color-gray-800);
+  color: var(--color-white);
+}
+
+:global(.dark-mode) .acceptBtn {
+  background-color: var(--color-white);
+  color: var(--color-dark);
+}
+
+:global(.dark-mode) .acceptBtn:hover {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
