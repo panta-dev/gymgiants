@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import ProductCard from '../../../components/product/ProductCard';
-import data from '../../../data/products.json';
+import { getProducts } from '../../../lib/products';
 import { getCollectionSchema, getBreadcrumbSchema } from '../../../lib/schema';
 import styles from '../../loja/Loja.module.css';
 
@@ -13,7 +13,8 @@ const COLLECTIONS_META = {
   'essentials': { title: 'Coleção Essentials | Gym Giants', desc: 'O básico que não é básico.' },
 };
 
-export function generateStaticParams() {
+export async function generateStaticParams() {
+  const data = await getProducts();
   const collections = [...new Set(data.products.map(p => p.collection))];
   return collections.map(slug => ({ slug }));
 }
@@ -33,6 +34,7 @@ export async function generateMetadata({ params }) {
 
 export default async function Colecao({ params }) {
   const { slug } = await params;
+  const data = await getProducts();
   const collectionProducts = data.products.filter(p => p.collection === slug);
 
   if (collectionProducts.length === 0) {

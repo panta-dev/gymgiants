@@ -8,10 +8,10 @@ import ReviewsCarousel from '../components/home/ReviewsCarousel';
 import NewsletterSection from '../components/home/NewsletterSection';
 import ScrollReveal from '../components/utils/ScrollReveal';
 
-// Mock data fetching, this is SSG so it runs at build time
-import data from '../data/products.json';
+import { getProducts } from '../lib/products';
 
-export default function Home() {
+export default async function Home() {
+  const data = await getProducts();
   const { products } = data;
   
   // Get new products

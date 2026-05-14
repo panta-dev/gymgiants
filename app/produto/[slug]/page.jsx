@@ -3,13 +3,13 @@ import ProductDetails from '../../../components/product/ProductDetails';
 import ProductCarousel from '../../../components/home/ProductCarousel';
 import { getProductSchema, getBreadcrumbSchema } from '../../../lib/schema';
 
-// Mock data fetching, this is SSG so it runs at build time
-import data from '../../../data/products.json';
+import { getProducts, getProductBySlug } from '../../../lib/products';
 
 const BASE_URL = 'https://gymgiants.com.br';
 
 // Generate static params for SSG
-export function generateStaticParams() {
+export async function generateStaticParams() {
+  const data = await getProducts();
   return data.products.map((product) => ({
     slug: product.slug,
   }));
@@ -17,7 +17,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
-  const product = data.products.find(p => p.slug === resolvedParams.slug);
+  const product = await getProductBySlug(resolvedParams.slug);
   
   if (!product) {
     return {
@@ -62,12 +62,13 @@ export async function generateMetadata({ params }) {
 
 export default async function ProductPage({ params }) {
   const resolvedParams = await params;
-  const product = data.products.find(p => p.slug === resolvedParams.slug);
+  const product = await getProductBySlug(resolvedParams.slug);
 
   if (!product) {
     notFound();
   }
   
+  const data = await getProducts();
   // Related products from the same collection
   const relatedProducts = data.products
     .filter(p => p.collection === product.collection && p.id !== product.id)

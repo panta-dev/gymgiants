@@ -1,12 +1,13 @@
 import LojaClient from '../../components/loja/LojaClient';
-import data from '../../data/products.json';
+import { getProducts } from '../../lib/products';
 
 export const metadata = {
   title: 'Todos os Produtos | Gym Giants',
   description: 'Confira todas as coleções de roupas fitness premium da Gym Giants. Vista sua obsessão e domine o treino.',
 };
 
-export default function Loja() {
+export default async function Loja() {
+  const data = await getProducts();
   const { products } = data;
   
   return (
