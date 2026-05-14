@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
 import styles from './ImageGallery.module.css';
 
 export default function ImageGallery({ images, altText = 'Produto' }) {
@@ -13,10 +14,13 @@ export default function ImageGallery({ images, altText = 'Produto' }) {
   return (
     <div className={styles.gallery}>
       <div className={styles.mainImageWrap}>
-        <img 
+        <Image 
           src={images[activeIndex]} 
           alt={`${altText} - Vista ${activeIndex + 1}`} 
+          fill
           className={styles.mainImage}
+          sizes="(max-width: 768px) 100vw, 50vw"
+          priority={true}
         />
         {/* Placeholder for zoom on hover functionality if needed later */}
       </div>
@@ -30,7 +34,9 @@ export default function ImageGallery({ images, altText = 'Produto' }) {
               className={`${styles.thumbBtn} ${idx === activeIndex ? styles.active : ''}`}
               aria-label={`Ver imagem ${idx + 1}`}
             >
-              <img src={img} alt="" className={styles.thumbImage} />
+              <div style={{ position: 'relative', width: '100%', height: '100%' }}>
+                <Image src={img} alt="" fill className={styles.thumbImage} sizes="10vw" />
+              </div>
             </button>
           ))}
         </div>
