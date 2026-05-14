@@ -38,19 +38,24 @@ export default function SizeGuideModal({ isOpen, onClose }) {
                 </thead>
                 <tbody>
                   <tr>
+                    <td>P</td>
+                    <td>70</td>
+                    <td>52</td>
+                  </tr>
+                  <tr>
                     <td>M</td>
+                    <td>72</td>
+                    <td>54</td>
+                  </tr>
+                  <tr>
+                    <td>G</td>
                     <td>74</td>
                     <td>56</td>
                   </tr>
                   <tr>
-                    <td>G</td>
+                    <td>GG</td>
                     <td>76</td>
                     <td>58</td>
-                  </tr>
-                  <tr>
-                    <td>GG</td>
-                    <td>78</td>
-                    <td>61</td>
                   </tr>
                 </tbody>
               </table>

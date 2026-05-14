@@ -22,19 +22,24 @@ export default function GuiaTamanhos() {
           </thead>
           <tbody>
             <tr style={{ borderBottom: '1px solid var(--color-gray-200)' }}>
+              <td style={{ padding: 'var(--space-sm) 0', fontWeight: 'bold' }}>P</td>
+              <td style={{ padding: 'var(--space-sm) 0' }}>70</td>
+              <td style={{ padding: 'var(--space-sm) 0' }}>52</td>
+            </tr>
+            <tr style={{ borderBottom: '1px solid var(--color-gray-200)' }}>
               <td style={{ padding: 'var(--space-sm) 0', fontWeight: 'bold' }}>M</td>
-              <td style={{ padding: 'var(--space-sm) 0' }}>74</td>
-              <td style={{ padding: 'var(--space-sm) 0' }}>56</td>
+              <td style={{ padding: 'var(--space-sm) 0' }}>72</td>
+              <td style={{ padding: 'var(--space-sm) 0' }}>54</td>
             </tr>
             <tr style={{ borderBottom: '1px solid var(--color-gray-200)' }}>
               <td style={{ padding: 'var(--space-sm) 0', fontWeight: 'bold' }}>G</td>
-              <td style={{ padding: 'var(--space-sm) 0' }}>76</td>
-              <td style={{ padding: 'var(--space-sm) 0' }}>58</td>
+              <td style={{ padding: 'var(--space-sm) 0' }}>74</td>
+              <td style={{ padding: 'var(--space-sm) 0' }}>56</td>
             </tr>
             <tr>
               <td style={{ padding: 'var(--space-sm) 0', fontWeight: 'bold' }}>GG</td>
-              <td style={{ padding: 'var(--space-sm) 0' }}>78</td>
-              <td style={{ padding: 'var(--space-sm) 0' }}>61</td>
+              <td style={{ padding: 'var(--space-sm) 0' }}>76</td>
+              <td style={{ padding: 'var(--space-sm) 0' }}>58</td>
             </tr>
           </tbody>
         </table>
