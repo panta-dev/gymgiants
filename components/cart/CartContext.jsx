@@ -1,6 +1,7 @@
 'use client';
-
+ 
 import { createContext, useContext, useState, useEffect } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { getCheckoutUrl } from '../../lib/yampi';
 
 const CartContext = createContext();
@@ -60,6 +61,7 @@ export function CartProvider({ children }) {
         quantity: variant.quantity || 1
       }];
     });
+    triggerToast('Produto adicionado ao carrinho!');
     // setIsOpen(true); // Desabilitado a pedido do usuário
   };
 
@@ -82,11 +84,18 @@ export function CartProvider({ children }) {
   
   const toggleCart = () => setIsOpen(prev => !prev);
   const closeCart = () => setIsOpen(false);
+  const openCart = () => setIsOpen(true);
 
   const cartCount = items.reduce((total, item) => total + item.quantity, 0);
   const cartTotal = items.reduce((total, item) => total + (item.price * item.quantity), 0);
 
   const [isCheckingOut, setIsCheckingOut] = useState(false);
+  const [toast, setToast] = useState({ show: false, message: '' });
+
+  const triggerToast = (message) => {
+    setToast({ show: true, message });
+    setTimeout(() => setToast({ show: false, message: '' }), 3000);
+  };
 
   useEffect(() => {
     const handlePageShow = () => {
@@ -127,10 +136,36 @@ export function CartProvider({ children }) {
       clearCart,
       toggleCart,
       closeCart,
+      openCart,
       checkout,
       isCheckingOut
     }}>
       {children}
+      <AnimatePresence>
+        {toast.show && (
+          <motion.div
+            initial={{ opacity: 0, y: -20, x: '-50%' }}
+            animate={{ opacity: 1, y: 0, x: '-50%' }}
+            exit={{ opacity: 0, y: -20, x: '-50%' }}
+            style={{
+              position: 'fixed',
+              top: '20px',
+              left: '50%',
+              backgroundColor: 'var(--color-primary)',
+              color: 'var(--color-white)',
+              padding: '12px 24px',
+              borderRadius: 'var(--radius-md)',
+              boxShadow: 'var(--shadow-lg)',
+              zIndex: 9999,
+              fontSize: '0.875rem',
+              fontWeight: '600',
+              pointerEvents: 'none'
+            }}
+          >
+            {toast.message}
+          </motion.div>
+        )}
+      </AnimatePresence>
     </CartContext.Provider>
   );
 }

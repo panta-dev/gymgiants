@@ -18,7 +18,7 @@ export default function ProductDetails({ product }) {
   const [isAdding, setIsAdding] = useState(false);
   const [added, setAdded] = useState(false);
   const [sizeError, setSizeError] = useState(false);
-  const { addToCart, checkout } = useCart();
+  const { addToCart, checkout, openCart } = useCart();
 
   useEffect(() => {
     // Save to recently viewed
@@ -64,8 +64,9 @@ export default function ProductDetails({ product }) {
       alert('Por favor, selecione uma cor.');
       return;
     }
-    // Add to cart and open drawer (handled by addToCart)
+    // Add to cart and open drawer
     addToCart(product, { size, color, quantity: 1 });
+    openCart();
   };
 
   return (
