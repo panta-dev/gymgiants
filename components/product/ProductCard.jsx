@@ -40,6 +40,17 @@ function ProductCard({ product }) {
         <Link href={`/produto/${product.slug}`}>
           <h3 className="product-card__name">{product.name}</h3>
         </Link>
+        
+        {/* Estrelas de Avaliação */}
+        <div style={{ display: 'flex', alignItems: 'center', gap: '2px', marginBottom: '8px', color: '#F59E0B' }}>
+          {[1, 2, 3, 4, 5].map(i => (
+            <svg key={i} width="12" height="12" viewBox="0 0 24 24" fill={i <= 4 ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.5">
+              <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+            </svg>
+          ))}
+          <span style={{ fontSize: '0.75rem', color: '#6B7280', marginLeft: '4px' }}>4.8</span>
+        </div>
+        
         <div className="product-card__prices">
           {product.compareAtPrice > product.price && (
             <span className="product-card__price--original">

@@ -7,6 +7,7 @@ import SizeSelector from './SizeSelector';
 import ColorSelector from './ColorSelector';
 import ProductTabs from './ProductTabs';
 import StickyBuyBar from './StickyBuyBar';
+import ReviewsSection from './ReviewsSection';
 import { useCart } from '../cart/CartContext';
 import { formatPrice } from '../../lib/utils';
 import styles from './ProductDetails.module.css';
@@ -68,6 +69,7 @@ export default function ProductDetails({ product }) {
   };
 
   return (
+    <>
     <div className={styles.container}>
       <div className={styles.galleryCol}>
         <ImageGallery images={product.images} altText={product.name} />
@@ -79,6 +81,17 @@ export default function ProductDetails({ product }) {
         </nav>
         
         <h1 className={styles.title}>{product.name}</h1>
+        
+        <div style={{ display: 'flex', alignItems: 'center', gap: '4px', marginBottom: '12px' }}>
+          <div style={{ display: 'flex', color: '#F59E0B' }}>
+            {[1, 2, 3, 4, 5].map(i => (
+              <svg key={i} width="16" height="16" viewBox="0 0 24 24" fill={i <= 4 ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.5">
+                <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
+              </svg>
+            ))}
+          </div>
+          <span style={{ fontSize: '0.875rem', color: '#6B7280' }}>(4.8/5 - 30 avaliações)</span>
+        </div>
         
         <div className={styles.prices}>
           {product.compareAtPrice > product.price && (
@@ -189,5 +202,9 @@ export default function ProductDetails({ product }) {
       {/* Sticky buy bar for mobile */}
       <StickyBuyBar product={product} size={size} color={color} onBuy={handleBuyNow} />
     </div>
+    <div className="container">
+      <ReviewsSection />
+    </div>
+    </>
   );
 }
