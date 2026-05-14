@@ -89,7 +89,11 @@ export function CartProvider({ children }) {
   const [isCheckingOut, setIsCheckingOut] = useState(false);
 
   useEffect(() => {
-    setIsCheckingOut(false);
+    const handlePageShow = () => {
+      setIsCheckingOut(false);
+    };
+    window.addEventListener('pageshow', handlePageShow);
+    return () => window.removeEventListener('pageshow', handlePageShow);
   }, []);
 
   const checkout = async () => {
