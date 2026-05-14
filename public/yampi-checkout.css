@@ -3,13 +3,10 @@
    ════════════════════════════════════════════ */
 
 /* 
-   Este arquivo contém o CSS personalizado para alinhar o checkout da Yampi
-   com a identidade visual do projeto Gym Giants.
+   Este arquivo foi atualizado para dar mais PROFUNDIDADE e CORRIGIR a sobreposição
+   de textos nos inputs (causada por conflito com as floating labels da Yampi).
    
-   CORES USADAS:
-   - Primária: #DC143C (Crimson)
-   - Escuro: #1A1A1A
-   - Fundo Claro: #F5F5F5
+   Aplicando princípios da skill "Design Spells" para um visual premium.
 */
 
 :root {
@@ -19,56 +16,106 @@
   --color-black: #000000 !important;
   --color-dark: #1A1A1A !important;
   --color-white: #FFFFFF !important;
-  --color-gray-100: #F5F5F5 !important;
+  --color-gray-50: #F9FAFB !important;
+  --color-gray-100: #F3F4F6 !important;
   --color-gray-200: #E5E7EB !important;
   --color-gray-400: #9CA3AF !important;
-  --color-gray-600: #4B5563 !important;
   
   --font-display: 'Outfit', sans-serif !important;
   --font-body: 'Inter', sans-serif !important;
   
-  --radius-md: 8px !important;
-  --radius-lg: 12px !important;
+  --radius-sm: 6px !important;
+  --radius-md: 10px !important;
+  --radius-lg: 16px !important;
   
-  --transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1) !important;
+  /* Sombras para dar PROFUNDIDADE */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06) !important;
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04) !important;
+  --shadow-glow: 0 0 15px rgba(220, 20, 60, 0.15) !important;
 }
 
-/* ═══ RESET & BASE ═══ */
-body, .yampi-checkout, #checkout {
-  background-color: var(--color-white) !important;
-  color: var(--color-black) !important;
+/* ═══ FUNDO DA PÁGINA ═══ */
+body, .yampi-checkout {
+  background-color: var(--color-gray-50) !important;
+  color: var(--color-dark) !important;
   font-family: var(--font-body) !important;
-  -webkit-font-smoothing: antialiased !important;
+  background-image: radial-gradient(circle at top right, rgba(220, 20, 60, 0.03), transparent 400px) !important;
+}
+
+/* ═══ CONTAINER PRINCIPAL (CARD) ═══ */
+/* Adicionando profundidade ao card principal */
+.checkout-container, 
+.card-checkout, 
+#checkout-app,
+.identificacao-container {
+  background-color: var(--color-white) !important;
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--shadow-xl) !important;
+  border: 1px solid rgba(0, 0, 0, 0.03) !important;
+  padding: 30px !important;
+  transition: transform 0.3s ease !important;
 }
 
 /* ═══ TIPOGRAFIA ═══ */
 h1, h2, h3, h4, h5, h6,
-.title, .section-title, .box-title {
+.title, .section-title {
   font-family: var(--font-display) !important;
   font-weight: 700 !important;
   color: var(--color-black) !important;
+  letter-spacing: -0.02em !important;
 }
 
-/* ═══ BOTÕES (FINALIZAR COMPRA) ═══ */
-/* Alvos comuns na Yampi: .btn-primary, .btn-submit, .btn-success */
+/* ═══ INPUTS & FORMULÁRIOS (CORREÇÃO) ═══ */
+/* 
+   Removido padding forçado que causava sobreposição das floating labels da Yampi.
+   Agora alteramos apenas cores, bordas e sombras para manter a funcionalidade.
+*/
+.form-control,
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  border: 1.5px solid var(--color-gray-200) !important;
+  border-radius: var(--radius-md) !important;
+  font-family: var(--font-body) !important;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  background-color: var(--color-white) !important;
+  box-shadow: var(--shadow-sm) !important;
+}
+
+/* Efeito de foco premium */
+.form-control:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--color-primary) !important;
+  box-shadow: 0 0 0 4px rgba(220, 20, 60, 0.1) !important;
+  outline: none !important;
+}
+
+/* ═══ BOTÃO DE AÇÃO (IR PARA ENTREGA / FINALIZAR) ═══ */
 .btn-primary,
 .btn-checkout,
 .btn-submit,
 .btn-success,
-[type="submit"],
-.yampi-btn-primary {
-  background-color: var(--color-primary) !important;
-  border-color: var(--color-primary) !important;
+[type="submit"] {
+  /* Gradiente para dar mais vida e profundidade */
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%) !important;
+  border: none !important;
   color: var(--color-white) !important;
   font-family: var(--font-display) !important;
   font-weight: 700 !important;
   text-transform: uppercase !important;
-  letter-spacing: 0.08em !important;
+  letter-spacing: 0.1em !important;
   border-radius: var(--radius-md) !important;
-  transition: all var(--transition-base) !important;
-  padding: 14px 28px !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  padding: 16px 32px !important;
   font-size: 1rem !important;
-  box-shadow: 0 4px 6px rgba(220, 20, 60, 0.1) !important;
+  box-shadow: 0 4px 12px rgba(220, 20, 60, 0.2) !important;
+  cursor: pointer !important;
 }
 
 .btn-primary:hover,
@@ -76,121 +123,61 @@ h1, h2, h3, h4, h5, h6,
 .btn-submit:hover,
 .btn-success:hover,
 [type="submit"]:hover {
-  background-color: var(--color-primary-dark) !important;
-  border-color: var(--color-primary-dark) !important;
   transform: translateY(-2px) !important;
-  box-shadow: 0 8px 16px rgba(220, 20, 60, 0.24) !important;
+  box-shadow: 0 8px 20px rgba(220, 20, 60, 0.35) !important;
+  filter: brightness(1.05) !important;
 }
 
 .btn-primary:active,
-.btn-checkout:active,
-.btn-submit:active {
+.btn-checkout:active {
   transform: translateY(0) !important;
 }
 
-/* ═══ INPUTS & FORMULÁRIOS ═══ */
-.form-control,
-input[type="text"],
-input[type="email"],
-input[type="tel"],
-select,
-textarea {
-  border: 2px solid var(--color-gray-200) !important;
-  border-radius: var(--radius-md) !important;
-  padding: 12px 16px !important;
-  font-family: var(--font-body) !important;
-  transition: all 0.2s ease !important;
-  background-color: var(--color-white) !important;
-}
-
-.form-control:focus,
-input:focus,
-select:focus,
-textarea:focus {
-  border-color: var(--color-black) !important;
-  box-shadow: 0 0 0 4px rgba(0, 0, 0, 0.05) !important;
-  outline: none !important;
-}
-
-/* Placeholder */
-::placeholder {
-  color: var(--color-gray-400) !important;
-}
-
-/* ═══ LINKS ═══ */
-a {
-  color: var(--color-primary) !important;
-  transition: color 0.2s ease !important;
-}
-
-a:hover {
-  color: var(--color-primary-dark) !important;
-  text-decoration: underline !important;
-}
-
 /* ═══ RESUMO DO PEDIDO / SIDEBAR ═══ */
+/* Efeito de profundidade e "glassmorphism" leve */
 .summary,
 .order-summary,
-.sidebar,
-.box-summary {
-  background-color: var(--color-gray-100) !important;
-  border-radius: var(--radius-lg) !important;
+.sidebar {
+  background-color: var(--color-gray-50) !important;
+  border-radius: var(--radius-md) !important;
   border: 1px solid var(--color-gray-200) !important;
-  padding: 20px !important;
+  padding: 24px !important;
+  box-shadow: var(--shadow-md) !important;
 }
 
-/* Itens no resumo */
-.summary-item, .product-item {
-  border-bottom: 1px solid var(--color-gray-200) !important;
-  padding: 12px 0 !important;
-}
-
-/* Preços */
-.price, .total-price {
+/* Destaque para o preço total */
+.total-price, .price-highlight {
   font-family: var(--font-display) !important;
-  font-weight: 700 !important;
+  font-size: 1.5rem !important;
   color: var(--color-primary) !important;
+  font-weight: 800 !important;
 }
 
-/* ═══ ETAPAS DO CHECKOUT ═══ */
-.step-active,
-.active-step,
-.current-step,
-.step-number.active {
-  color: var(--color-primary) !important;
-  border-color: var(--color-primary) !important;
-  font-weight: 700 !important;
-}
-
-.step-number {
-  background-color: var(--color-white) !important;
-  border: 2px solid var(--color-gray-200) !important;
-  border-radius: 50% !important;
-}
-
+/* ═══ ETAPAS DO CHECKOUT (1 de 3) ═══ */
 .step-number.active {
   background-color: var(--color-primary) !important;
-  color: var(--color-white) !important;
-  border-color: var(--color-primary) !important;
+  box-shadow: 0 0 10px rgba(220, 20, 60, 0.3) !important;
 }
 
-/* ═══ BADGES & TAGS ═══ */
-.badge,
-.tag,
-.discount-badge {
+/* ═══ MARCADORES DE SELEÇÃO (CHECKBOX / RADIO) ═══ */
+input[type="radio"]:checked,
+input[type="checkbox"]:checked {
+  border-color: var(--color-primary) !important;
   background-color: var(--color-primary) !important;
-  color: var(--color-white) !important;
-  font-family: var(--font-display) !important;
+}
+
+/* ═══ TEXTO DE POLÍTICAS E RODAPÉ ═══ */
+.footer, .policies-text {
+  color: var(--color-gray-400) !important;
+  font-size: 0.85rem !important;
+}
+
+.policies-text a {
+  color: var(--color-primary) !important;
   font-weight: 600 !important;
-  border-radius: 4px !important;
+  text-decoration: none !important;
 }
 
-/* ═══ LOADING & SKELETONS ═══ */
-.loading-bar, .spinner {
-  border-top-color: var(--color-primary) !important;
-}
-
-/* ═══ NOTIFICAÇÕES ═══ */
-.toast-success, .alert-success {
-  border-left: 4px solid var(--color-primary) !important;
+.policies-text a:hover {
+  text-decoration: underline !important;
 }
