@@ -94,7 +94,10 @@ export default function HeroBanner() {
       <div className={`container ${styles.wrapper}`}>
         {/* Left: Text Content */}
         <div className={styles.textCol}>
-          <span className={styles.tag} data-animate="hero-reveal">🔥 COLEÇÃO LIMITADA</span>
+          <span className={styles.tag} data-animate="hero-reveal">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" style={{ marginRight: '4px', verticalAlign: 'middle' }}><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.5-4.5 2-4.5 2.5 0 2 1.5 3.5 3 .5 1 .5 2 .5 3 0 .5 0 1 .5 1.5s1.5 1 2 2.5c.5 1.5.5 3.5-1 5-1.5 1.5-3.5 2-5 2-2.5 0-4.5-1.5-4.5-4.5z"/></svg>
+            COLEÇÃO LIMITADA
+          </span>
 
           <h1 className={styles.heading} data-animate="hero-reveal">
             VISTA-SE<br />
