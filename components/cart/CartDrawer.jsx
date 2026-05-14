@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useCart } from './CartContext';
 import { formatPrice } from '../../lib/utils';
 import Image from 'next/image';
+import Link from 'next/link';
 import productsData from '../../data/products.json';
 import styles from './CartDrawer.module.css';
 
@@ -168,6 +169,14 @@ export default function CartDrawer() {
               <span>{formatPrice(cartTotal)}</span>
             </div>
             <p className={styles.summaryNote}>Frete e descontos calculados no checkout.</p>
+            <Link 
+              href="/carrinho" 
+              onClick={closeCart}
+              className="btn btn--outline btn--full btn--lg"
+              style={{ marginBottom: 'var(--space-sm)', display: 'flex', justifyContent: 'center', alignItems: 'center' }}
+            >
+              Ver Carrinho
+            </Link>
             <button 
               onClick={checkout} 
               disabled={isCheckingOut}
