@@ -1,20 +1,27 @@
 .trustBar {
   background-color: var(--color-gray-100);
   border-bottom: 1px solid var(--color-gray-200);
-  padding: var(--space-md) 0;
+  padding: var(--space-sm) 0;
+  overflow: hidden;
 }
 
-.grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: var(--space-md);
+.marquee {
+  width: 100%;
+  overflow: hidden;
+}
+
+.track {
+  display: flex;
+  width: max-content;
+  animation: scroll 30s linear infinite;
 }
 
 .item {
   display: flex;
   align-items: center;
   gap: var(--space-sm);
-  justify-content: center;
+  padding: 0 var(--space-xl);
+  flex: 0 0 auto;
 }
 
 .icon {
@@ -28,52 +35,26 @@
   text-transform: uppercase;
   color: var(--color-black);
   margin-bottom: 2px;
+  white-space: nowrap;
 }
 
 .desc {
   font: var(--font-caption);
   color: var(--color-gray-600);
+  white-space: nowrap;
 }
 
-@media (max-width: 1024px) {
-  .grid {
-    grid-template-columns: repeat(2, 1fr);
-    row-gap: var(--space-md);
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
   }
-  .item {
-    justify-content: flex-start;
+  100% {
+    transform: translateX(-50%);
   }
 }
 
-@media (max-width: 480px) {
-  .grid {
-    display: flex;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    gap: var(--space-md);
-    padding: var(--space-sm) var(--space-md);
-    -ms-overflow-style: none;
-    scrollbar-width: none;
-  }
-  
-  .grid::-webkit-scrollbar {
-    display: none;
-  }
-  
-  .item {
-    flex: 0 0 75%;
-    scroll-snap-align: center;
-    justify-content: center;
-    background: var(--color-white);
-    padding: var(--space-md);
-    border-radius: var(--radius-md);
-    box-shadow: var(--shadow-sm);
-    flex-direction: column;
-    text-align: center;
-    gap: var(--space-xs);
-  }
-  
-  .icon {
-    margin-bottom: 4px;
+@media (hover: hover) {
+  .track:hover {
+    animation-play-state: paused;
   }
 }

@@ -49,10 +49,19 @@ const TRUST_ITEMS = [
 export default function TrustBar() {
   return (
     <div className={styles.trustBar}>
-      <div className="container">
-        <div className={styles.grid}>
+      <div className={styles.marquee}>
+        <div className={styles.track}>
           {TRUST_ITEMS.map((item, idx) => (
             <div key={idx} className={styles.item}>
+              <div className={styles.icon}>{item.icon}</div>
+              <div>
+                <h4 className={styles.title}>{item.title}</h4>
+                <p className={styles.desc}>{item.desc}</p>
+              </div>
+            </div>
+          ))}
+          {TRUST_ITEMS.map((item, idx) => (
+            <div key={`dup-${idx}`} className={styles.item}>
               <div className={styles.icon}>{item.icon}</div>
               <div>
                 <h4 className={styles.title}>{item.title}</h4>
