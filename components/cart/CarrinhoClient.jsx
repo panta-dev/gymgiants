@@ -20,6 +20,10 @@ export default function CarrinhoClient({ products }) {
 
   const [recommendation, setRecommendation] = useState(null);
   const [recentlyViewedProducts, setRecentlyViewedProducts] = useState([]);
+  
+  // Selection Mode State
+  const [isSelectionMode, setIsSelectionMode] = useState(false);
+  const [selectedIndices, setSelectedIndices] = useState([]);
 
   const FREE_SHIPPING_THRESHOLD = 199;
   const missingForFreeShipping = FREE_SHIPPING_THRESHOLD - cartTotal;
@@ -42,6 +46,23 @@ export default function CarrinhoClient({ products }) {
       setRecommendation(candidate);
     }
   }, [items, products]);
+
+  const handleRemoveSelected = () => {
+    // Remove from highest index to lowest to avoid shifting issues
+    const sortedIndices = [...selectedIndices].sort((a, b) => b - a);
+    sortedIndices.forEach(index => {
+      removeFromCart(index);
+    });
+    setSelectedIndices([]);
+    setIsSelectionMode(false);
+  };
+
+  const handleClearCart = () => {
+    // Remove all items
+    items.forEach((_, index) => removeFromCart(index));
+    setSelectedIndices([]);
+    setIsSelectionMode(false);
+  };
 
   return (
     <div className="container" style={{ padding: 'var(--space-2xl) 0' }}>
@@ -87,9 +108,73 @@ export default function CarrinhoClient({ products }) {
                 </div>
               </div>
 
+              {/* Selection Bar */}
+              <div className={styles.selectionBar}>
+                {!isSelectionMode ? (
+                  <button onClick={() => setIsSelectionMode(true)} className="btn btn--secondary btn--sm">
+                    Selecionar
+                  </button>
+                ) : (
+                  <div className={styles.selectionActions}>
+                    <button 
+                      onClick={() => {
+                        if (selectedIndices.length === items.length) {
+                          setSelectedIndices([]);
+                        } else {
+                          setSelectedIndices(items.map((_, i) => i));
+                        }
+                      }} 
+                      className="btn btn--secondary btn--sm"
+                    >
+                      {selectedIndices.length === items.length ? 'Desmarcar Tudo' : 'Selecionar Tudo'}
+                    </button>
+                    
+                    <button 
+                      onClick={handleRemoveSelected} 
+                      className="btn btn--danger btn--sm"
+                      disabled={selectedIndices.length === 0}
+                    >
+                      Remover ({selectedIndices.length})
+                    </button>
+
+                    <button 
+                      onClick={handleClearCart} 
+                      className="btn btn--outline btn--sm"
+                      disabled={selectedIndices.length !== items.length}
+                      title={selectedIndices.length !== items.length ? "Selecione todos os itens para limpar o carrinho" : ""}
+                    >
+                      Limpar Carrinho
+                    </button>
+
+                    <button 
+                      onClick={() => { setIsSelectionMode(false); setSelectedIndices([]); }} 
+                      className="btn btn--text btn--sm"
+                    >
+                      Cancelar
+                    </button>
+                  </div>
+                )}
+              </div>
+
               <div className={styles.itemsList}>
                 {items.map((item, index) => (
                   <div key={`${item.id}-${item.size}-${item.color}-${index}`} className={styles.item}>
+                    {isSelectionMode && (
+                      <div className={styles.checkboxWrapper}>
+                        <input 
+                          type="checkbox" 
+                          checked={selectedIndices.includes(index)}
+                          onChange={() => {
+                            if (selectedIndices.includes(index)) {
+                              setSelectedIndices(selectedIndices.filter(i => i !== index));
+                            } else {
+                              setSelectedIndices([...selectedIndices, index]);
+                            }
+                          }}
+                          className={styles.checkbox}
+                        />
+                      </div>
+                    )}
                     <div className={styles.itemImage}>
                       <img src={item.image} alt={item.name} />
                     </div>
@@ -98,9 +183,11 @@ export default function CarrinhoClient({ products }) {
                         <Link href={`/produto/${item.slug}`} className={styles.itemName}>
                           {item.name}
                         </Link>
-                        <button onClick={() => removeFromCart(index)} className={styles.removeBtn} aria-label="Remover item">
-                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
-                        </button>
+                        {!isSelectionMode && (
+                          <button onClick={() => removeFromCart(index)} className={styles.removeBtn} aria-label="Remover item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path></svg>
+                          </button>
+                        )}
                       </div>
                       <div className={styles.itemMeta}>
                         {item.size && <span>Tamanho: <strong>{item.size.toUpperCase()}</strong></span>}
