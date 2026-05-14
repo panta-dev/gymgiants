@@ -7,6 +7,9 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { useCart } from '../cart/CartContext';
 import AnnouncementBar from './AnnouncementBar';
 import styles from './Header.module.css';
+import productsData from '../../data/products.json';
+
+const products = productsData.products;
 
 const NAV_LINKS = [
   { label: 'Início', href: '/' },
@@ -33,6 +36,23 @@ export default function Header() {
   const { cartCount, toggleCart } = useCart();
   const pathname = usePathname();
   const isHome = pathname === '/';
+  
+  const [searchQuery, setSearchQuery] = useState('');
+  const [searchResults, setSearchResults] = useState([]);
+
+  const handleSearchChange = (e) => {
+    const query = e.target.value;
+    setSearchQuery(query);
+    if (query.trim() === '') {
+      setSearchResults([]);
+      return;
+    }
+    const filtered = products.filter(p => 
+      p.name.toLowerCase().includes(query.toLowerCase()) ||
+      p.collection.toLowerCase().includes(query.toLowerCase())
+    ).slice(0, 5);
+    setSearchResults(filtered);
+  };
 
   useEffect(() => {
     const handler = () => setScrolled(window.scrollY > 50);
@@ -142,17 +162,52 @@ export default function Header() {
       {/* Search Modal */}
       {searchOpen && (
         <div className={styles.searchModal}>
-          <div className={styles.searchOverlay} onClick={() => setSearchOpen(false)}></div>
+          <div className={styles.searchOverlay} onClick={() => { setSearchOpen(false); setSearchQuery(''); setSearchResults([]); }}></div>
           <div className={styles.searchContainer}>
-            <form className={styles.searchForm} onSubmit={(e) => { e.preventDefault(); window.location.href = '/loja'; }}>
-              <input type="text" placeholder="Buscar produtos, coleções..." className={styles.searchInput} autoFocus />
+            <form className={styles.searchForm} onSubmit={(e) => { e.preventDefault(); window.location.href = `/loja?search=${searchQuery}`; }}>
+              <input 
+                type="text" 
+                placeholder="Buscar produtos, coleções..." 
+                className={styles.searchInput} 
+                autoFocus 
+                value={searchQuery}
+                onChange={handleSearchChange}
+              />
               <button type="submit" className={styles.searchBtn}>
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
                   <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
                 </svg>
               </button>
             </form>
-            <button className={styles.searchClose} onClick={() => setSearchOpen(false)}>
+            
+            {searchResults.length > 0 && (
+              <div className={styles.searchResults}>
+                {searchResults.map(p => (
+                  <Link 
+                    key={p.id} 
+                    href={`/produto/${p.slug}`} 
+                    className={styles.searchResultItem}
+                    onClick={() => { setSearchOpen(false); setSearchQuery(''); setSearchResults([]); }}
+                  >
+                    <div className={styles.searchResultImgWrap}>
+                      <img src={p.images[0]} alt={p.name} className={styles.searchResultImg} />
+                    </div>
+                    <div className={styles.searchResultInfo}>
+                      <span className={styles.searchResultName}>{p.name}</span>
+                      <span className={styles.searchResultPrice}>R$ {p.price.toFixed(2)}</span>
+                    </div>
+                  </Link>
+                ))}
+              </div>
+            )}
+            
+            {searchQuery.trim() !== '' && searchResults.length === 0 && (
+              <div className={styles.noResults}>
+                Nenhum produto encontrado para "{searchQuery}"
+              </div>
+            )}
+
+            <button className={styles.searchClose} onClick={() => { setSearchOpen(false); setSearchQuery(''); setSearchResults([]); }}>
               ✕
             </button>
           </div>
