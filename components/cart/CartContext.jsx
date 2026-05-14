@@ -60,7 +60,7 @@ export function CartProvider({ children }) {
         quantity: variant.quantity || 1
       }];
     });
-    setIsOpen(true);
+    // setIsOpen(true); // Desabilitado a pedido do usuário
   };
 
   const removeFromCart = (index) => {

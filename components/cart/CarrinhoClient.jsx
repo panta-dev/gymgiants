@@ -137,14 +137,15 @@ export default function CarrinhoClient({ products }) {
                       Remover ({selectedIndices.length})
                     </button>
 
-                    <button 
-                      onClick={handleClearCart} 
-                      className="btn btn--outline btn--sm"
-                      disabled={selectedIndices.length !== items.length}
-                      title={selectedIndices.length !== items.length ? "Selecione todos os itens para limpar o carrinho" : ""}
-                    >
-                      Limpar Carrinho
-                    </button>
+                    {selectedIndices.length === items.length && items.length > 0 && (
+                      <button 
+                        onClick={handleClearCart} 
+                        className="btn btn--danger btn--sm"
+                        style={{ backgroundColor: 'var(--color-primary)', borderColor: 'var(--color-primary)', color: 'var(--color-white)' }}
+                      >
+                        Limpar Carrinho
+                      </button>
+                    )}
 
                     <button 
                       onClick={() => { setIsSelectionMode(false); setSelectedIndices([]); }} 
@@ -225,7 +226,8 @@ export default function CarrinhoClient({ products }) {
                       </Link>
                       <span className={styles.bumpPrice}>{formatPrice(recommendation.price)}</span>
                       <button 
-                        className="btn btn--secondary btn--sm"
+                        className="btn btn--primary btn--sm"
+                        style={{ backgroundColor: 'var(--color-primary)', borderColor: 'var(--color-primary)', color: 'var(--color-white)' }}
                         onClick={() => {
                           addToCart(recommendation, { 
                             size: recommendation.sizes?.[0] || 'm', 
