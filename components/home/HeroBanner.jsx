@@ -131,7 +131,7 @@ export default function HeroBanner() {
             <Link href="/loja" className="btn btn--primary btn--lg">
               Comprar Agora
             </Link>
-            <Link href="/colecao/dragon-ball" className="btn btn--outline btn--white btn--lg">
+            <Link href="/colecao/dragon-ball" className="btn btn--white btn--lg">
               Ver Dragon Ball
             </Link>
           </div>
