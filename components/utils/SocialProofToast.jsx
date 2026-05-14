@@ -25,6 +25,14 @@ export default function SocialProofToast() {
   const [visible, setVisible] = useState(false);
   const [dismissed, setDismissed] = useState(false);
   const [notification, setNotification] = useState(null);
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    setIsMobile(window.innerWidth < 768);
+    const handleResize = () => setIsMobile(window.innerWidth < 768);
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
 
   const generateNotification = useCallback(() => {
     const product = PRODUCTS[Math.floor(Math.random() * PRODUCTS.length)];
@@ -59,7 +67,7 @@ export default function SocialProofToast() {
     };
   }, [dismissed, generateNotification]);
 
-  if (dismissed || !notification) return null;
+  if (dismissed || !notification || isMobile) return null;
 
   return (
     <div className={`${styles.toast} ${visible ? styles.visible : ''}`} role="status" aria-live="polite">

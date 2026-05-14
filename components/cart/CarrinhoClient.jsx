@@ -24,6 +24,22 @@ export default function CarrinhoClient({ products }) {
   // Selection Mode State
   const [isSelectionMode, setIsSelectionMode] = useState(false);
   const [selectedIndices, setSelectedIndices] = useState([]);
+  const [isStickyVisible, setIsStickyVisible] = useState(false);
+
+  useEffect(() => {
+    const buttonEl = document.querySelector('[data-checkout-button]');
+    if (!buttonEl) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setIsStickyVisible(!entry.isIntersecting);
+      },
+      { threshold: 0, rootMargin: '-60px 0px 0px 0px' }
+    );
+
+    observer.observe(buttonEl);
+    return () => observer.disconnect();
+  }, [items.length]);
 
   const FREE_SHIPPING_THRESHOLD = 199;
   const missingForFreeShipping = FREE_SHIPPING_THRESHOLD - cartTotal;
@@ -272,6 +288,7 @@ export default function CarrinhoClient({ products }) {
                 <button 
                   onClick={checkout} 
                   disabled={isCheckingOut}
+                  data-checkout-button
                   className={`btn btn--primary btn--full btn--lg ${isCheckingOut ? styles.loading : ''}`}
                   style={{ marginTop: 'var(--space-md)' }}
                 >
@@ -292,6 +309,24 @@ export default function CarrinhoClient({ products }) {
             </div>
           )}
         </>
+      )}
+
+      {/* Sticky Checkout Bar */}
+      {items.length > 0 && (
+        <div className={`${styles.stickyBar} ${isStickyVisible ? styles.visible : ''}`}>
+          <div className={styles.stickyInfo}>
+            <span>Total:</span>
+            <strong>{formatPrice(cartTotal)}</strong>
+          </div>
+          <button
+            className="btn btn--primary"
+            onClick={checkout}
+            disabled={isCheckingOut}
+            style={{ padding: '0.75rem 1.5rem', fontSize: '0.875rem' }}
+          >
+            {isCheckingOut ? 'Processando...' : 'Finalizar Compra'}
+          </button>
+        </div>
       )}
     </div>
   );
