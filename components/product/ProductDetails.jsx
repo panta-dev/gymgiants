@@ -102,21 +102,7 @@ export default function ProductDetails({ product }) {
         
         <p className={styles.installment}>ou 10x de {formatPrice(product.price / 10)} sem juros</p>
         
-        {/* Scarcity Message */}
-        <div style={{ 
-          display: 'flex', 
-          alignItems: 'center', 
-          gap: '8px', 
-          fontSize: '0.9rem', 
-          color: '#ff4d4d', 
-          margin: '12px 0',
-          background: 'rgba(255, 77, 77, 0.1)',
-          padding: '8px 12px',
-          borderRadius: '4px',
-          border: '1px solid rgba(255, 77, 77, 0.2)'
-        }}>
-          <span>🔥</span> <span><strong>Alta demanda:</strong> Mais de 15 pessoas estão de olho neste produto agora.</span>
-        </div>
+
         
         <div className={styles.selectors}>
           <ColorSelector colors={product.colors} selectedColor={color} onSelect={setColor} />
