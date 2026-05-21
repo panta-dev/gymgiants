@@ -3903,7 +3903,7 @@
     "shipping_price": "0.00",
     "name": "Camiseta Berserk Giants",
     "slug": "camiseta-berserk-giants",
-    "sku": "CD9K92PQ3,4354T4M3Z,TSUB36785,GLWYGK4KA",
+    "sku": "CD9K92PQ3,4354T4M3Z,TSUB36785,GLWYGK4KA,CD9K92PQ3,4354T4M3Z,TSUB36785,GLWYGK4KA",
     "rating": 0,
     "priority": 1,
     "url": "https://www.gymgiants.com.br/camiseta-berserk-giants/p",
@@ -4110,6 +4110,234 @@
               "id": 4523313,
               "value": "Branco",
               "value_id": 63569800
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "G",
+              "value_id": 63569807
+            }
+          ],
+          "combinations": "63569800-63569807",
+          "order": 3,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/F79DNQFM4V",
+          "created_at": {
+            "date": "2026-05-02 16:50:17.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 16:50:49.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919345,
+          "product_id": 44928279,
+          "seller_id": null,
+          "sku": "CD9K92PQ3",
+          "token": "6JDWL6XFIQ",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Berserk Giants Preto M",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 109.9,
+          "price_discount": 99.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "M",
+              "value_id": 63569806
+            }
+          ],
+          "combinations": "63569800-63569806",
+          "order": 0,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/6JDWL6XFIQ",
+          "created_at": {
+            "date": "2026-05-02 16:50:17.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 16:50:48.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919344,
+          "product_id": 44928279,
+          "seller_id": null,
+          "sku": "4354T4M3Z",
+          "token": "MZDAFFIVV3",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Berserk Giants Preto GG",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 109.9,
+          "price_discount": 99.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "GG",
+              "value_id": 63569808
+            }
+          ],
+          "combinations": "63569800-63569808",
+          "order": 1,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/MZDAFFIVV3",
+          "created_at": {
+            "date": "2026-05-02 16:50:17.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 16:50:49.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919343,
+          "product_id": 44928279,
+          "seller_id": null,
+          "sku": "TSUB36785",
+          "token": "NNS7C39KVY",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Berserk Giants Preto P",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 109.9,
+          "price_discount": 99.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "P",
+              "value_id": 63569805
+            }
+          ],
+          "combinations": "63569800-63569805",
+          "order": 2,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/NNS7C39KVY",
+          "created_at": {
+            "date": "2026-05-02 16:50:17.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 16:50:49.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919342,
+          "product_id": 44928279,
+          "seller_id": null,
+          "sku": "GLWYGK4KA",
+          "token": "F79DNQFM4V",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Berserk Giants Preto G",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 109.9,
+          "price_discount": 99.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
             },
             {
               "name": "Tamanho",
@@ -4678,7 +4906,7 @@
     "warranty": 0,
     "custom_shipping": false,
     "shipping_price": "0.00",
-    "name": "Camiseta Aesthetic Giants",
+    "name": "Camiseta Aesthetic Oversized Giants",
     "slug": "camiseta-aesthetic-giants",
     "sku": "JN4PE4UN4,LKJ87PAU8,9H8YN9WVG,EX72DXREW",
     "rating": 0,
@@ -5714,9 +5942,9 @@
     "warranty": 0,
     "custom_shipping": false,
     "shipping_price": "0.00",
-    "name": "Camiseta Trembonizado Giants",
+    "name": "Camiseta Trembonizado Oversized Giants",
     "slug": "camiseta-trenbonizado-giants",
-    "sku": "LCNSR2VXE,LHZE4NJCP,2KWFXBHTV,DBTANUDZZ",
+    "sku": "LCNSR2VXE,LHZE4NJCP,2KWFXBHTV,DBTANUDZZ,LCNSR2VXE,LHZE4NJCP,2KWFXBHTV,DBTANUDZZ",
     "rating": 0,
     "priority": 1,
     "url": "https://www.gymgiants.com.br/camiseta-trenbonizado-giants/p",
@@ -5952,6 +6180,234 @@
           "customizations": {
             "data": []
           }
+        },
+        {
+          "id": 297919457,
+          "product_id": 44928286,
+          "seller_id": null,
+          "sku": "LCNSR2VXE",
+          "token": "9ZJ85DNP8C",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Trembonizado Giants Preto M",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 99.9,
+          "price_discount": 89.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "M",
+              "value_id": 63569806
+            }
+          ],
+          "combinations": "63569800-63569806",
+          "order": 0,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/9ZJ85DNP8C",
+          "created_at": {
+            "date": "2026-05-02 16:56:44.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 16:56:56.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919458,
+          "product_id": 44928286,
+          "seller_id": null,
+          "sku": "LHZE4NJCP",
+          "token": "7B7QR1FS6O",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Trembonizado Giants Preto P",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 99.9,
+          "price_discount": 89.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "P",
+              "value_id": 63569805
+            }
+          ],
+          "combinations": "63569800-63569805",
+          "order": 1,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/7B7QR1FS6O",
+          "created_at": {
+            "date": "2026-05-02 16:56:44.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 16:56:58.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919456,
+          "product_id": 44928286,
+          "seller_id": null,
+          "sku": "2KWFXBHTV",
+          "token": "BVMUBS1I1O",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Trembonizado Giants Preto GG",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 99.9,
+          "price_discount": 89.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "GG",
+              "value_id": 63569808
+            }
+          ],
+          "combinations": "63569800-63569808",
+          "order": 2,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/BVMUBS1I1O",
+          "created_at": {
+            "date": "2026-05-02 16:56:44.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 16:56:58.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919455,
+          "product_id": 44928286,
+          "seller_id": null,
+          "sku": "DBTANUDZZ",
+          "token": "3MGGLL91VU",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Trembonizado Giants Preto G",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 99.9,
+          "price_discount": 89.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "G",
+              "value_id": 63569807
+            }
+          ],
+          "combinations": "63569800-63569807",
+          "order": 3,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/3MGGLL91VU",
+          "created_at": {
+            "date": "2026-05-02 16:56:44.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 16:56:58.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
         }
       ]
     }
@@ -5973,7 +6429,7 @@
     "warranty": 0,
     "custom_shipping": false,
     "shipping_price": "0.00",
-    "name": "Camiseta Toji Giants",
+    "name": "Camiseta Toji Oversized Giants",
     "slug": "camiseta-toji-giants",
     "sku": "FTSVVLSRS,9HDWA9K9B,R96PZJHJB,QWNGPLMCY",
     "rating": 0,
@@ -8047,7 +8503,7 @@
     "shipping_price": "0.00",
     "name": "Camiseta Giants Blue",
     "slug": "camiseta-giants-blue",
-    "sku": "96SVQWYPC,SDYSEEMFR,29GKAKH5U,VWMCTY3CH",
+    "sku": "96SVQWYPC,SDYSEEMFR,29GKAKH5U,VWMCTY3CH,96SVQWYPC,SDYSEEMFR,29GKAKH5U,VWMCTY3CH",
     "rating": 0,
     "priority": 1,
     "url": "https://www.gymgiants.com.br/camiseta-giants-blue/p",
@@ -8283,6 +8739,234 @@
           "customizations": {
             "data": []
           }
+        },
+        {
+          "id": 297919574,
+          "product_id": 44928295,
+          "seller_id": null,
+          "sku": "96SVQWYPC",
+          "token": "KMU84UM2U1",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Giants Blue Preto GG",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 109.9,
+          "price_discount": 99.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "GG",
+              "value_id": 63569808
+            }
+          ],
+          "combinations": "63569800-63569808",
+          "order": 0,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/KMU84UM2U1",
+          "created_at": {
+            "date": "2026-05-02 17:06:11.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 17:06:22.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919575,
+          "product_id": 44928295,
+          "seller_id": null,
+          "sku": "SDYSEEMFR",
+          "token": "44LR8DAGBR",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Giants Blue Preto P",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 109.9,
+          "price_discount": 99.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "P",
+              "value_id": 63569805
+            }
+          ],
+          "combinations": "63569800-63569805",
+          "order": 1,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/44LR8DAGBR",
+          "created_at": {
+            "date": "2026-05-02 17:06:11.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 17:06:24.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919573,
+          "product_id": 44928295,
+          "seller_id": null,
+          "sku": "29GKAKH5U",
+          "token": "63XNU225HP",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Giants Blue Preto M",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 109.9,
+          "price_discount": 99.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "M",
+              "value_id": 63569806
+            }
+          ],
+          "combinations": "63569800-63569806",
+          "order": 2,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/63XNU225HP",
+          "created_at": {
+            "date": "2026-05-02 17:06:11.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 17:06:24.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919572,
+          "product_id": 44928295,
+          "seller_id": null,
+          "sku": "VWMCTY3CH",
+          "token": "C05MRNSLA4",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Giants Blue Preto G",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 109.9,
+          "price_discount": 99.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "G",
+              "value_id": 63569807
+            }
+          ],
+          "combinations": "63569800-63569807",
+          "order": 3,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/C05MRNSLA4",
+          "created_at": {
+            "date": "2026-05-02 17:06:11.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 17:06:24.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
         }
       ]
     }
@@ -8306,7 +8990,7 @@
     "shipping_price": "0.00",
     "name": "Camiseta Giants Pink",
     "slug": "camiseta-giants-pink",
-    "sku": "5U69G25KN,HUBCNZQD6,BF93Q2Z52,F8VAX5CVR",
+    "sku": "5U69G25KN,HUBCNZQD6,BF93Q2Z52,F8VAX5CVR,5U69G25KN,HUBCNZQD6,BF93Q2Z52,F8VAX5CVR",
     "rating": 0,
     "priority": 1,
     "url": "https://www.gymgiants.com.br/camiseta-giants-pink/p",
@@ -8513,6 +9197,234 @@
               "id": 4523313,
               "value": "Branco",
               "value_id": 63569800
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "G",
+              "value_id": 63569807
+            }
+          ],
+          "combinations": "63569800-63569807",
+          "order": 3,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/B68DSKYHSM",
+          "created_at": {
+            "date": "2026-05-02 17:07:03.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 17:07:16.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919583,
+          "product_id": 44928296,
+          "seller_id": null,
+          "sku": "5U69G25KN",
+          "token": "IN4QNM9V0S",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Giants Pink Preto GG",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 109.9,
+          "price_discount": 99.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "GG",
+              "value_id": 63569808
+            }
+          ],
+          "combinations": "63569800-63569808",
+          "order": 0,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/IN4QNM9V0S",
+          "created_at": {
+            "date": "2026-05-02 17:07:03.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 17:07:14.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919584,
+          "product_id": 44928296,
+          "seller_id": null,
+          "sku": "HUBCNZQD6",
+          "token": "NTCHS4KJE6",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Giants Pink Preto P",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 109.9,
+          "price_discount": 99.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "P",
+              "value_id": 63569805
+            }
+          ],
+          "combinations": "63569800-63569805",
+          "order": 1,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/NTCHS4KJE6",
+          "created_at": {
+            "date": "2026-05-02 17:07:03.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 17:07:15.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919585,
+          "product_id": 44928296,
+          "seller_id": null,
+          "sku": "BF93Q2Z52",
+          "token": "5204IX2GMS",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Giants Pink Preto M",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 109.9,
+          "price_discount": 99.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "M",
+              "value_id": 63569806
+            }
+          ],
+          "combinations": "63569800-63569806",
+          "order": 2,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/5204IX2GMS",
+          "created_at": {
+            "date": "2026-05-02 17:07:03.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 17:07:15.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919582,
+          "product_id": 44928296,
+          "seller_id": null,
+          "sku": "F8VAX5CVR",
+          "token": "B68DSKYHSM",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Giants Pink Preto G",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 109.9,
+          "price_discount": 99.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Preto",
+              "value_id": 63570300
             },
             {
               "name": "Tamanho",
@@ -9083,7 +9995,7 @@
     "shipping_price": "0.00",
     "name": "Camiseta Lince White Giants",
     "slug": "camiseta-lince-white-giants",
-    "sku": "9B84YJFSS,ALGNRLM65,P7QCPYJL3,VSRD2WU9Z",
+    "sku": "9B84YJFSS,ALGNRLM65,P7QCPYJL3,VSRD2WU9Z,9B84YJFSS,ALGNRLM65,P7QCPYJL3,VSRD2WU9Z",
     "rating": 0,
     "priority": 1,
     "url": "https://www.gymgiants.com.br/camiseta-lince-white-giants/p",
@@ -9290,6 +10202,234 @@
               "id": 4523313,
               "value": "Preto",
               "value_id": 63569799
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "GG",
+              "value_id": 63569808
+            }
+          ],
+          "combinations": "63569799-63569808",
+          "order": 3,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/GJC5S1I6AC",
+          "created_at": {
+            "date": "2026-05-02 17:09:52.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 17:10:04.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919609,
+          "product_id": 44928299,
+          "seller_id": null,
+          "sku": "9B84YJFSS",
+          "token": "N7MPV892TS",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Lince White Giants Branco P",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 99.9,
+          "price_discount": 89.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Branco",
+              "value_id": 63570299
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "P",
+              "value_id": 63569805
+            }
+          ],
+          "combinations": "63569799-63569805",
+          "order": 0,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/N7MPV892TS",
+          "created_at": {
+            "date": "2026-05-02 17:09:52.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 17:10:02.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919610,
+          "product_id": 44928299,
+          "seller_id": null,
+          "sku": "ALGNRLM65",
+          "token": "H7A97JAW0N",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Lince White Giants Branco G",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 99.9,
+          "price_discount": 89.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Branco",
+              "value_id": 63570299
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "G",
+              "value_id": 63569807
+            }
+          ],
+          "combinations": "63569799-63569807",
+          "order": 1,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/H7A97JAW0N",
+          "created_at": {
+            "date": "2026-05-02 17:09:52.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 17:10:04.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919612,
+          "product_id": 44928299,
+          "seller_id": null,
+          "sku": "P7QCPYJL3",
+          "token": "K7KJFQ95D8",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Lince White Giants Branco M",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 99.9,
+          "price_discount": 89.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Branco",
+              "value_id": 63570299
+            },
+            {
+              "name": "Tamanho",
+              "id": 4523314,
+              "value": "M",
+              "value_id": 63569806
+            }
+          ],
+          "combinations": "63569799-63569806",
+          "order": 2,
+          "total_in_stock": 0,
+          "stock_status": "out_of_stock",
+          "total_orders": null,
+          "allow_sell_without_customization": false,
+          "image_reference_sku_id": null,
+          "purchase_url": "https://seguro.gymgiants.com.br/r/K7KJFQ95D8",
+          "created_at": {
+            "date": "2026-05-02 17:09:52.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "updated_at": {
+            "date": "2026-05-02 17:10:04.000000",
+            "timezone_type": 3,
+            "timezone": "America/Sao_Paulo"
+          },
+          "customizations": {
+            "data": []
+          }
+        },
+        {
+          "id": 297919611,
+          "product_id": 44928299,
+          "seller_id": null,
+          "sku": "VSRD2WU9Z",
+          "token": "GJC5S1I6AC",
+          "erp_id": null,
+          "blocked_sale": false,
+          "barcode": null,
+          "title": "Camiseta Lince White Giants Branco GG",
+          "availability": 0,
+          "availability_soldout": -1,
+          "days_availability_formated": "Imediata",
+          "price_cost": 0,
+          "price_sale": 99.9,
+          "price_discount": 89.9,
+          "width": 0,
+          "height": 0,
+          "length": 0,
+          "weight": 0,
+          "quantity_managed": false,
+          "variations": [
+            {
+              "name": "Cor",
+              "id": 4523313,
+              "value": "Branco",
+              "value_id": 63570299
             },
             {
               "name": "Tamanho",

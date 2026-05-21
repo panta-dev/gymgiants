@@ -51,24 +51,17 @@ export default function TrustBar() {
     <div className={styles.trustBar}>
       <div className={styles.marquee}>
         <div className={styles.track}>
-          {TRUST_ITEMS.map((item, idx) => (
-            <div key={idx} className={styles.item}>
-              <div className={styles.icon}>{item.icon}</div>
-              <div>
-                <h4 className={styles.title}>{item.title}</h4>
-                <p className={styles.desc}>{item.desc}</p>
+          {[0, 1, 2, 3].map((setIdx) =>
+            TRUST_ITEMS.map((item, idx) => (
+              <div key={`${setIdx}-${idx}`} className={styles.item}>
+                <div className={styles.icon}>{item.icon}</div>
+                <div>
+                  <h4 className={styles.title}>{item.title}</h4>
+                  <p className={styles.desc}>{item.desc}</p>
+                </div>
               </div>
-            </div>
-          ))}
-          {TRUST_ITEMS.map((item, idx) => (
-            <div key={`dup-${idx}`} className={styles.item}>
-              <div className={styles.icon}>{item.icon}</div>
-              <div>
-                <h4 className={styles.title}>{item.title}</h4>
-                <p className={styles.desc}>{item.desc}</p>
-              </div>
-            </div>
-          ))}
+            ))
+          )}
         </div>
       </div>
     </div>

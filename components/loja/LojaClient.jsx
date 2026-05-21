@@ -12,6 +12,7 @@ const COLLECTIONS = [
   { id: 'naruto', label: 'Naruto' },
   { id: 'viral', label: 'Viral' },
   { id: 'essentials', label: 'Essentials' },
+  { id: 'giants', label: 'Giants' },
 ];
 
 const SIZES = ['m', 'g', 'gg'];

@@ -23,6 +23,7 @@ const NAV_LINKS = [
       { label: 'Naruto', href: '/colecao/naruto' },
       { label: 'Viral', href: '/colecao/viral' },
       { label: 'Essentials', href: '/colecao/essentials' },
+      { label: 'Giants', href: '/colecao/giants' },
     ]
   },
   { label: 'Sobre', href: '/sobre' },

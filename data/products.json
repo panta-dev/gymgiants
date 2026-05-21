@@ -1193,7 +1193,7 @@
     {
       "id": "44928282",
       "slug": "camiseta-aesthetic-giants",
-      "name": "Camiseta Aesthetic",
+      "name": "Camiseta Aesthetic Oversized",
       "fullName": "Camiseta Aesthetic Giants",
       "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
       "price": 99.9,
@@ -1473,7 +1473,7 @@
     {
       "id": "44928286",
       "slug": "camiseta-trembonizado-giants",
-      "name": "Camiseta Trembonizado",
+      "name": "Camiseta Trembonizado Oversized",
       "fullName": "Camiseta Trembonizado Giants",
       "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
       "price": 89.9,
@@ -1492,6 +1492,7 @@
       "tags": [],
       "images": [
         "/images/products/trembo.jpg",
+        "/images/products/trembo_preta.jpg",
         "/images/products/costas_branca.jpg"
       ],
       "variants": [
@@ -1531,7 +1532,7 @@
           "sku": "",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/trembo.jpg",
+          "image": "/images/products/trembo_preta.jpg",
           "yampiSkuId": 297919458,
           "yampiSkuCode": "LHZE4NJCP"
         },
@@ -1541,7 +1542,7 @@
           "sku": "",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/trembo.jpg",
+          "image": "/images/products/trembo_preta.jpg",
           "yampiSkuId": 297919457,
           "yampiSkuCode": "LCNSR2VXE"
         },
@@ -1551,7 +1552,7 @@
           "sku": "",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/trembo.jpg",
+          "image": "/images/products/trembo_preta.jpg",
           "yampiSkuId": 297919455,
           "yampiSkuCode": "DBTANUDZZ"
         },
@@ -1561,7 +1562,7 @@
           "sku": "",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/trembo.jpg",
+          "image": "/images/products/trembo_preta.jpg",
           "yampiSkuId": 297919456,
           "yampiSkuCode": "2KWFXBHTV"
         },
@@ -1584,7 +1585,7 @@
     {
       "id": "44928287",
       "slug": "camiseta-toji-giants",
-      "name": "Camiseta Toji",
+      "name": "Camiseta Toji Oversized",
       "fullName": "Camiseta Toji Giants",
       "description": "Vista-se como um gigante. Porque treino de verdade começa na atitude. Camiseta Premium Conforto que acompanha sua evolução!",
       "price": 99.9,
@@ -2163,7 +2164,7 @@
       "tags": [],
       "images": [
         "/images/products/giantsazulclaro-branco.jpg",
-        "/images/products/costas_branca.jpg"
+        "/images/products/giants_azul_claro_-_preto.jpg"
       ],
       "variants": [
         {
@@ -2172,7 +2173,7 @@
           "sku": "GGGB00-2",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsazulclaro-branco.jpg",
+          "image": "/images/products/giants_azul_claro_-_preto.jpg",
           "yampiSkuId": 297919573,
           "yampiSkuCode": "29GKAKH5U"
         },
@@ -2182,7 +2183,7 @@
           "sku": "GGGB00-3",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsazulclaro-branco.jpg",
+          "image": "/images/products/giants_azul_claro_-_preto.jpg",
           "yampiSkuId": 297919572,
           "yampiSkuCode": "VWMCTY3CH"
         },
@@ -2192,7 +2193,7 @@
           "sku": "GGGB00-4",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsazulclaro-branco.jpg",
+          "image": "/images/products/giants_azul_claro_-_preto.jpg",
           "yampiSkuId": 297919574,
           "yampiSkuCode": "96SVQWYPC"
         },
@@ -2242,7 +2243,7 @@
           "sku": "GGGB00-1",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsazulclaro-branco.jpg",
+          "image": "/images/products/giants_azul_claro_-_preto.jpg",
           "yampiSkuId": 297919575,
           "yampiSkuCode": "SDYSEEMFR"
         }
@@ -2274,7 +2275,7 @@
       "tags": [],
       "images": [
         "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
-        "/images/products/costas_branca.jpg"
+        "/images/products/giantsrosa-preto.jpg"
       ],
       "variants": [
         {
@@ -2313,7 +2314,7 @@
           "sku": "GGGP00-5",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
+          "image": "/images/products/giantsrosa-preto.jpg",
           "yampiSkuId": 297919584,
           "yampiSkuCode": "HUBCNZQD6"
         },
@@ -2323,7 +2324,7 @@
           "sku": "GGGP00-6",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
+          "image": "/images/products/giantsrosa-preto.jpg",
           "yampiSkuId": 297919585,
           "yampiSkuCode": "BF93Q2Z52"
         },
@@ -2333,7 +2334,7 @@
           "sku": "GGGP00-7",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
+          "image": "/images/products/giantsrosa-preto.jpg",
           "yampiSkuId": 297919582,
           "yampiSkuCode": "F8VAX5CVR"
         },
@@ -2343,7 +2344,7 @@
           "sku": "GGGP00-8",
           "price": 99.9,
           "compareAtPrice": 109.9,
-          "image": "/images/products/giantsrosa-branco_cf04f447-dc02-44b6-bb1e-df5e17d1d94e.jpg",
+          "image": "/images/products/giantsrosa-preto.jpg",
           "yampiSkuId": 297919583,
           "yampiSkuCode": "5U69G25KN"
         },
@@ -2524,7 +2525,7 @@
       "tags": [],
       "images": [
         "/images/products/gatobranco-preto.jpg",
-        "/images/products/costas.jpg"
+        "/images/products/gatopreto-branco.jpg"
       ],
       "variants": [
         {
@@ -2543,7 +2544,7 @@
           "sku": "GGLW00-3",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/gatobranco-preto.jpg",
+          "image": "/images/products/gatopreto-branco.jpg",
           "yampiSkuId": 297919610,
           "yampiSkuCode": "ALGNRLM65"
         },
@@ -2553,7 +2554,7 @@
           "sku": "GGLW00-4",
           "price": 89.9,
           "compareAtPrice": 99.9,
-          "image": "/images/products/gatobranco-preto.jpg",
+          "image": "/images/products/gatopreto-branco.jpg",
           "yampiSkuId": 297919611,
           "yampiSkuCode": "VSRD2WU9Z"
         },

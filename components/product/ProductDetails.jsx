@@ -73,7 +73,13 @@ export default function ProductDetails({ product }) {
     <>
     <div className={styles.container}>
       <div className={styles.galleryCol}>
-        <ImageGallery images={product.images} altText={product.name} />
+        <ImageGallery 
+          images={product.images} 
+          altText={product.name} 
+          selectedImage={product.variants?.find(
+            v => v.color?.toLowerCase().trim() === color?.toLowerCase().trim()
+          )?.image}
+        />
       </div>
       
       <div className={styles.infoCol}>

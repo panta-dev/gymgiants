@@ -1,11 +1,22 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Image from 'next/image';
 import styles from './ImageGallery.module.css';
 
-export default function ImageGallery({ images, altText = 'Produto' }) {
+export default function ImageGallery({ images, altText = 'Produto', selectedImage }) {
   const [activeIndex, setActiveIndex] = useState(0);
+
+  useEffect(() => {
+    if (selectedImage) {
+      const idx = images.findIndex(img => 
+        img.toLowerCase().trim() === selectedImage.toLowerCase().trim()
+      );
+      if (idx !== -1) {
+        setActiveIndex(idx);
+      }
+    }
+  }, [selectedImage, images]);
 
   if (!images || images.length === 0) {
     return <div className={styles.placeholder} />;

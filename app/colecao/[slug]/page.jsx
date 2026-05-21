@@ -11,6 +11,7 @@ const COLLECTIONS_META = {
   'naruto': { title: 'Coleção Naruto | Gym Giants', desc: 'O caminho ninja. Roupas fitness exclusivas de Naruto.' },
   'viral': { title: 'Coleção Viral | Gym Giants', desc: 'As estampas que dominam a internet.' },
   'essentials': { title: 'Coleção Essentials | Gym Giants', desc: 'O básico que não é básico.' },
+  'giants': { title: 'Coleção Giants | Gym Giants', desc: 'As camisetas Oversized oficiais da Gym Giants.' },
 };
 
 export async function generateStaticParams() {
@@ -77,6 +78,7 @@ export default async function Colecao({ params }) {
               <li><a href="/colecao/naruto">Naruto</a></li>
               <li><a href="/colecao/viral">Viral</a></li>
               <li><a href="/colecao/essentials">Essentials</a></li>
+              <li><a href="/colecao/giants">Giants</a></li>
             </ul>
           </div>
         </aside>

@@ -42,6 +42,12 @@ const COLLECTIONS = [
     desc: 'O básico que não é básico',
     image: '/images/collections/essentials.png',
   },
+  {
+    id: 'giants',
+    name: 'Giants',
+    desc: 'Camisetas Oversized oficiais da Gym Giants',
+    image: '/images/collections/giants.png',
+  },
 ];
 
 export default function CollectionGrid() {

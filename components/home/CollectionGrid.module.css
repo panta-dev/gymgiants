@@ -111,3 +111,15 @@
     opacity: 1;
   }
 }
+
+@media (min-width: 1025px) {
+  .grid > div:last-child {
+    grid-column: span 3;
+  }
+}
+
+@media (max-width: 1024px) and (min-width: 641px) {
+  .grid > div:last-child {
+    grid-column: span 2;
+  }
+}

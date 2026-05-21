@@ -11,7 +11,7 @@ const REVIEWS = [
     role: 'Bodybuilder',
     content: 'Qualidade absurda! O tecido é muito confortável e o caimento é perfeito para o treino. Superou todas as expectativas.',
     rating: 5,
-    avatar: 'https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=200&h=200&auto=format&fit=crop'
+    avatar: 'https://i.pinimg.com/736x/89/a4/40/89a44075efbee138f3268e9eee04c799.jpg'
   },
   {
     id: 2,
@@ -19,7 +19,7 @@ const REVIEWS = [
     role: 'Atleta Pro',
     content: 'As estampas são impecáveis. Finalmente uma marca que une anime e lifestyle maromba com estilo e seriedade.',
     rating: 5,
-    avatar: 'https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=200&h=200&auto=format&fit=crop'
+    avatar: 'https://i.pinimg.com/736x/10/93/98/1093989ccd4728d23c3599ae91c83938.jpg'
   },
   {
     id: 3,
@@ -27,7 +27,7 @@ const REVIEWS = [
     role: 'Entusiasta Fitness',
     content: 'Entrega super rápida e o atendimento foi nota 10. A modelagem valoriza muito o shape. Recomendo demais!',
     rating: 5,
-    avatar: 'https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=200&h=200&auto=format&fit=crop'
+    avatar: 'https://i.pinimg.com/736x/fb/ef/98/fbef980b2a17b14e92a27436ce172cab.jpg'
   },
   {
     id: 4,
@@ -35,7 +35,7 @@ const REVIEWS = [
     role: 'Crossfitter',
     content: 'O logo da Gym Giants é irado. A camiseta branca não é transparente, material de primeira qualidade mesmo.',
     rating: 5,
-    avatar: 'https://images.unsplash.com/photo-1526506114642-54eff3143c16?q=80&w=200&h=200&auto=format&fit=crop'
+    avatar: 'https://i.pinimg.com/736x/cf/37/d6/cf37d61d59f07c627f883a5657d5f5f8.jpg'
   }
 ];
 
