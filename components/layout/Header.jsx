@@ -23,9 +23,9 @@ const NAV_LINKS = [
       { label: 'Naruto', href: '/colecao/naruto' },
       { label: 'Viral', href: '/colecao/viral' },
       { label: 'Essentials', href: '/colecao/essentials' },
-      { label: 'Giants', href: '/colecao/giants' },
     ]
   },
+  { label: 'Giants', href: '/colecao/giants', accent: true },
   { label: 'Sobre', href: '/sobre' },
 ];
 
@@ -126,7 +126,10 @@ export default function Header() {
                     </svg>
                   </button>
                 ) : (
-                  <Link href={link.href} className={styles.navLink}>
+                  <Link
+                    href={link.href}
+                    className={`${styles.navLink} ${link.accent ? styles.navLinkAccent : ''}`}
+                  >
                     {link.label}
                   </Link>
                 )}
@@ -277,7 +280,7 @@ export default function Header() {
                     ) : (
                       <Link
                         href={link.href}
-                        className={styles.mobileNavLink}
+                        className={`${styles.mobileNavLink} ${link.accent ? styles.mobileNavLinkAccent : ''}`}
                         onClick={() => setMobileOpen(false)}
                       >
                         {link.label}

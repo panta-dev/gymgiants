@@ -102,6 +102,37 @@
   color: var(--color-primary);
 }
 
+/* Giants — accent link in red */
+.navLinkAccent {
+  color: #E63946 !important;
+  font-weight: 700;
+  position: relative;
+  letter-spacing: 0.08em;
+}
+
+.navLinkAccent::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #E63946;
+  border-radius: 2px;
+  transform: scaleX(0);
+  transition: transform 0.25s ease;
+  transform-origin: center;
+}
+
+.navLinkAccent:hover {
+  color: #c0202d !important;
+}
+
+.navLinkAccent:hover::after {
+  transform: scaleX(1);
+}
+
+
 .chevron {
   transition: transform var(--transition-base);
 }
@@ -453,3 +484,10 @@
   border: 1px solid var(--color-gray-200);
   border-top: none;
 }
+
+/* Giants — mobile accent */
+.mobileNavLinkAccent {
+  color: #E63946 !important;
+  font-weight: 700;
+}
+
