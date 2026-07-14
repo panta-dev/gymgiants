@@ -36,12 +36,14 @@ export const metadata = {
 import Header from '../components/layout/Header';
 import Footer from '../components/layout/Footer';
 import WhatsAppFloat from '../components/layout/WhatsAppFloat';
+import ExitPopup from '../components/layout/ExitPopup';
 import PageTransition from '../components/layout/PageTransition';
 import SocialProofToast from '../components/utils/SocialProofToast';
 import CookieBanner from '../components/utils/CookieBanner';
 import { getOrganizationSchema, getWebSiteSchema } from '../lib/schema';
 import { Providers } from './providers';
 import { Analytics } from "@vercel/analytics/next";
+
 
 export default function RootLayout({ children }) {
   return (
@@ -64,6 +66,7 @@ export default function RootLayout({ children }) {
           <WhatsAppFloat />
           <SocialProofToast />
           <CookieBanner />
+          <ExitPopup />
           <Analytics />
         </Providers>
       </body>

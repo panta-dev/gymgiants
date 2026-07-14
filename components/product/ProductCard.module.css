@@ -1,0 +1,114 @@
+/* ProductCard extra styles for Quick Add + image hover */
+
+.card {
+  position: relative;
+}
+
+/* ─── Image transitions ─── */
+.imgPrimary {
+  transition: opacity 0.4s ease;
+  opacity: 1;
+}
+.imgPrimaryHidden {
+  opacity: 0;
+}
+
+.imgSecondary {
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+.imgSecondaryVisible {
+  opacity: 1;
+}
+
+/* ─── Quick Add overlay ─── */
+.quickAdd {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px;
+  background: linear-gradient(to top, rgba(0,0,0,0.92) 0%, rgba(0,0,0,0.6) 70%, transparent 100%);
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  pointer-events: none;
+}
+
+.quickAddVisible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: all;
+}
+
+/* Size row */
+.sizeRow {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.sizeBtn {
+  min-width: 34px;
+  height: 30px;
+  padding: 0 8px;
+  border-radius: 6px;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.3);
+  color: white;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  transition: all 0.15s ease;
+}
+
+.sizeBtn:hover {
+  background: rgba(255,255,255,0.3);
+}
+
+.sizeBtnActive {
+  background: var(--color-primary) !important;
+  border-color: var(--color-primary) !important;
+  color: white;
+}
+
+/* Add button */
+.addBtn {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: white;
+  color: #111;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.addBtn:hover {
+  background: var(--color-primary);
+  color: white;
+}
+
+.addBtnDone {
+  background: #22c55e !important;
+  color: white !important;
+}
+
+/* Shake animation for no-size-selected */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  40% { transform: translateX(4px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+.shake {
+  animation: shake 0.4s ease;
+}

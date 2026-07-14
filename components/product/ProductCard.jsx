@@ -1,13 +1,58 @@
-import { memo } from 'react';
+'use client';
+
+import { memo, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { formatPrice } from '../../lib/utils';
+import { useCart } from '../cart/CartContext';
+import styles from './ProductCard.module.css';
 
 function ProductCard({ product }) {
+  const [hovered, setHovered] = useState(false);
+  const [selectedSize, setSelectedSize] = useState(null);
+  const [added, setAdded] = useState(false);
+  const { addItem } = useCart();
+
   const isAvailable = product.variants && product.variants.length > 0;
-  
+  const sizes = product.sizes || [];
+  const hasSecondImage = product.images?.length > 1;
+
+  const handleQuickAdd = (e) => {
+    e.preventDefault();
+    if (!selectedSize) {
+      // Pulse the size buttons to prompt selection
+      const el = e.currentTarget.closest(`.${styles.quickAdd}`);
+      el?.classList.add(styles.shake);
+      setTimeout(() => el?.classList.remove(styles.shake), 500);
+      return;
+    }
+
+    const variant = product.variants?.find(v =>
+      v.size?.toLowerCase() === selectedSize.toLowerCase()
+    ) || product.variants?.[0];
+
+    addItem({
+      id: variant?.yampiSkuId || product.id,
+      productId: product.id,
+      name: product.name,
+      size: selectedSize,
+      color: variant?.color || product.colors?.[0] || '',
+      price: product.price,
+      image: product.images?.[0],
+      slug: product.slug,
+      sku: variant?.sku || '',
+    });
+
+    setAdded(true);
+    setTimeout(() => setAdded(false), 2000);
+  };
+
   return (
-    <div className="product-card">
+    <div
+      className={`product-card ${styles.card}`}
+      onMouseEnter={() => setHovered(true)}
+      onMouseLeave={() => { setHovered(false); setSelectedSize(null); }}
+    >
       <div className="product-card__image-wrap">
         {product.isNew && <span className="badge badge--new product-card__badge">NOVO</span>}
         {!product.isNew && product.compareAtPrice > product.price && (
@@ -15,22 +60,57 @@ function ProductCard({ product }) {
             -{Math.round(((product.compareAtPrice - product.price) / product.compareAtPrice) * 100)}%
           </span>
         )}
-        
-        <Link href={`/produto/${product.slug}`}>
+
+        <Link href={`/produto/${product.slug}`} tabIndex={-1}>
+          {/* Primary image */}
           {product.images?.[0] ? (
-            <Image 
-              src={product.images[0]} 
+            <Image
+              src={product.images[0]}
               alt={product.name}
               fill
               sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
-              className="product-card__image"
+              className={`product-card__image ${styles.imgPrimary} ${hovered && hasSecondImage ? styles.imgPrimaryHidden : ''}`}
             />
           ) : (
             <div className="product-card__image" style={{ background: '#f5f5f5' }} />
           )}
+
+          {/* Secondary image on hover */}
+          {hasSecondImage && (
+            <Image
+              src={product.images[1]}
+              alt={`${product.name} — verso`}
+              fill
+              sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, 25vw"
+              className={`product-card__image ${styles.imgSecondary} ${hovered ? styles.imgSecondaryVisible : ''}`}
+            />
+          )}
         </Link>
 
-
+        {/* Quick Add overlay */}
+        {isAvailable && (
+          <div className={`${styles.quickAdd} ${hovered ? styles.quickAddVisible : ''}`}>
+            {sizes.length > 0 && (
+              <div className={styles.sizeRow}>
+                {sizes.map(size => (
+                  <button
+                    key={size}
+                    className={`${styles.sizeBtn} ${selectedSize === size ? styles.sizeBtnActive : ''}`}
+                    onClick={(e) => { e.preventDefault(); setSelectedSize(size); }}
+                  >
+                    {size.toUpperCase()}
+                  </button>
+                ))}
+              </div>
+            )}
+            <button
+              className={`${styles.addBtn} ${added ? styles.addBtnDone : ''}`}
+              onClick={handleQuickAdd}
+            >
+              {added ? '✓ Adicionado!' : selectedSize ? `Adicionar — ${selectedSize.toUpperCase()}` : 'Selecione um tamanho'}
+            </button>
+          </div>
+        )}
       </div>
 
       <div className="product-card__info">
@@ -40,8 +120,8 @@ function ProductCard({ product }) {
         <Link href={`/produto/${product.slug}`}>
           <h3 className="product-card__name">{product.name}</h3>
         </Link>
-        
-        {/* Estrelas de Avaliação */}
+
+        {/* Stars */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '2px', marginBottom: '8px', color: '#F59E0B' }}>
           {[1, 2, 3, 4, 5].map(i => (
             <svg key={i} width="12" height="12" viewBox="0 0 24 24" fill={i <= 4 ? 'currentColor' : 'none'} stroke="currentColor" strokeWidth="1.5">
@@ -50,7 +130,7 @@ function ProductCard({ product }) {
           ))}
           <span style={{ fontSize: '0.75rem', color: '#6B7280', marginLeft: '4px' }}>4.8</span>
         </div>
-        
+
         <div className="product-card__prices">
           {product.compareAtPrice > product.price && (
             <span className="product-card__price--original">
