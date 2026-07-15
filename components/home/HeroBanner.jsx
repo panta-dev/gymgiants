@@ -2,6 +2,7 @@
 import { useRef, useState, useCallback, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
+import { AnimatePresence, motion } from 'framer-motion';
 import styles from './HeroBanner.module.css';
 
 const SLIDES = [
@@ -40,30 +41,50 @@ const SLIDES = [
   },
 ];
 
+const bgVariants = {
+  enter: { opacity: 0, scale: 1.04 },
+  center: { opacity: 1, scale: 1, transition: { duration: 1.1, ease: [0.25, 0.46, 0.45, 0.94] } },
+  exit:  { opacity: 0, scale: 1.02, transition: { duration: 0.7, ease: 'easeIn' } },
+};
+
+const contentVariants = {
+  enter: { opacity: 0, y: 28 },
+  center: {
+    opacity: 1, y: 0,
+    transition: { duration: 0.65, ease: [0.22, 1, 0.36, 1], delay: 0.15 },
+  },
+  exit: { opacity: 0, y: -16, transition: { duration: 0.35, ease: 'easeIn' } },
+};
+
 export default function HeroBanner() {
   const [current, setCurrent] = useState(0);
-  const [transitioning, setTransitioning] = useState(false);
+  const [direction, setDirection] = useState(1);
   const intervalRef = useRef(null);
+  const isAnimating = useRef(false);
 
   const goTo = useCallback((idx) => {
-    if (transitioning) return;
-    setTransitioning(true);
-    setTimeout(() => {
-      setCurrent(idx);
-      setTransitioning(false);
-    }, 400);
-  }, [transitioning]);
+    if (isAnimating.current) return;
+    isAnimating.current = true;
+    setDirection(idx > current ? 1 : -1);
+    setCurrent(idx);
+    setTimeout(() => { isAnimating.current = false; }, 800);
+  }, [current]);
 
   const next = useCallback(() => goTo((current + 1) % SLIDES.length), [current, goTo]);
   const prev = useCallback(() => goTo((current - 1 + SLIDES.length) % SLIDES.length), [current, goTo]);
 
-  useEffect(() => {
-    intervalRef.current = setInterval(next, 7000);
-    return () => clearInterval(intervalRef.current);
+  const startInterval = useCallback(() => {
+    clearInterval(intervalRef.current);
+    intervalRef.current = setInterval(next, 6000);
   }, [next]);
 
-  const pause = () => clearInterval(intervalRef.current);
-  const resume = () => { intervalRef.current = setInterval(next, 7000); };
+  useEffect(() => {
+    startInterval();
+    return () => clearInterval(intervalRef.current);
+  }, [startInterval]);
+
+  const pause  = () => clearInterval(intervalRef.current);
+  const resume = () => startInterval();
 
   const slide = SLIDES[current];
 
@@ -72,61 +93,79 @@ export default function HeroBanner() {
       className={styles.hero}
       onMouseEnter={pause}
       onMouseLeave={resume}
+      aria-label="Banner principal"
     >
-      {/* Full-bleed background images */}
-      {SLIDES.map((s, i) => (
-        <div
-          key={s.id}
-          className={`${styles.bgSlide} ${i === current ? styles.bgSlideActive : ''}`}
+      {/* Background cross-fade */}
+      <AnimatePresence mode="sync">
+        <motion.div
+          key={`bg-${slide.id}`}
+          className={styles.bgSlide}
+          variants={bgVariants}
+          initial="enter"
+          animate="center"
+          exit="exit"
+          style={{ willChange: 'opacity, transform' }}
         >
           <Image
-            src={s.bgImage}
-            alt={s.heading}
+            src={slide.bgImage}
+            alt={slide.heading}
             fill
-            priority={i === 0}
+            priority={current === 0}
             sizes="100vw"
             className={styles.bgImg}
           />
-          {/* Dark gradient overlay for text readability */}
           <div className={styles.bgOverlay} />
-        </div>
-      ))}
+        </motion.div>
+      </AnimatePresence>
 
-      {/* Content */}
+      {/* Content cross-fade */}
       <div className={`container ${styles.wrapper}`}>
-        <div className={`${styles.content} ${transitioning ? styles.contentHide : styles.contentShow}`}>
-
-          <span className={styles.tag} style={{ borderColor: `${slide.accentColor}60`, background: `${slide.accentColor}18`, color: slide.accentColor }}>
-            {slide.tag}
-          </span>
-
-          <h1 className={styles.heading}>
-            {slide.heading}<br />
-            <span className={styles.headingAccent} style={{ color: slide.accentColor }}>
-              {slide.accent}
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={`content-${slide.id}`}
+            className={styles.content}
+            variants={contentVariants}
+            initial="enter"
+            animate="center"
+            exit="exit"
+            style={{ willChange: 'opacity, transform' }}
+          >
+            <span
+              className={styles.tag}
+              style={{
+                borderColor: `${slide.accentColor}60`,
+                background: `${slide.accentColor}18`,
+                color: slide.accentColor,
+              }}
+            >
+              {slide.tag}
             </span>
-          </h1>
 
-          <p className={styles.subtitle}>{slide.subtitle}</p>
+            <h1 className={styles.heading}>
+              {slide.heading}<br />
+              <span className={styles.headingAccent} style={{ color: slide.accentColor }}>
+                {slide.accent}
+              </span>
+            </h1>
 
+            <p className={styles.subtitle}>{slide.subtitle}</p>
 
+            <div className={styles.actions}>
+              <Link href={slide.cta1.href} className="btn btn--primary btn--lg">
+                {slide.cta1.label}
+              </Link>
+              <Link href={slide.cta2.href} className={styles.btnGhost}>
+                {slide.cta2.label} →
+              </Link>
+            </div>
 
-          <div className={styles.actions}>
-            <Link href={slide.cta1.href} className="btn btn--primary btn--lg">
-              {slide.cta1.label}
-            </Link>
-            <Link href={slide.cta2.href} className={styles.btnGhost}>
-              {slide.cta2.label} →
-            </Link>
-          </div>
-
-          <div className={styles.trustPills}>
-            <span className={styles.pill}>✓ Frete Grátis +R$199</span>
-            <span className={styles.pill}>✓ Troca Grátis</span>
-            <span className={styles.pill}>✓ 10x Sem Juros</span>
-          </div>
-
-        </div>
+            <div className={styles.trustPills}>
+              <span className={styles.pill}>✓ Frete Grátis +R$199</span>
+              <span className={styles.pill}>✓ Troca Grátis</span>
+              <span className={styles.pill}>✓ 10x Sem Juros</span>
+            </div>
+          </motion.div>
+        </AnimatePresence>
       </div>
 
       {/* Arrows */}
@@ -149,7 +188,7 @@ export default function HeroBanner() {
             className={`${styles.dot} ${i === current ? styles.dotActive : ''}`}
             onClick={() => goTo(i)}
             aria-label={`Slide ${i + 1}`}
-            style={i === current ? { background: slide.accentColor, width: '28px' } : {}}
+            style={i === current ? { background: slide.accentColor } : {}}
           />
         ))}
       </div>
