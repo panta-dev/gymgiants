@@ -1,6 +1,6 @@
 'use client';
 
-import { memo, useState } from 'react';
+import { memo, useState, useRef } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { formatPrice } from '../../lib/utils';
@@ -12,7 +12,9 @@ function ProductCard({ product }) {
   const [selectedSize, setSelectedSize] = useState(null);
   const [added, setAdded] = useState(false);
   const [needsSize, setNeedsSize] = useState(false);
-  const { addToCart } = useCart(); // ← correct function name
+  const [flyDot, setFlyDot] = useState(false);
+  const cardRef = useRef(null);
+  const { addToCart } = useCart();
 
   const isAvailable = product.variants && product.variants.length > 0;
   const sizes = product.sizes || [];
@@ -45,6 +47,11 @@ function ProductCard({ product }) {
     });
 
     setAdded(true);
+    // Mobile: trigger flying dot animation
+    if (typeof window !== 'undefined' && window.innerWidth < 768) {
+      setFlyDot(true);
+      setTimeout(() => setFlyDot(false), 900);
+    }
     setTimeout(() => {
       setAdded(false);
       setSelectedSize(null);
@@ -53,10 +60,15 @@ function ProductCard({ product }) {
 
   return (
     <div
+      ref={cardRef}
       className={`product-card ${styles.card}`}
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => { setHovered(false); setSelectedSize(null); setNeedsSize(false); }}
     >
+      {/* Mobile fly-to-cart animation */}
+      {flyDot && (
+        <span className={styles.flyDot} aria-hidden="true" />
+      )}
       <div className="product-card__image-wrap">
         {product.isNew && <span className="badge badge--new product-card__badge">NOVO</span>}
         {!product.isNew && product.compareAtPrice > product.price && (

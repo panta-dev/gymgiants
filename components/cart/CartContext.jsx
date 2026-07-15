@@ -62,7 +62,10 @@ export function CartProvider({ children }) {
       }];
     });
     triggerToast('Produto adicionado ao carrinho!');
-    // setIsOpen(true); // Desabilitado a pedido do usuário
+    // Abre o carrinho no desktop automaticamente
+    if (typeof window !== 'undefined' && window.innerWidth >= 768) {
+      setIsOpen(true);
+    }
   };
 
   const removeFromCart = (index) => {
