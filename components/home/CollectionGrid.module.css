@@ -99,18 +99,27 @@
 
 @media (max-width: 640px) {
   .grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-sm);
   }
   .card {
-    height: 240px;
+    height: 180px;
   }
   .content {
     transform: translateY(0);
+    padding: var(--space-sm);
   }
   .btn {
     opacity: 1;
   }
+  .name {
+    font-size: 1rem;
+  }
+  .desc {
+    display: none; /* hide desc on very small cards */
+  }
 }
+
 
 @media (min-width: 1025px) {
   .grid > div:last-child {

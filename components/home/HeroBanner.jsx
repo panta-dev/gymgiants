@@ -1,29 +1,8 @@
 'use client';
-import { useEffect, useRef, useState, useCallback } from 'react';
+import { useRef, useState, useCallback, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import styles from './HeroBanner.module.css';
-
-function useCountdown() {
-  const [time, setTime] = useState({ hours: 0, minutes: 0, seconds: 0 });
-  useEffect(() => {
-    const calc = () => {
-      const now = new Date();
-      const end = new Date(now);
-      end.setHours(23, 59, 59, 999);
-      const diff = end - now;
-      return {
-        hours: Math.floor(diff / 3600000),
-        minutes: Math.floor((diff % 3600000) / 60000),
-        seconds: Math.floor((diff % 60000) / 1000),
-      };
-    };
-    setTime(calc());
-    const t = setInterval(() => setTime(calc()), 1000);
-    return () => clearInterval(t);
-  }, []);
-  return time;
-}
 
 const SLIDES = [
   {
@@ -35,7 +14,6 @@ const SLIDES = [
     subtitle: 'Roupas fitness premium com estampas exclusivas de anime. Feitas para quem treina de verdade.',
     cta1: { label: 'Comprar Agora', href: '/loja' },
     cta2: { label: 'Ver Coleções', href: '/colecao/dragon-ball' },
-    showCountdown: true,
     accentColor: '#E63946',
   },
   {
@@ -47,7 +25,6 @@ const SLIDES = [
     subtitle: 'Estampas épicas que cruzam os limites do poder. Dragon Ball Z como você nunca viu.',
     cta1: { label: 'Ver Dragon Ball', href: '/colecao/dragon-ball' },
     cta2: { label: 'Ver toda a loja', href: '/loja' },
-    showCountdown: false,
     accentColor: '#F59E0B',
   },
   {
@@ -59,7 +36,6 @@ const SLIDES = [
     subtitle: 'A linha que os gigantes escolhem. Modelagem Oversized exclusiva — domine dentro e fora da academia.',
     cta1: { label: 'Explorar Giants', href: '/colecao/giants' },
     cta2: { label: 'Ver toda a loja', href: '/loja' },
-    showCountdown: false,
     accentColor: '#E63946',
   },
 ];
@@ -68,8 +44,6 @@ export default function HeroBanner() {
   const [current, setCurrent] = useState(0);
   const [transitioning, setTransitioning] = useState(false);
   const intervalRef = useRef(null);
-  const { hours, minutes, seconds } = useCountdown();
-  const pad = (n) => String(n).padStart(2, '0');
 
   const goTo = useCallback((idx) => {
     if (transitioning) return;
@@ -135,28 +109,7 @@ export default function HeroBanner() {
 
           <p className={styles.subtitle}>{slide.subtitle}</p>
 
-          {/* Countdown — only on promo slide */}
-          {slide.showCountdown && (
-            <div className={styles.countdown}>
-              <span className={styles.countdownLabel}>⚡ Oferta termina em</span>
-              <div className={styles.countdownTimer}>
-                <div className={styles.countdownBlock}>
-                  <span className={styles.countdownDigit}>{pad(hours)}</span>
-                  <span className={styles.countdownUnit}>hrs</span>
-                </div>
-                <span className={styles.countdownSep}>:</span>
-                <div className={styles.countdownBlock}>
-                  <span className={styles.countdownDigit}>{pad(minutes)}</span>
-                  <span className={styles.countdownUnit}>min</span>
-                </div>
-                <span className={styles.countdownSep}>:</span>
-                <div className={styles.countdownBlock}>
-                  <span key={seconds} className={`${styles.countdownDigit} ${styles.pulse}`}>{pad(seconds)}</span>
-                  <span className={styles.countdownUnit}>seg</span>
-                </div>
-              </div>
-            </div>
-          )}
+
 
           <div className={styles.actions}>
             <Link href={slide.cta1.href} className="btn btn--primary btn--lg">
@@ -172,6 +125,7 @@ export default function HeroBanner() {
             <span className={styles.pill}>✓ Troca Grátis</span>
             <span className={styles.pill}>✓ 10x Sem Juros</span>
           </div>
+
         </div>
       </div>
 
