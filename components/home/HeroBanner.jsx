@@ -2,13 +2,12 @@
 import { useEffect, useRef, useState, useCallback } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { animate, stagger } from 'animejs';
 import styles from './HeroBanner.module.css';
 
 function useCountdown() {
   const [time, setTime] = useState({ hours: 0, minutes: 0, seconds: 0 });
   useEffect(() => {
-    const calcRemaining = () => {
+    const calc = () => {
       const now = new Date();
       const end = new Date(now);
       end.setHours(23, 59, 59, 999);
@@ -19,9 +18,9 @@ function useCountdown() {
         seconds: Math.floor((diff % 60000) / 1000),
       };
     };
-    setTime(calcRemaining());
-    const timer = setInterval(() => setTime(calcRemaining()), 1000);
-    return () => clearInterval(timer);
+    setTime(calc());
+    const t = setInterval(() => setTime(calc()), 1000);
+    return () => clearInterval(t);
   }, []);
   return time;
 }
@@ -29,146 +28,117 @@ function useCountdown() {
 const SLIDES = [
   {
     id: 'promo',
-    tag: 'OFERTA DO DIA',
-    tagIcon: '🔥',
-    heading: ['VISTA-SE', 'COMO UM'],
+    bgImage: '/images/hero-slide1.png',
+    tag: '🔥 OFERTA DO DIA',
+    heading: 'VISTA-SE COMO UM',
     accent: 'GIGANTE',
-    subtitle: 'Roupas fitness premium com estampas exclusivas. Feitas para quem treina de verdade.',
+    subtitle: 'Roupas fitness premium com estampas exclusivas de anime. Feitas para quem treina de verdade.',
     cta1: { label: 'Comprar Agora', href: '/loja' },
-    cta2: { label: 'Ver Dragon Ball', href: '/colecao/dragon-ball' },
+    cta2: { label: 'Ver Coleções', href: '/colecao/dragon-ball' },
     showCountdown: true,
-    images: ['/images/products/fusao_branca.png', '/images/products/fusao_preta.png'],
     accentColor: '#E63946',
-    bgFrom: '#0a0a0a',
-    bgTo: '#1a0505',
   },
   {
     id: 'dragonball',
-    tag: 'COLEÇÃO DRAGON BALL',
-    tagIcon: '⚡',
-    heading: ['O PODER DOS', 'SAIYAJINS'],
-    accent: 'NO TREINO',
-    subtitle: 'Estampas épicas que cruzam os limites do poder. Vista o universo Dragon Ball e domine.',
+    bgImage: '/images/hero-slide2.png',
+    tag: '⚡ COLEÇÃO DRAGON BALL',
+    heading: 'O PODER DOS SAIYAJINS',
+    accent: 'NO SEU TREINO',
+    subtitle: 'Estampas épicas que cruzam os limites do poder. Dragon Ball Z como você nunca viu.',
     cta1: { label: 'Ver Dragon Ball', href: '/colecao/dragon-ball' },
     cta2: { label: 'Ver toda a loja', href: '/loja' },
     showCountdown: false,
-    images: ['/images/products/majinvegeta.jpg', '/images/products/gokufusao.jpg'],
     accentColor: '#F59E0B',
-    bgFrom: '#0a0800',
-    bgTo: '#1a1000',
   },
   {
     id: 'giants',
-    tag: 'COLEÇÃO GIANTS',
-    tagIcon: '👊',
-    heading: ['OVERSIZED.', 'DOMINANTE.'],
+    bgImage: '/images/hero-slide3.png',
+    tag: '👊 COLEÇÃO GIANTS',
+    heading: 'OVERSIZED. DOMINANTE.',
     accent: 'IMPONENTE.',
-    subtitle: 'A linha que os gigantes escolhem. Modelagem Oversized exclusiva — domine a cena dentro e fora da academia.',
+    subtitle: 'A linha que os gigantes escolhem. Modelagem Oversized exclusiva — domine dentro e fora da academia.',
     cta1: { label: 'Explorar Giants', href: '/colecao/giants' },
-    cta2: { label: 'Ver todas as coleções', href: '/loja' },
+    cta2: { label: 'Ver toda a loja', href: '/loja' },
     showCountdown: false,
-    images: ['/images/products/trembo.jpg', '/images/products/trembo_preta.jpg'],
     accentColor: '#E63946',
-    bgFrom: '#0a0a0a',
-    bgTo: '#1a0505',
   },
 ];
 
 export default function HeroBanner() {
-  const containerRef = useRef(null);
   const [current, setCurrent] = useState(0);
-  const [animating, setAnimating] = useState(false);
+  const [transitioning, setTransitioning] = useState(false);
   const intervalRef = useRef(null);
   const { hours, minutes, seconds } = useCountdown();
   const pad = (n) => String(n).padStart(2, '0');
 
   const goTo = useCallback((idx) => {
-    if (animating) return;
-    setAnimating(true);
-    setCurrent(idx);
-    setTimeout(() => setAnimating(false), 700);
-  }, [animating]);
+    if (transitioning) return;
+    setTransitioning(true);
+    setTimeout(() => {
+      setCurrent(idx);
+      setTransitioning(false);
+    }, 400);
+  }, [transitioning]);
 
   const next = useCallback(() => goTo((current + 1) % SLIDES.length), [current, goTo]);
   const prev = useCallback(() => goTo((current - 1 + SLIDES.length) % SLIDES.length), [current, goTo]);
 
-  // Auto-play
   useEffect(() => {
-    intervalRef.current = setInterval(next, 6000);
+    intervalRef.current = setInterval(next, 7000);
     return () => clearInterval(intervalRef.current);
   }, [next]);
 
-  const pauseAutoplay = () => clearInterval(intervalRef.current);
-  const resumeAutoplay = () => { intervalRef.current = setInterval(next, 6000); };
-
-  // Entrance animation
-  useEffect(() => {
-    animate('[data-animate="hero-reveal"]', {
-      opacity: [0, 1],
-      translateY: [30, 0],
-      duration: 1000,
-      easing: 'easeOutQuad',
-      delay: stagger(120, { start: 200 })
-    });
-  }, [current]);
-
-  // Magnetic buttons
-  useEffect(() => {
-    const btns = containerRef.current?.querySelectorAll('.btn');
-    btns?.forEach(btn => {
-      const onMove = (e) => {
-        const rect = btn.getBoundingClientRect();
-        const x = e.clientX - rect.left - rect.width / 2;
-        const y = e.clientY - rect.top - rect.height / 2;
-        animate(btn, { translateX: x * 0.2, translateY: y * 0.2, duration: 400, easing: 'easeOutQuad' });
-      };
-      const onLeave = () => animate(btn, { translateX: 0, translateY: 0, duration: 600, easing: 'spring(1, 80, 10, 0)' });
-      btn.addEventListener('mousemove', onMove);
-      btn.addEventListener('mouseleave', onLeave);
-      return () => { btn.removeEventListener('mousemove', onMove); btn.removeEventListener('mouseleave', onLeave); };
-    });
-  }, [current]);
+  const pause = () => clearInterval(intervalRef.current);
+  const resume = () => { intervalRef.current = setInterval(next, 7000); };
 
   const slide = SLIDES[current];
 
   return (
     <section
       className={styles.hero}
-      ref={containerRef}
-      onMouseEnter={pauseAutoplay}
-      onMouseLeave={resumeAutoplay}
-      style={{ '--accent': slide.accentColor }}
+      onMouseEnter={pause}
+      onMouseLeave={resume}
     >
-      {/* Background gradient */}
-      <div
-        className={styles.bgGradient}
-        style={{ background: `linear-gradient(135deg, ${slide.bgFrom} 0%, ${slide.bgTo} 100%)` }}
-      />
+      {/* Full-bleed background images */}
+      {SLIDES.map((s, i) => (
+        <div
+          key={s.id}
+          className={`${styles.bgSlide} ${i === current ? styles.bgSlideActive : ''}`}
+        >
+          <Image
+            src={s.bgImage}
+            alt={s.heading}
+            fill
+            priority={i === 0}
+            sizes="100vw"
+            className={styles.bgImg}
+          />
+          {/* Dark gradient overlay for text readability */}
+          <div className={styles.bgOverlay} />
+        </div>
+      ))}
 
+      {/* Content */}
       <div className={`container ${styles.wrapper}`}>
-        {/* Left: Text Content */}
-        <div className={styles.textCol}>
-          <span className={styles.tag} data-animate="hero-reveal">
-            {slide.tagIcon} {slide.tag}
+        <div className={`${styles.content} ${transitioning ? styles.contentHide : styles.contentShow}`}>
+
+          <span className={styles.tag} style={{ borderColor: `${slide.accentColor}60`, background: `${slide.accentColor}18`, color: slide.accentColor }}>
+            {slide.tag}
           </span>
 
-          <h1 className={styles.heading} data-animate="hero-reveal">
-            {slide.heading.map((line, i) => (
-              <span key={i}>{line}<br /></span>
-            ))}
+          <h1 className={styles.heading}>
+            {slide.heading}<br />
             <span className={styles.headingAccent} style={{ color: slide.accentColor }}>
               {slide.accent}
             </span>
           </h1>
 
-          <p className={styles.subtitle} data-animate="hero-reveal">
-            {slide.subtitle}
-          </p>
+          <p className={styles.subtitle}>{slide.subtitle}</p>
 
           {/* Countdown — only on promo slide */}
           {slide.showCountdown && (
-            <div className={styles.countdown} data-animate="hero-reveal">
-              <span className={styles.countdownLabel}>Oferta relâmpago termina em</span>
+            <div className={styles.countdown}>
+              <span className={styles.countdownLabel}>⚡ Oferta termina em</span>
               <div className={styles.countdownTimer}>
                 <div className={styles.countdownBlock}>
                   <span className={styles.countdownDigit}>{pad(hours)}</span>
@@ -188,55 +158,31 @@ export default function HeroBanner() {
             </div>
           )}
 
-          <div className={styles.actions} data-animate="hero-reveal">
+          <div className={styles.actions}>
             <Link href={slide.cta1.href} className="btn btn--primary btn--lg">
               {slide.cta1.label}
             </Link>
-            <Link href={slide.cta2.href} className="btn btn--white btn--lg">
-              {slide.cta2.label}
+            <Link href={slide.cta2.href} className={styles.btnGhost}>
+              {slide.cta2.label} →
             </Link>
           </div>
 
-          <div className={styles.trustPills} data-animate="hero-reveal">
+          <div className={styles.trustPills}>
             <span className={styles.pill}>✓ Frete Grátis +R$199</span>
             <span className={styles.pill}>✓ Troca Grátis</span>
             <span className={styles.pill}>✓ 10x Sem Juros</span>
           </div>
         </div>
-
-        {/* Right: Product Images */}
-        <div className={styles.imageCol}>
-          <div className={styles.productImage}>
-            <div className={styles.imageGlow} style={{ background: `radial-gradient(ellipse at center, ${slide.accentColor}33 0%, transparent 70%)` }} />
-            <div className={styles.sideBySide}>
-              {slide.images.map((src, i) => (
-                <Image
-                  key={`${slide.id}-${i}`}
-                  src={src}
-                  alt={`${slide.accent} ${i + 1}`}
-                  width={1000}
-                  height={1250}
-                  priority={i === 0}
-                  className={styles.sideImg}
-                />
-              ))}
-            </div>
-            <div className={styles.floatingBadge}>
-              <span className={styles.badgeDiscount}>-10%</span>
-              <span className={styles.badgeText}>Hoje</span>
-            </div>
-          </div>
-        </div>
       </div>
 
-      {/* Slide navigation arrows */}
+      {/* Arrows */}
       <button className={`${styles.navArrow} ${styles.navArrowLeft}`} onClick={prev} aria-label="Slide anterior">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
           <path d="M15 18l-6-6 6-6" />
         </svg>
       </button>
       <button className={`${styles.navArrow} ${styles.navArrowRight}`} onClick={next} aria-label="Próximo slide">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
           <path d="M9 18l6-6-6-6" />
         </svg>
       </button>
@@ -248,8 +194,8 @@ export default function HeroBanner() {
             key={s.id}
             className={`${styles.dot} ${i === current ? styles.dotActive : ''}`}
             onClick={() => goTo(i)}
-            aria-label={`Ir para slide ${i + 1}`}
-            style={i === current ? { background: slide.accentColor } : {}}
+            aria-label={`Slide ${i + 1}`}
+            style={i === current ? { background: slide.accentColor, width: '28px' } : {}}
           />
         ))}
       </div>

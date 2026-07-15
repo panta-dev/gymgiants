@@ -11,47 +11,51 @@ function ProductCard({ product }) {
   const [hovered, setHovered] = useState(false);
   const [selectedSize, setSelectedSize] = useState(null);
   const [added, setAdded] = useState(false);
-  const { addItem } = useCart();
+  const [needsSize, setNeedsSize] = useState(false);
+  const { addToCart } = useCart(); // ← correct function name
 
   const isAvailable = product.variants && product.variants.length > 0;
   const sizes = product.sizes || [];
   const hasSecondImage = product.images?.length > 1;
 
+  const handleSizeClick = (e, size) => {
+    e.preventDefault();
+    e.stopPropagation();
+    setSelectedSize(size);
+    setNeedsSize(false);
+  };
+
   const handleQuickAdd = (e) => {
     e.preventDefault();
-    if (!selectedSize) {
-      // Pulse the size buttons to prompt selection
-      const el = e.currentTarget.closest(`.${styles.quickAdd}`);
-      el?.classList.add(styles.shake);
-      setTimeout(() => el?.classList.remove(styles.shake), 500);
+    e.stopPropagation();
+
+    if (!selectedSize && sizes.length > 0) {
+      setNeedsSize(true);
+      setTimeout(() => setNeedsSize(false), 800);
       return;
     }
 
-    const variant = product.variants?.find(v =>
-      v.size?.toLowerCase() === selectedSize.toLowerCase()
-    ) || product.variants?.[0];
+    const sizeToUse = selectedSize || sizes[0] || 'M';
 
-    addItem({
-      id: variant?.yampiSkuId || product.id,
-      productId: product.id,
-      name: product.name,
-      size: selectedSize,
-      color: variant?.color || product.colors?.[0] || '',
-      price: product.price,
-      image: product.images?.[0],
-      slug: product.slug,
-      sku: variant?.sku || '',
+    // Use the CartContext's addToCart(product, variant) signature
+    addToCart(product, {
+      size: sizeToUse,
+      color: product.colors?.[0] || '',
+      quantity: 1,
     });
 
     setAdded(true);
-    setTimeout(() => setAdded(false), 2000);
+    setTimeout(() => {
+      setAdded(false);
+      setSelectedSize(null);
+    }, 2000);
   };
 
   return (
     <div
       className={`product-card ${styles.card}`}
       onMouseEnter={() => setHovered(true)}
-      onMouseLeave={() => { setHovered(false); setSelectedSize(null); }}
+      onMouseLeave={() => { setHovered(false); setSelectedSize(null); setNeedsSize(false); }}
     >
       <div className="product-card__image-wrap">
         {product.isNew && <span className="badge badge--new product-card__badge">NOVO</span>}
@@ -87,16 +91,17 @@ function ProductCard({ product }) {
           )}
         </Link>
 
-        {/* Quick Add overlay */}
+        {/* Quick Add overlay — only on hover */}
         {isAvailable && (
           <div className={`${styles.quickAdd} ${hovered ? styles.quickAddVisible : ''}`}>
             {sizes.length > 0 && (
-              <div className={styles.sizeRow}>
+              <div className={`${styles.sizeRow} ${needsSize ? styles.sizeRowShake : ''}`}>
                 {sizes.map(size => (
                   <button
                     key={size}
                     className={`${styles.sizeBtn} ${selectedSize === size ? styles.sizeBtnActive : ''}`}
-                    onClick={(e) => { e.preventDefault(); setSelectedSize(size); }}
+                    onClick={(e) => handleSizeClick(e, size)}
+                    aria-label={`Tamanho ${size.toUpperCase()}`}
                   >
                     {size.toUpperCase()}
                   </button>
@@ -104,10 +109,18 @@ function ProductCard({ product }) {
               </div>
             )}
             <button
-              className={`${styles.addBtn} ${added ? styles.addBtnDone : ''}`}
+              className={`${styles.addBtn} ${added ? styles.addBtnDone : ''} ${needsSize ? styles.addBtnWarn : ''}`}
               onClick={handleQuickAdd}
             >
-              {added ? '✓ Adicionado!' : selectedSize ? `Adicionar — ${selectedSize.toUpperCase()}` : 'Selecione um tamanho'}
+              {added
+                ? '✓ Adicionado!'
+                : needsSize
+                ? '↑ Escolha um tamanho'
+                : selectedSize
+                ? `Adicionar — ${selectedSize.toUpperCase()}`
+                : sizes.length > 0
+                ? 'Selecione o tamanho'
+                : 'Adicionar ao Carrinho'}
             </button>
           </div>
         )}
@@ -115,7 +128,7 @@ function ProductCard({ product }) {
 
       <div className="product-card__info">
         <div className="product-card__collection">
-          {product.collection.replace('-', ' ').toUpperCase()}
+          {(product.collection || '').replace('-', ' ').toUpperCase()}
         </div>
         <Link href={`/produto/${product.slug}`}>
           <h3 className="product-card__name">{product.name}</h3>

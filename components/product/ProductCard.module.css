@@ -100,15 +100,21 @@
   color: white !important;
 }
 
-/* Shake animation for no-size-selected */
-@keyframes shake {
-  0%, 100% { transform: translateX(0); }
-  20% { transform: translateX(-4px); }
-  40% { transform: translateX(4px); }
-  60% { transform: translateX(-4px); }
-  80% { transform: translateX(4px); }
+.addBtnWarn {
+  background: #F59E0B !important;
+  color: white !important;
 }
 
-.shake {
+/* Shake animation for size row when no size selected */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%       { transform: translateX(-5px); }
+  40%       { transform: translateX(5px); }
+  60%       { transform: translateX(-5px); }
+  80%       { transform: translateX(5px); }
+}
+
+.sizeRowShake {
   animation: shake 0.4s ease;
 }
+
