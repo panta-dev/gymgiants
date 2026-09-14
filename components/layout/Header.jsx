@@ -25,7 +25,6 @@ const NAV_LINKS = [
       { label: 'Essentials', href: '/colecao/essentials' },
     ]
   },
-  { label: 'Giants', href: '/colecao/giants', accent: true },
   { label: 'Sobre', href: '/sobre' },
 ];
 
