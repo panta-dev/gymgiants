@@ -43,7 +43,7 @@ import CookieBanner from '../components/utils/CookieBanner';
 import { getOrganizationSchema, getWebSiteSchema } from '../lib/schema';
 import { Providers } from './providers';
 import { Analytics } from "@vercel/analytics/next";
-
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export default function RootLayout({ children }) {
   return (
@@ -68,6 +68,7 @@ export default function RootLayout({ children }) {
           <CookieBanner />
           <ExitPopup />
           <Analytics />
+          <SpeedInsights />
         </Providers>
       </body>
     </html>
