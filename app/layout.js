@@ -33,13 +33,8 @@ export const metadata = {
   },
 };
 
-import Header from '../components/layout/Header';
-import Footer from '../components/layout/Footer';
-import WhatsAppFloat from '../components/layout/WhatsAppFloat';
-import ExitPopup from '../components/layout/ExitPopup';
+import StoreChrome from '../components/layout/StoreChrome';
 import PageTransition from '../components/layout/PageTransition';
-import SocialProofToast from '../components/utils/SocialProofToast';
-import CookieBanner from '../components/utils/CookieBanner';
 import { getOrganizationSchema, getWebSiteSchema } from '../lib/schema';
 import { Providers } from './providers';
 import { Analytics } from "@vercel/analytics/next";
@@ -58,15 +53,11 @@ export default function RootLayout({ children }) {
           dangerouslySetInnerHTML={{ __html: JSON.stringify(getWebSiteSchema()) }}
         />
         <Providers>
-          <Header />
-          <PageTransition>
-            <main>{children}</main>
-          </PageTransition>
-          <Footer />
-          <WhatsAppFloat />
-          <SocialProofToast />
-          <CookieBanner />
-          <ExitPopup />
+          <StoreChrome>
+            <PageTransition>
+              {children}
+            </PageTransition>
+          </StoreChrome>
           <Analytics />
           <SpeedInsights />
         </Providers>
