@@ -5,7 +5,6 @@ import CollectionGrid from '../components/home/CollectionGrid';
 import PromoBanner from '../components/home/PromoBanner';
 import InstaFeed from '../components/home/InstaFeed';
 import ReviewsCarousel from '../components/home/ReviewsCarousel';
-import NewsletterSection from '../components/home/NewsletterSection';
 import ScrollReveal from '../components/utils/ScrollReveal';
 
 import { getProducts } from '../lib/products';
@@ -54,10 +53,6 @@ export default async function Home() {
       
       <ScrollReveal>
         <ReviewsCarousel />
-      </ScrollReveal>
-      
-      <ScrollReveal>
-        <NewsletterSection />
       </ScrollReveal>
     </>
   );

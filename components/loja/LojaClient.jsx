@@ -15,7 +15,7 @@ const COLLECTIONS = [
   { id: 'giants', label: 'Giants' },
 ];
 
-const SIZES = ['m', 'g', 'gg'];
+const SIZES = ['p', 'm', 'g', 'gg'];
 
 const PRICE_RANGES = [
   { id: 'all', label: 'Todos', min: 0, max: Infinity },

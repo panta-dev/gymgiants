@@ -21,19 +21,26 @@
 
 .bgImg {
   object-fit: cover;
-  object-position: center top;
+  object-position: center 15%;
 }
 
-/* Dark gradient: right side is always readable */
+/* Dark gradient: left side + top header area are always readable */
 .bgOverlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    105deg,
-    rgba(0, 0, 0, 0.82) 0%,
-    rgba(0, 0, 0, 0.60) 45%,
-    rgba(0, 0, 0, 0.15) 100%
-  );
+  background:
+    linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0.52) 0%,
+      rgba(0, 0, 0, 0.12) 22%,
+      rgba(0, 0, 0, 0) 45%
+    ),
+    linear-gradient(
+      105deg,
+      rgba(0, 0, 0, 0.84) 0%,
+      rgba(0, 0, 0, 0.60) 45%,
+      rgba(0, 0, 0, 0.15) 100%
+    );
 }
 
 /* ─── Content ─── */
@@ -45,6 +52,12 @@
   padding-top: calc(var(--header-height) + 3rem);
   padding-bottom: var(--space-3xl);
   min-height: inherit;
+}
+
+@media (min-width: 769px) {
+  .wrapper {
+    padding-inline: 5.5rem;
+  }
 }
 
 .content {
@@ -180,12 +193,8 @@
 /* ─── Trust pills ─── */
 .trustPills {
   display: flex;
-  flex-wrap: nowrap;      /* always one row */
+  flex-wrap: wrap;
   gap: 8px;
-  overflow-x: auto;       /* scroll on very small screens instead of wrapping */
-  -webkit-overflow-scrolling: touch;
-  scrollbar-width: none;
-  padding-bottom: 2px;    /* prevent clip on scroll */
 }
 
 .trustPills::-webkit-scrollbar { display: none; }

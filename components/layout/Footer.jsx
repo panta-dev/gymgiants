@@ -75,8 +75,21 @@ export default function Footer() {
 
       {/* Bottom */}
       <div className={styles.bottom}>
-        <div className="container">
+        <div className="container" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '1rem' }}>
           <p>© {new Date().getFullYear()} Gym Giants. Todos os direitos reservados.</p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.75rem', fontSize: '0.75rem', opacity: 0.85 }}>
+            <span>Pix</span>
+            <span>•</span>
+            <span>Visa</span>
+            <span>•</span>
+            <span>Mastercard</span>
+            <span>•</span>
+            <span>Boleto</span>
+            <span>•</span>
+            <Link href="/privacidade" className={styles.link} style={{ margin: 0 }}>Privacidade</Link>
+            <span>•</span>
+            <Link href="/termos" className={styles.link} style={{ margin: 0 }}>Termos</Link>
+          </div>
         </div>
       </div>
     </footer>
