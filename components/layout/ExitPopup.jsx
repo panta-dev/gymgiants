@@ -68,14 +68,13 @@ export default function ExitPopup() {
       <div className={styles.modal} onClick={(e) => e.stopPropagation()}>
         <button className={styles.close} onClick={handleClose} aria-label="Fechar">✕</button>
 
-        <div className={styles.badge}>🔥 OFERTA EXCLUSIVA</div>
+        <div className={styles.badge}>OFERTA EXCLUSIVA</div>
 
         <h2 className={styles.heading}>
-          Espera! Antes de sair…
+          10% OFF na primeira compra
         </h2>
         <p className={styles.sub}>
-          Pega <strong>10% OFF</strong> na sua primeira compra.
-          <br />Só hoje, só para você.
+          Cadastre seu e-mail para liberar seu cupom exclusivo.
         </p>
 
         {status === 'success' ? (
