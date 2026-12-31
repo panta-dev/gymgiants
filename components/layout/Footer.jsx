@@ -32,6 +32,10 @@ export default function Footer() {
             Vista-se como um gigante.<br />
             Roupas fitness premium para quem treina de verdade.
           </p>
+          <p className={styles.tagline} style={{ marginTop: '0.75rem' }}>
+            <a href="mailto:contato@gymgiants.com" className={styles.link}>contato@gymgiants.com</a><br />
+            <a href="https://instagram.com/gymgiantscorp" target="_blank" rel="noopener noreferrer" className={styles.link}>@gymgiantscorp</a>
+          </p>
           <div className={styles.socials}>
             <a href="https://instagram.com/gymgiantscorp" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
