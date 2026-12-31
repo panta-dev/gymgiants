@@ -7,7 +7,7 @@ export default function PromoBanner() {
     <section className={styles.section}>
       <div className={styles.bgImage}>
         <Image 
-          src="/images/promo-bg.png"
+          src="/images/promo-grupo.webp"
           alt="Gym Giants Training"
           fill
           sizes="100vw"

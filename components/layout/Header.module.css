@@ -28,18 +28,13 @@
 }
 
 .header.transparent .navLink,
-.header.transparent .iconBtn,
-.header.transparent .hamburgerLine {
-  color: var(--color-white);
+.header.transparent .iconBtn {
+  color: var(--color-gray-800);
   background-color: transparent;
 }
 
 .header.transparent .hamburgerLine {
-  background-color: var(--color-white);
-}
-
-.header.transparent .logoImg {
-  filter: brightness(0) invert(1);
+  background-color: var(--color-gray-800);
 }
 
 .inner {

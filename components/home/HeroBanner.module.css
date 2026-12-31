@@ -6,7 +6,7 @@
   min-height: min(96vh, 900px);
   display: flex;
   align-items: center;
-  background-color: #050505;
+  background-color: #ffffff;
   margin-top: calc(-1 * (var(--header-height) + 3rem));
   overflow: hidden;
 }
@@ -24,23 +24,23 @@
   object-position: center 15%;
 }
 
+.bgMobile { display: none; }
+
+@media (max-width: 768px) {
+  .bgDesktop { display: none; }
+  .bgMobile { display: block; object-position: center top; }
+}
+
 /* Dark gradient: left side + top header area are always readable */
 .bgOverlay {
   position: absolute;
   inset: 0;
-  background:
-    linear-gradient(
-      180deg,
-      rgba(0, 0, 0, 0.52) 0%,
-      rgba(0, 0, 0, 0.12) 22%,
-      rgba(0, 0, 0, 0) 45%
-    ),
-    linear-gradient(
-      105deg,
-      rgba(0, 0, 0, 0.84) 0%,
-      rgba(0, 0, 0, 0.60) 45%,
-      rgba(0, 0, 0, 0.15) 100%
-    );
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(255, 255, 255, 0.55) 42%,
+    rgba(255, 255, 255, 0) 68%
+  );
 }
 
 /* ─── Content ─── */
@@ -88,7 +88,7 @@
   font: 800 clamp(3rem, 7vw, 5.5rem)/1.0 var(--font-display);
   text-transform: uppercase;
   letter-spacing: -0.02em;
-  color: #ffffff;
+  color: #111111;
   margin-bottom: 1rem;
 }
 
@@ -101,7 +101,7 @@
 /* Subtitle */
 .subtitle {
   font: 400 1.0625rem/1.65 var(--font-body);
-  color: rgba(255, 255, 255, 0.75);
+  color: rgba(17, 17, 17, 0.72);
   margin-bottom: 1.75rem;
   max-width: 480px;
 }
@@ -177,16 +177,16 @@
 }
 
 .btnGhost {
-  color: rgba(255,255,255,0.8);
+  color: rgba(17,17,17,0.85);
   font: 600 0.9375rem/1 var(--font-body);
   letter-spacing: 0.02em;
   padding: 0.5rem 0;
-  border-bottom: 1px solid rgba(255,255,255,0.35);
+  border-bottom: 1px solid rgba(17,17,17,0.35);
   transition: color 0.2s ease, border-color 0.2s ease;
 }
 
 .btnGhost:hover {
-  color: white;
+  color: #000;
   border-color: white;
 }
 
@@ -201,9 +201,9 @@
 
 .pill {
   font: 500 0.75rem/1 var(--font-body);
-  color: rgba(255,255,255,0.65);
-  background: rgba(255,255,255,0.07);
-  border: 1px solid rgba(255,255,255,0.12);
+  color: rgba(17,17,17,0.75);
+  background: rgba(255,255,255,0.75);
+  border: 1px solid rgba(17,17,17,0.14);
   padding: 5px 12px;
   border-radius: var(--radius-full);
 }
@@ -217,9 +217,9 @@
   width: 46px;
   height: 46px;
   border-radius: 50%;
-  background: rgba(255,255,255,0.1);
-  border: 1px solid rgba(255,255,255,0.2);
-  color: white;
+  background: rgba(255,255,255,0.85);
+  border: 1px solid rgba(17,17,17,0.15);
+  color: #111;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -228,7 +228,7 @@
 }
 
 .navArrow:hover {
-  background: rgba(255,255,255,0.22);
+  background: #ffffff;
   transform: translateY(-50%) scale(1.08);
 }
 
@@ -251,7 +251,7 @@
   width: 8px;
   height: 8px;
   border-radius: 4px;
-  background: rgba(255,255,255,0.3);
+  background: rgba(17,17,17,0.25);
   transition: width 0.4s cubic-bezier(0.22, 1, 0.36, 1), background 0.4s ease;
   cursor: pointer;
   border: none;
@@ -273,9 +273,9 @@
   .bgOverlay {
     background: linear-gradient(
       180deg,
-      rgba(0,0,0,0.25) 0%,
-      rgba(0,0,0,0.55) 45%,
-      rgba(0,0,0,0.88) 100%
+      rgba(255,255,255,0) 38%,
+      rgba(255,255,255,0.78) 62%,
+      rgba(255,255,255,0.97) 100%
     );
   }
 

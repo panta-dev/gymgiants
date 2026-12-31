@@ -73,7 +73,7 @@ export default function Header() {
 
   const announcementClasses = [
     styles.announcementTransparent,
-    isHome && !scrolled ? styles.textWhite : styles.textDark,
+    styles.textDark,
     scrolled ? styles.announcementHidden : ''
   ].join(' ');
 
@@ -97,7 +97,7 @@ export default function Header() {
           {/* Logo - Dynamic switching */}
           <Link href="/" className={styles.logoContainer} aria-label="Gym Giants - Início">
             <img 
-              src={isHome && !scrolled ? "/logo-footer.png" : "/logo-dark.png"} 
+              src="/logo-dark.png" 
               alt="Gym Giants Logo" 
               className={styles.logoImg} 
             />

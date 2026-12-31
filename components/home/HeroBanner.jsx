@@ -8,7 +8,8 @@ import styles from './HeroBanner.module.css';
 const SLIDES = [
   {
     id: 'promo',
-    bgImage: '/images/hero-slide1.png',
+    bgDesktop: '/images/hero/hero-1-desktop.webp',
+    bgMobile: '/images/hero/hero-1-mobile.webp',
     tag: '🔥 OFERTA DO DIA',
     heading: 'VISTA-SE COMO UM',
     accent: 'GIGANTE',
@@ -19,18 +20,20 @@ const SLIDES = [
   },
   {
     id: 'dragonball',
-    bgImage: '/images/hero-slide2.png',
-    tag: '⚡ COLEÇÃO DRAGON BALL',
-    heading: 'O PODER DOS SAIYAJINS',
-    accent: 'NO SEU TREINO',
-    subtitle: 'Estampas épicas que cruzam os limites do poder. Dragon Ball Z como você nunca viu.',
-    cta1: { label: 'Ver Dragon Ball', href: '/colecao/dragon-ball' },
+    bgDesktop: '/images/hero/hero-2-desktop.webp',
+    bgMobile: '/images/hero/hero-2-mobile.webp',
+    tag: '⚡ COLEÇÃO VIRAL',
+    heading: 'TREINE COM',
+    accent: 'ATITUDE',
+    subtitle: 'As estampas que dominam a internet, em oversized pesado com caimento de verdade.',
+    cta1: { label: 'Ver Viral', href: '/colecao/viral' },
     cta2: { label: 'Ver toda a loja', href: '/loja' },
-    accentColor: '#F59E0B',
+    accentColor: '#DC143C',
   },
   {
     id: 'giants',
-    bgImage: '/images/hero-slide3.png',
+    bgDesktop: '/images/hero/hero-3-desktop.webp',
+    bgMobile: '/images/hero/hero-3-mobile.webp',
     tag: '👊 COLEÇÃO GIANTS',
     heading: 'OVERSIZED. DOMINANTE.',
     accent: 'IMPONENTE.',
@@ -107,12 +110,20 @@ export default function HeroBanner() {
           style={{ willChange: 'opacity, transform' }}
         >
           <Image
-            src={slide.bgImage}
+            src={slide.bgDesktop}
             alt={slide.heading}
             fill
             priority={current === 0}
             sizes="100vw"
-            className={styles.bgImg}
+            className={`${styles.bgImg} ${styles.bgDesktop}`}
+          />
+          <Image
+            src={slide.bgMobile}
+            alt={slide.heading}
+            fill
+            priority={current === 0}
+            sizes="100vw"
+            className={`${styles.bgImg} ${styles.bgMobile}`}
           />
           <div className={styles.bgOverlay} />
         </motion.div>
@@ -161,7 +172,7 @@ export default function HeroBanner() {
 
             <div className={styles.trustPills}>
               <span className={styles.pill}>✓ Frete Grátis +R$199</span>
-              <span className={styles.pill}>✓ Troca Grátis</span>
+              <span className={styles.pill}>✓ Troca Fácil</span>
               <span className={styles.pill}>✓ 10x Sem Juros</span>
             </div>
           </motion.div>

@@ -16,7 +16,7 @@ const COLLECTIONS_META = {
 
 export async function generateStaticParams() {
   const data = await getProducts();
-  const collections = [...new Set(data.products.map(p => p.collection))];
+  const collections = [...new Set([...data.products.map(p => p.collection), 'giants'])];
   return collections.map(slug => ({ slug }));
 }
 
@@ -36,7 +36,10 @@ export async function generateMetadata({ params }) {
 export default async function Colecao({ params }) {
   const { slug } = await params;
   const data = await getProducts();
-  const collectionProducts = data.products.filter(p => p.collection === slug);
+  const GIANTS_SLUGS = ['camiseta-giants-blue', 'camiseta-giants-pink', 'camiseta-giants-white', 'camiseta-giants-azul-florescente', 'camiseta-giants-preto'];
+  const collectionProducts = slug === 'giants'
+    ? data.products.filter(p => GIANTS_SLUGS.includes(p.slug))
+    : data.products.filter(p => p.collection === slug);
 
   if (collectionProducts.length === 0) {
     notFound();
