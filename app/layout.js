@@ -31,6 +31,9 @@ export const metadata = {
     shortcut: '/favicon.png',
     apple: '/favicon.png',
   },
+  verification: {
+    google: 'JAr8ujJrB4j6D7qmx4Nl-p9slYXaQTpSBEfcxl1OD08',
+  },
 };
 
 import StoreChrome from '../components/layout/StoreChrome';
