@@ -80,7 +80,7 @@ export default function Footer() {
       {/* Bottom */}
       <div className={styles.bottom}>
         <div className="container" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '1rem' }}>
-          <p>© {new Date().getFullYear()} Gym Giants. Todos os direitos reservados.</p>
+          <p>© {new Date().getFullYear()} Gym Giants — GIANTS CORPORATIONS · CNPJ 55.019.851/0001-78. Todos os direitos reservados.</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.75rem', fontSize: '0.75rem', opacity: 0.85 }}>
             <span>Pix</span>
             <span>•</span>

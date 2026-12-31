@@ -43,7 +43,7 @@ export default function Termos() {
         <section>
           <h2 className="text-h3" style={{ marginBottom: 'var(--space-xs)' }}>Contato</h2>
           <p className="text-body-md text-gray-600">
-            Dúvidas sobre pedidos, trocas ou estes termos: contato@gymgiants.com
+            Gym Giants é operada por GIANTS CORPORATIONS, CNPJ 55.019.851/0001-78. Dúvidas sobre pedidos, trocas ou estes termos: contato@gymgiants.com
             ou pela página de <Link href="/contato">Contato</Link>.
           </p>
         </section>
