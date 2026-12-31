@@ -135,3 +135,22 @@
     grid-column: span 2;
   }
 }
+
+
+.overlayWide {
+  background: linear-gradient(
+    to top,
+    rgba(255, 255, 255, 0.88) 0%,
+    rgba(255, 255, 255, 0.28) 30%,
+    rgba(255, 255, 255, 0) 52%
+  );
+}
+
+.card:hover .overlayWide {
+  background: linear-gradient(
+    to top,
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(255, 255, 255, 0.35) 34%,
+    rgba(255, 255, 255, 0) 56%
+  );
+}
