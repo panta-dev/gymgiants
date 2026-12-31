@@ -46,7 +46,8 @@ const COLLECTIONS = [
     id: 'giants',
     name: 'Giants',
     desc: 'Camisetas Oversized oficiais da Gym Giants',
-    image: '/images/collections/giants.webp',
+    image: '/images/hero/hero-3-desktop.webp',
+    imagePosition: 'center 18%',
   },
 ];
 
@@ -90,7 +91,8 @@ export default function CollectionGrid() {
                     alt={col.name} 
                     fill 
                     sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                    className={styles.image} 
+                    className={styles.image}
+                    style={col.imagePosition ? { objectPosition: col.imagePosition } : undefined}
                   />
                   <div className={styles.overlay} />
                 </div>
